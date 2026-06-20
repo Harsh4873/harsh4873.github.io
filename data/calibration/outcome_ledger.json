@@ -123604,7 +123604,7 @@
       "matchup": "Chicago White Sox @ Detroit Tigers",
       "model_key": "scores24_mlb",
       "odds": -161.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Over (7,5) (Chicago White Sox @ Detroit Tigers)",
       "pregame_snapshot": {
         "away_team": "Chicago White Sox",
@@ -123625,12 +123625,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -123733,7 +123733,7 @@
       "matchup": "Indiana Fever @ Atlanta Dream",
       "model_key": "scores24_wnba",
       "odds": -172.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Indiana Fever (W) Handicap (+7,5) (Indiana Fever @ Atlanta Dream)",
       "pregame_snapshot": {
         "away_team": "Indiana Fever",
@@ -123754,12 +123754,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -123971,7 +123971,7 @@
       "matchup": "Detroit Tigers vs Chicago White Sox",
       "model_key": "sportsgambler_mlb",
       "odds": 123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chicago White Sox to Win (Detroit Tigers vs Chicago White Sox)",
       "pregame_snapshot": {
         "date": "2026-06-20",
@@ -123987,12 +123987,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -124427,7 +124427,7 @@
       "matchup": "Atlanta Dream vs Indiana Fever",
       "model_key": "sportsgambler_wnba",
       "odds": -118.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Dream -4.5 (Atlanta Dream vs Indiana Fever)",
       "pregame_snapshot": {
         "date": "2026-06-20",
@@ -124443,12 +124443,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.847457627118644,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -125480,8 +125480,8 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1444,
-    "pending_picks": 649,
+    "decided_picks": 1448,
+    "pending_picks": 645,
     "total_picks": 2135,
     "trainable_decided_picks": 1072
   }
