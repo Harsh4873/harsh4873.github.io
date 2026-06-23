@@ -116011,7 +116011,7 @@
       "matchup": "",
       "model_key": "mlb_new",
       "odds": null,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Rays ML (Royals vs Rays)",
       "pregame_snapshot": {
         "away_team": "Kansas City Royals",
@@ -116030,12 +116030,12 @@
         "units": 0.4
       },
       "probability": 0.6789,
-      "profit": null,
+      "profit": -0.75,
       "raw_decision": "LEAN",
       "raw_edge": 7.42,
       "raw_probability": 0.5742,
       "raw_units": 0.4,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Model",
       "sport": "MLB",
       "units": 0.75
@@ -117153,7 +117153,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "mlb_player_props_all_time",
       "odds": 125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Nicky Lopez Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -117252,12 +117252,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6348,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 19.04,
       "raw_probability": 0.6348,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -117274,7 +117274,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_all_time",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Hao-Yu  Lee Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -117374,12 +117374,12 @@
         "weather_factor": 1.0167
       },
       "probability": 0.6397,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 18.51,
       "raw_probability": 0.6397,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -117760,7 +117760,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_all_time",
       "odds": 116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Zach McKinstry Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -117859,12 +117859,12 @@
         "weather_factor": 0.9717
       },
       "probability": 0.6672,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 20.43,
       "raw_probability": 0.6672,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -118124,7 +118124,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "mlb_player_props_all_time",
       "odds": 133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Alejandro Osuna Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -118223,12 +118223,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6266,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 19.74,
       "raw_probability": 0.6266,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -118488,7 +118488,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_all_time",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "James Outman Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -118588,12 +118588,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.7185,
-      "profit": null,
+      "profit": 1.0,
       "raw_decision": "BET",
       "raw_edge": 21.85,
       "raw_probability": 0.7185,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -118728,7 +118728,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_all_time",
       "odds": 132.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Austin Wells Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -118828,12 +118828,12 @@
         "weather_factor": 1.0167
       },
       "probability": 0.6323,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 20.13,
       "raw_probability": 0.6323,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -119588,7 +119588,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 127.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Carter Jensen Over 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -119689,12 +119689,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 1.27,
       "raw_decision": "BET",
       "raw_edge": 30.95,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -120463,7 +120463,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 193.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Amed Rosario Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -120566,12 +120566,12 @@
         "weather_factor": 0.9717
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 24.2,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -121455,7 +121455,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 153.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jake Bauers Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -121555,12 +121555,12 @@
         "weather_factor": 1.0283
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.53,
       "raw_decision": "BET",
       "raw_edge": 49.0,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -121577,7 +121577,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 182.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jonny DeLuca Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -121677,12 +121677,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.82,
       "raw_decision": "BET",
       "raw_edge": 53.07,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -122311,7 +122311,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 196.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Junior Caminero Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -122411,12 +122411,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.96,
       "raw_decision": "BET",
       "raw_edge": 54.75,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -122433,7 +122433,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_season",
       "odds": 126.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "JJ Bleday Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -122532,12 +122532,12 @@
         "weather_factor": 1.0283
       },
       "probability": 0.5225,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5225,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -122908,7 +122908,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_season",
       "odds": 116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Framber Valdez Under 17.5 Outs Recorded",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -123002,12 +123002,12 @@
         "units": 1.0
       },
       "probability": 0.543,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.543,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -123256,7 +123256,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_season",
       "odds": 116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Gerrit Cole Under 4.5 Hits Allowed",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -123350,12 +123350,12 @@
         "units": 1.0
       },
       "probability": 0.543,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.543,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -123493,7 +123493,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "mlb_player_props_season",
       "odds": 116.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Otto Lopez Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -123592,12 +123592,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.543,
-      "profit": null,
+      "profit": 1.16,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.543,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -123851,7 +123851,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_season",
       "odds": 108.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Ben Rice Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -123949,12 +123949,12 @@
         "weather_factor": 0.9717
       },
       "probability": 0.5584,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 7.76,
       "raw_probability": 0.5584,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -123971,7 +123971,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_season",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jake Bauers Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -124070,12 +124070,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5243,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.98,
       "raw_probability": 0.5243,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -124221,7 +124221,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "scores24_mlb",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Yankees ML (New York Yankees @ Detroit Tigers)",
       "pregame_snapshot": {
         "away_team": "New York Yankees",
@@ -124242,12 +124242,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -124307,7 +124307,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "scores24_mlb",
       "odds": -175.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Over (6,5) (Kansas City Royals @ Tampa Bay Rays)",
       "pregame_snapshot": {
         "away_team": "Kansas City Royals",
@@ -124328,12 +124328,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -124393,7 +124393,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "scores24_mlb",
       "odds": -123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Miami Marlins ML (Texas Rangers @ Miami Marlins)",
       "pregame_snapshot": {
         "away_team": "Texas Rangers",
@@ -124414,12 +124414,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -124479,7 +124479,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "scores24_mlb",
       "odds": -182.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (10,5) (Milwaukee Brewers @ Cincinnati Reds)",
       "pregame_snapshot": {
         "away_team": "Milwaukee Brewers",
@@ -124500,12 +124500,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5494505494505495,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -124737,7 +124737,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "scores24_wnba",
       "odds": -200.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total points Over (170,5) (Toronto Tempo @ Atlanta Dream)",
       "pregame_snapshot": {
         "away_team": "Toronto Tempo",
@@ -124758,12 +124758,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -124780,7 +124780,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "scores24_wnba",
       "odds": -108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total points Under (166,5) (Chicago Sky @ Connecticut Sun)",
       "pregame_snapshot": {
         "away_team": "Chicago Sky",
@@ -124801,12 +124801,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9259259259259259,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -125013,7 +125013,7 @@
       "matchup": "Miami Marlins vs Texas Rangers",
       "model_key": "sportsgambler_mlb",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Texas Rangers to Win (Miami Marlins vs Texas Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125029,12 +125029,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.06,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -125089,7 +125089,7 @@
       "matchup": "Tampa Bay Rays vs Kansas City Royals",
       "model_key": "sportsgambler_mlb",
       "odds": 155.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Kansas City Royals to Win (Tampa Bay Rays vs Kansas City Royals)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125105,12 +125105,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.55,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -125165,7 +125165,7 @@
       "matchup": "Cincinnati Reds vs Milwaukee Brewers",
       "model_key": "sportsgambler_mlb",
       "odds": 135.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Cincinnati Reds to Win (Cincinnati Reds vs Milwaukee Brewers)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125181,12 +125181,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -125203,7 +125203,7 @@
       "matchup": "Detroit Tigers vs New York Yankees",
       "model_key": "sportsgambler_mlb",
       "odds": -135.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Yankees to Win (Detroit Tigers vs New York Yankees)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125219,12 +125219,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -125317,7 +125317,7 @@
       "matchup": "Atlanta Dream vs Toronto Tempo",
       "model_key": "sportsgambler_wnba",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 178.5 Points (Atlanta Dream vs Toronto Tempo)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125333,12 +125333,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8771929824561403,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -125431,7 +125431,7 @@
       "matchup": "Connecticut Sun vs Chicago Sky",
       "model_key": "sportsgambler_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Over 167.5 Points (Connecticut Sun vs Chicago Sky)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125447,12 +125447,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -125583,7 +125583,7 @@
       "matchup": "Miami Marlins vs Texas Rangers",
       "model_key": "sportytrader_mlb",
       "odds": -124.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Miami ML (Marlins vs Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125599,12 +125599,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -125621,7 +125621,7 @@
       "matchup": "Cincinnati Reds vs Milwaukee Brewers",
       "model_key": "sportytrader_mlb",
       "odds": 101.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Over 9.5 Total Runs (Reds vs Brewers)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125637,12 +125637,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -125773,7 +125773,7 @@
       "matchup": "Connecticut Sun vs Chicago Sky",
       "model_key": "sportytrader_wnba",
       "odds": -182.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Over 165.5 (Sun vs Sky)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125789,12 +125789,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -125811,7 +125811,7 @@
       "matchup": "Atlanta Dream vs Toronto Tempo",
       "model_key": "sportytrader_wnba",
       "odds": -182.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Atlanta Dream on the -10.5 line (Dream vs Tempo)",
       "pregame_snapshot": {
         "date": "2026-06-22",
@@ -125827,12 +125827,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -125925,7 +125925,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Under 170.5 (Chicago Sky vs Connecticut Sun)",
       "pregame_snapshot": {
         "away_team": "Chicago Sky",
@@ -125961,12 +125961,12 @@
         "vegas": 170.5
       },
       "probability": 0.6418,
-      "profit": null,
+      "profit": 0.02727272727272727,
       "raw_decision": "LEAN",
       "raw_edge": 29.21,
       "raw_probability": 0.8159,
       "raw_units": 0.05,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.03
@@ -126337,7 +126337,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Under 169.5 (Chicago Sky vs Connecticut Sun)",
       "pregame_snapshot": {
         "away_team": "Chicago Sky",
@@ -126373,12 +126373,12 @@
         "vegas": 169.5
       },
       "probability": 0.6247,
-      "profit": null,
+      "profit": 0.01818181818181818,
       "raw_decision": "LEAN",
       "raw_edge": 27.1,
       "raw_probability": 0.7948,
       "raw_units": 0.04,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -127166,7 +127166,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_all_time",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Laura Juskaite Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -127268,12 +127268,12 @@
         "units": 1.0
       },
       "probability": 0.5783,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 9.29,
       "raw_probability": 0.5783,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -127412,7 +127412,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_all_time",
       "odds": -101.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Azura Stevens Over 6.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -127515,12 +127515,12 @@
         "units": 1.0
       },
       "probability": 0.6307,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 12.82,
       "raw_probability": 0.6307,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -127905,7 +127905,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_all_time",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Kamilla Cardoso Over 7.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -128009,12 +128009,12 @@
         "units": 1.0
       },
       "probability": 0.6152,
-      "profit": null,
+      "profit": 0.9523809523809523,
       "raw_decision": "BET",
       "raw_edge": 10.3,
       "raw_probability": 0.6152,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -128031,7 +128031,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_all_time",
       "odds": -111.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jordin Canada Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -128132,12 +128132,12 @@
         "units": 1.0
       },
       "probability": 0.6181,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 9.2,
       "raw_probability": 0.6181,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -128154,7 +128154,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_all_time",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Skylar Diggins Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -128257,12 +128257,12 @@
         "units": 1.0
       },
       "probability": 0.6515,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 14.41,
       "raw_probability": 0.6515,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -128279,7 +128279,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_all_time",
       "odds": 117.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Natasha Cloud Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -128381,12 +128381,12 @@
         "units": 1.0
       },
       "probability": 0.6101,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 14.93,
       "raw_probability": 0.6101,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -128403,7 +128403,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_all_time",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Marina Mabrey Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -128506,12 +128506,12 @@
         "units": 1.0
       },
       "probability": 0.7105,
-      "profit": null,
+      "profit": 0.6493506493506493,
       "raw_decision": "BET",
       "raw_edge": 10.42,
       "raw_probability": 0.7105,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -128774,7 +128774,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Naz Hillmon Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -128876,12 +128876,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 10.14,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -129023,7 +129023,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 112.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Maria Conde Over 4.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -129127,12 +129127,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 11.16,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -129149,7 +129149,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Aneesah Morrow Over 9.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -129251,12 +129251,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 15.69,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -129397,7 +129397,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 117.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Natasha Cloud Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -129501,12 +129501,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 12.25,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -130026,7 +130026,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Skylar Diggins Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -130134,12 +130134,12 @@
         "units": 1.0
       },
       "probability": 0.7,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 19.26,
       "raw_probability": 0.7,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -130156,7 +130156,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Azura Stevens Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -130263,12 +130263,12 @@
         "units": 1.0
       },
       "probability": 0.7778,
-      "profit": null,
+      "profit": 0.7692307692307693,
       "raw_decision": "BET",
       "raw_edge": 21.26,
       "raw_probability": 0.7778,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -130412,7 +130412,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 109.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Julie Allemand Over 4.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -130520,12 +130520,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 18.82,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -131173,7 +131173,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_season",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Angel Reese Over 27.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -131273,12 +131273,12 @@
         "units": 1.0
       },
       "probability": 0.6356,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.6356,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -131541,7 +131541,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_season",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Laura Juskaite Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -131645,12 +131645,12 @@
         "units": 1.0
       },
       "probability": 0.5335,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 4.8,
       "raw_probability": 0.5335,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -131667,7 +131667,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_season",
       "odds": -107.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Angel Reese Over 28.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -131766,12 +131766,12 @@
         "units": 1.0
       },
       "probability": 0.5969,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5969,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -132153,7 +132153,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_season",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Naz Hillmon Over 10.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -132254,12 +132254,12 @@
         "units": 1.0
       },
       "probability": 0.5613,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 4.91,
       "raw_probability": 0.5613,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -132518,7 +132518,7 @@
       "matchup": "Toronto Tempo @ Atlanta Dream",
       "model_key": "wnba_player_props_season",
       "odds": 118.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Angel Reese Over 29.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -132618,12 +132618,12 @@
         "units": 1.0
       },
       "probability": 0.5387,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5387,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -133126,7 +133126,7 @@
       "matchup": "Chicago Sky @ Connecticut Sun",
       "model_key": "wnba_player_props_season",
       "odds": 117.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Natasha Cloud Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -133227,12 +133227,12 @@
         "units": 1.0
       },
       "probability": 0.52,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.92,
       "raw_probability": 0.52,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -133240,9 +133240,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1268,
-    "pending_picks": 973,
+    "decided_picks": 1324,
+    "pending_picks": 917,
     "total_picks": 2291,
-    "trainable_decided_picks": 845
+    "trainable_decided_picks": 885
   }
 }
