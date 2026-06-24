@@ -135950,7 +135950,7 @@
       "matchup": "Boston Red Sox @ Colorado Rockies",
       "model_key": "mlb_first_five",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Boston Red Sox F5 ML",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -135989,7 +135989,7 @@
       "raw_edge": 15.16,
       "raw_probability": 0.6754,
       "raw_units": null,
-      "result": "pending",
+      "result": "win",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": null
@@ -136118,7 +136118,7 @@
       "matchup": "Baltimore Orioles @ Los Angeles Angels",
       "model_key": "mlb_first_five",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles F5 ML",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -136157,7 +136157,7 @@
       "raw_edge": 17.11,
       "raw_probability": 0.6949,
       "raw_units": null,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": null
@@ -137642,7 +137642,7 @@
       "matchup": "Detroit Tigers vs New York Yankees",
       "model_key": "mlb_inning",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Inning 6 - No Run Scored",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -137683,7 +137683,7 @@
       "raw_edge": 7.21,
       "raw_probability": 0.591,
       "raw_units": null,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Inning",
       "sport": "MLB",
       "units": null
@@ -140556,7 +140556,7 @@
       "matchup": "Arizona Diamondbacks @ St. Louis Cardinals",
       "model_key": "mlb_player_props_all_time",
       "odds": 135.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jorge Barrosa Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -140655,12 +140655,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.7099,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 28.44,
       "raw_probability": 0.7099,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -140798,7 +140798,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_all_time",
       "odds": 101.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jahmai Jones Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -140897,12 +140897,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.7565,
-      "profit": null,
+      "profit": 1.01,
       "raw_decision": "BET",
       "raw_edge": 25.9,
       "raw_probability": 0.7565,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -140919,7 +140919,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_all_time",
       "odds": 107.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Colby Thomas Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -141018,12 +141018,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.7512,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 26.81,
       "raw_probability": 0.7512,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -141282,7 +141282,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_all_time",
       "odds": 127.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Colby Thomas Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -141381,12 +141381,12 @@
         "weather_factor": 1.0067
       },
       "probability": 0.7537,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 31.32,
       "raw_probability": 0.7537,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -141403,7 +141403,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_all_time",
       "odds": 119.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Will Wagner Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -141502,12 +141502,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.685,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 22.84,
       "raw_probability": 0.685,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -141524,7 +141524,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_all_time",
       "odds": 132.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Blake Perkins Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -141623,12 +141623,12 @@
         "weather_factor": 1.035
       },
       "probability": 0.7188,
-      "profit": null,
+      "profit": 1.32,
       "raw_decision": "BET",
       "raw_edge": 28.78,
       "raw_probability": 0.7188,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -141887,7 +141887,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_all_time",
       "odds": 133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Alex Freeland Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -141986,12 +141986,12 @@
         "weather_factor": 0.98
       },
       "probability": 0.6712,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 24.2,
       "raw_probability": 0.6712,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -142008,7 +142008,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_all_time",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Brett Baty Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -142107,12 +142107,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6682,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 21.37,
       "raw_probability": 0.6682,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -142129,7 +142129,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_all_time",
       "odds": 101.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "MJ Melendez Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -142228,12 +142228,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.7302,
-      "profit": null,
+      "profit": 1.01,
       "raw_decision": "BET",
       "raw_edge": 23.27,
       "raw_probability": 0.7302,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -142371,7 +142371,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_all_time",
       "odds": 133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jose Trevino Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -142470,12 +142470,12 @@
         "weather_factor": 1.035
       },
       "probability": 0.6676,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 23.84,
       "raw_probability": 0.6676,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -142613,7 +142613,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "mlb_player_props_all_time",
       "odds": 133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Nicky Lopez Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -142712,12 +142712,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6213,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 19.22,
       "raw_probability": 0.6213,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -142734,7 +142734,7 @@
       "matchup": "Boston Red Sox @ Colorado Rockies",
       "model_key": "mlb_player_props_all_time",
       "odds": 132.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Edouard Julien Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -142833,12 +142833,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.6816,
-      "profit": null,
+      "profit": 1.32,
       "raw_decision": "BET",
       "raw_edge": 25.06,
       "raw_probability": 0.6816,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -142855,7 +142855,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 190.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Andrew Vaughn Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -142958,12 +142958,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 1.9,
       "raw_decision": "BET",
       "raw_edge": 23.85,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -142980,7 +142980,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 127.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Colby Thomas Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -143081,12 +143081,12 @@
         "weather_factor": 1.0067
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 30.95,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -143103,7 +143103,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Andy Pages Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -143204,12 +143204,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 29.55,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -143351,7 +143351,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_hot_l10",
       "odds": -116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Zack Gelof Over 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -143452,12 +143452,12 @@
         "weather_factor": 1.0067
       },
       "probability": 0.9167,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 37.96,
       "raw_probability": 0.9167,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -143474,7 +143474,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Brett Baty Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -143575,12 +143575,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 29.55,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -143597,7 +143597,7 @@
       "matchup": "Boston Red Sox @ Colorado Rockies",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 199.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Hunter Goodman Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -143700,12 +143700,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 24.89,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -143722,7 +143722,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 194.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Bo Bichette Over 1.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -143825,12 +143825,12 @@
         "weather_factor": 0.9783
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 1.94,
       "raw_decision": "BET",
       "raw_edge": 24.32,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -143970,7 +143970,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 134.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Steven Kwan Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144073,12 +144073,12 @@
         "weather_factor": 0.975
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 32.26,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -144095,7 +144095,7 @@
       "matchup": "Boston Red Sox @ Colorado Rockies",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 184.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Andruw Monasterio Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144198,12 +144198,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 1.84,
       "raw_decision": "BET",
       "raw_edge": 39.79,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -144220,7 +144220,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Josh Bell Over 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144321,12 +144321,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 1.25,
       "raw_decision": "BET",
       "raw_edge": 30.56,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -144468,7 +144468,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 150.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Matt Vierling Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144571,12 +144571,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 26.67,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -144593,7 +144593,7 @@
       "matchup": "Baltimore Orioles @ Los Angeles Angels",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 124.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jorge Soler Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144693,12 +144693,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.24,
       "raw_decision": "BET",
       "raw_edge": 43.89,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -144715,7 +144715,7 @@
       "matchup": "Boston Red Sox @ Colorado Rockies",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 154.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Willi Castro Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144815,12 +144815,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 49.16,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -144837,7 +144837,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 117.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Anthony Volpe Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -144937,12 +144937,12 @@
         "weather_factor": 0.9967
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 42.45,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -145325,7 +145325,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 142.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Miguel Vargas Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -145425,12 +145425,12 @@
         "weather_factor": 0.975
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 47.21,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -145447,7 +145447,7 @@
       "matchup": "Baltimore Orioles @ Los Angeles Angels",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 141.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jo Adell Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -145547,12 +145547,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 47.04,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -145569,7 +145569,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 177.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Sal Stewart Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -145669,12 +145669,12 @@
         "weather_factor": 1.035
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.77,
       "raw_decision": "BET",
       "raw_edge": 52.43,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -145691,7 +145691,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": -102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "MJ Melendez Over 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -145791,12 +145791,12 @@
         "weather_factor": 0.9783
       },
       "probability": 0.9791,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 47.42,
       "raw_probability": 0.9791,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -145813,7 +145813,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Nicky Lopez Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -145913,12 +145913,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.1,
       "raw_decision": "BET",
       "raw_edge": 40.91,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -145935,7 +145935,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 188.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Sal Stewart Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -146035,12 +146035,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.88,
       "raw_decision": "BET",
       "raw_edge": 53.81,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -146179,7 +146179,7 @@
       "matchup": "Baltimore Orioles @ Los Angeles Angels",
       "model_key": "mlb_player_props_season",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Ryan Johnson Under 14.5 Outs Recorded",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -146273,12 +146273,12 @@
         "units": 1.0
       },
       "probability": 0.5654,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5654,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -146531,7 +146531,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_season",
       "odds": 114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Elly De La Cruz Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -146629,12 +146629,12 @@
         "weather_factor": 1.035
       },
       "probability": 0.5473,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5473,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -146767,7 +146767,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_season",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Pete Crow-Armstrong Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -146865,12 +146865,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5773,
-      "profit": null,
+      "profit": 1.0,
       "raw_decision": "BET",
       "raw_edge": 7.73,
       "raw_probability": 0.5773,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -147007,7 +147007,7 @@
       "matchup": "Arizona Diamondbacks @ St. Louis Cardinals",
       "model_key": "mlb_player_props_season",
       "odds": 108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Eduardo Rodriguez Under 5.5 Hits Allowed",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -147101,12 +147101,12 @@
         "units": 1.0
       },
       "probability": 0.5592,
-      "profit": null,
+      "profit": 1.08,
       "raw_decision": "BET",
       "raw_edge": 7.84,
       "raw_probability": 0.5592,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -147123,7 +147123,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_season",
       "odds": 116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Juan Soto Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -147221,12 +147221,12 @@
         "weather_factor": 0.9783
       },
       "probability": 0.543,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.543,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -147243,7 +147243,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_season",
       "odds": 109.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Casey Schmitt Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -147341,12 +147341,12 @@
         "weather_factor": 1.0067
       },
       "probability": 0.5585,
-      "profit": null,
+      "profit": 1.09,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5585,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -147363,7 +147363,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "mlb_player_props_season",
       "odds": 114.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Kodai Senga Under 14.5 Outs Recorded",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -147457,12 +147457,12 @@
         "units": 1.0
       },
       "probability": 0.5473,
-      "profit": null,
+      "profit": 1.14,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5473,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -147479,7 +147479,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "mlb_player_props_season",
       "odds": 126.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Brice Turang Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -147577,12 +147577,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5203,
-      "profit": null,
+      "profit": 1.26,
       "raw_decision": "BET",
       "raw_edge": 7.78,
       "raw_probability": 0.5203,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -147642,7 +147642,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "scores24_mlb",
       "odds": -213.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (11,5) (Milwaukee Brewers @ Cincinnati Reds)",
       "pregame_snapshot": {
         "away_team": "Milwaukee Brewers",
@@ -147663,12 +147663,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.4694835680751174,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147685,7 +147685,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "scores24_mlb",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Chicago White Sox ML (Cleveland Guardians @ Chicago White Sox)",
       "pregame_snapshot": {
         "away_team": "Cleveland Guardians",
@@ -147706,12 +147706,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.970873786407767,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147771,7 +147771,7 @@
       "matchup": "Boston Red Sox @ Colorado Rockies",
       "model_key": "scores24_mlb",
       "odds": -137.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (12,5) (Boston Red Sox @ Colorado Rockies)",
       "pregame_snapshot": {
         "away_team": "Boston Red Sox",
@@ -147792,12 +147792,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7299270072992701,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147814,7 +147814,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "scores24_mlb",
       "odds": -108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "San Diego Padres ML (Atlanta Braves @ San Diego Padres)",
       "pregame_snapshot": {
         "away_team": "Atlanta Braves",
@@ -147835,12 +147835,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9259259259259259,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147857,7 +147857,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "scores24_mlb",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Minnesota Twins Handicap (+1,5) (Los Angeles Dodgers @ Minnesota Twins)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Dodgers",
@@ -147878,12 +147878,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147900,7 +147900,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "scores24_mlb",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (9,5) (Athletics @ San Francisco Giants)",
       "pregame_snapshot": {
         "away_team": "Athletics",
@@ -147921,12 +147921,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6493506493506493,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147943,7 +147943,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "scores24_mlb",
       "odds": -167.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (7,5) (Philadelphia Phillies @ Washington Nationals)",
       "pregame_snapshot": {
         "away_team": "Philadelphia Phillies",
@@ -147964,12 +147964,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5988023952095808,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -147986,7 +147986,7 @@
       "matchup": "Texas Rangers @ Miami Marlins",
       "model_key": "scores24_mlb",
       "odds": -145.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Miami Marlins ML (Texas Rangers @ Miami Marlins)",
       "pregame_snapshot": {
         "away_team": "Texas Rangers",
@@ -148007,12 +148007,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6896551724137931,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -148029,7 +148029,7 @@
       "matchup": "Baltimore Orioles @ Los Angeles Angels",
       "model_key": "scores24_mlb",
       "odds": -161.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles ML (Baltimore Orioles @ Los Angeles Angels)",
       "pregame_snapshot": {
         "away_team": "Baltimore Orioles",
@@ -148050,12 +148050,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -148072,7 +148072,7 @@
       "matchup": "Arizona Diamondbacks @ St. Louis Cardinals",
       "model_key": "scores24_mlb",
       "odds": -141.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "St. Louis Cardinals ML (Arizona Diamondbacks @ St. Louis Cardinals)",
       "pregame_snapshot": {
         "away_team": "Arizona Diamondbacks",
@@ -148093,12 +148093,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -148158,7 +148158,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "scores24_mlb",
       "odds": -189.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (6,5) (New York Yankees @ Detroit Tigers)",
       "pregame_snapshot": {
         "away_team": "New York Yankees",
@@ -148179,12 +148179,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5291005291005291,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -148201,7 +148201,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "scores24_mlb",
       "odds": -222.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (6,5) (Chicago Cubs @ New York Mets)",
       "pregame_snapshot": {
         "away_team": "Chicago Cubs",
@@ -148222,12 +148222,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.45045045045045046,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -148244,7 +148244,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "scores24_wnba",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total points Under (170,5) (New York Liberty @ Las Vegas Aces)",
       "pregame_snapshot": {
         "away_team": "New York Liberty",
@@ -148265,12 +148265,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -148363,7 +148363,7 @@
       "matchup": "San Diego Padres vs Atlanta Braves",
       "model_key": "sportsgambler_mlb",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Atlanta Braves to Win (San Diego Padres vs Atlanta Braves)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148379,12 +148379,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148401,7 +148401,7 @@
       "matchup": "Minnesota Twins vs Los Angeles Dodgers",
       "model_key": "sportsgambler_mlb",
       "odds": 130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Minnesota Twins to Win (Minnesota Twins vs Los Angeles Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148417,12 +148417,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148439,7 +148439,7 @@
       "matchup": "Colorado Rockies vs Boston Red Sox",
       "model_key": "sportsgambler_mlb",
       "odds": 140.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Colorado Rockies to Win (Colorado Rockies vs Boston Red Sox)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148455,12 +148455,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148477,7 +148477,7 @@
       "matchup": "Los Angeles Angels vs Baltimore Orioles",
       "model_key": "sportsgambler_mlb",
       "odds": -156.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles to Win (Los Angeles Angels vs Baltimore Orioles)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148493,12 +148493,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148515,7 +148515,7 @@
       "matchup": "Cincinnati Reds vs Milwaukee Brewers",
       "model_key": "sportsgambler_mlb",
       "odds": 102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Cincinnati Reds to Win (Cincinnati Reds vs Milwaukee Brewers)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148531,12 +148531,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148591,7 +148591,7 @@
       "matchup": "New York Mets vs Chicago Cubs",
       "model_key": "sportsgambler_mlb",
       "odds": -123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Mets to Win (New York Mets vs Chicago Cubs)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148607,12 +148607,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148629,7 +148629,7 @@
       "matchup": "San Francisco Giants vs Athletics",
       "model_key": "sportsgambler_mlb",
       "odds": 102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Athletics to Win (San Francisco Giants vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148645,12 +148645,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148667,7 +148667,7 @@
       "matchup": "Washington Nationals vs Philadelphia Phillies",
       "model_key": "sportsgambler_mlb",
       "odds": 143.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Washington Nationals to Win (Washington Nationals vs Philadelphia Phillies)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148683,12 +148683,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148705,7 +148705,7 @@
       "matchup": "Miami Marlins vs Texas Rangers",
       "model_key": "sportsgambler_mlb",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Texas Rangers to Win (Miami Marlins vs Texas Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148721,12 +148721,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148743,7 +148743,7 @@
       "matchup": "Detroit Tigers vs New York Yankees",
       "model_key": "sportsgambler_mlb",
       "odds": -106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Detroit Tigers to Win (Detroit Tigers vs New York Yankees)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148759,12 +148759,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148781,7 +148781,7 @@
       "matchup": "St. Louis Cardinals vs Arizona Diamondbacks",
       "model_key": "sportsgambler_mlb",
       "odds": -118.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "St. Louis Cardinals to Win (St. Louis Cardinals vs Arizona Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148797,12 +148797,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148819,7 +148819,7 @@
       "matchup": "Chicago White Sox vs Cleveland Guardians",
       "model_key": "sportsgambler_mlb",
       "odds": -119.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Cleveland Guardians to Win (Chicago White Sox vs Cleveland Guardians)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148835,12 +148835,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148857,7 +148857,7 @@
       "matchup": "Las Vegas Aces vs New York Liberty",
       "model_key": "sportsgambler_wnba",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Liberty +2.5 (Las Vegas Aces vs New York Liberty)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148873,12 +148873,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8771929824561403,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -148895,7 +148895,7 @@
       "matchup": "Chicago White Sox vs Cleveland Guardians",
       "model_key": "sportytrader_mlb",
       "odds": 158.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Guardians -1.5 (White Sox vs Guardians)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148911,12 +148911,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148933,7 +148933,7 @@
       "matchup": "Detroit Tigers vs New York Yankees",
       "model_key": "sportytrader_mlb",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Under 7.5 (Tigers vs Yankees)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148949,12 +148949,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9523809523809523,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -148971,7 +148971,7 @@
       "matchup": "Washington Nationals vs Philadelphia Phillies",
       "model_key": "sportytrader_mlb",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 8.5 (Nationals vs Phillies)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -148987,12 +148987,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -149047,7 +149047,7 @@
       "matchup": "Cincinnati Reds vs Milwaukee Brewers",
       "model_key": "sportytrader_mlb",
       "odds": 130.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Brewers -1.5 (Reds vs Brewers)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -149063,12 +149063,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.3,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -149085,7 +149085,7 @@
       "matchup": "San Diego Padres vs Atlanta Braves",
       "model_key": "sportytrader_mlb",
       "odds": 105.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 9 (Padres vs Braves)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -149101,12 +149101,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -149123,7 +149123,7 @@
       "matchup": "San Francisco Giants vs Athletics",
       "model_key": "sportytrader_mlb",
       "odds": 118.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Athletics ML (Giants vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -149139,12 +149139,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -149161,7 +149161,7 @@
       "matchup": "Colorado Rockies vs Boston Red Sox",
       "model_key": "sportytrader_mlb",
       "odds": -163.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Colorado Rockies win the match (Rockies vs Red Sox)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -149177,12 +149177,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -149237,7 +149237,7 @@
       "matchup": "St. Louis Cardinals vs Arizona Diamondbacks",
       "model_key": "sportytrader_mlb",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Arizona Diamondbacks win the match (Cardinals vs Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -149253,12 +149253,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9523809523809523,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -149275,7 +149275,7 @@
       "matchup": "Las Vegas Aces vs New York Liberty",
       "model_key": "sportytrader_wnba",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Las Vegas Aces on the moneyline (Aces vs Liberty)",
       "pregame_snapshot": {
         "date": "2026-06-23",
@@ -149291,12 +149291,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -149489,7 +149489,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba",
       "odds": 114.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "New York Liberty ML (New York Liberty @ Las Vegas Aces)",
       "pregame_snapshot": {
         "away_team": "New York Liberty",
@@ -149523,12 +149523,12 @@
         "units": 0.02
       },
       "probability": 0.484,
-      "profit": null,
+      "profit": 0.022799999999999997,
       "raw_decision": "LEAN",
       "raw_edge": null,
       "raw_probability": 0.576,
       "raw_units": 0.02,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -149545,7 +149545,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -149647,12 +149647,12 @@
         "units": 1.0
       },
       "probability": 0.6844,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 11.92,
       "raw_probability": 0.6844,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -149669,7 +149669,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -132.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chelsea Gray Over 11.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -149772,12 +149772,12 @@
         "units": 1.0
       },
       "probability": 0.7394,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 17.04,
       "raw_probability": 0.7394,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -149794,7 +149794,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -129.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jackie Young Over 5.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -149897,12 +149897,12 @@
         "units": 1.0
       },
       "probability": 0.7213,
-      "profit": null,
+      "profit": 0.7751937984496124,
       "raw_decision": "BET",
       "raw_edge": 15.8,
       "raw_probability": 0.7213,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -149919,7 +149919,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150019,12 +150019,12 @@
         "units": 1.0
       },
       "probability": 0.7754,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 26.08,
       "raw_probability": 0.7754,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150041,7 +150041,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chelsea Gray Over 12.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150144,12 +150144,12 @@
         "units": 1.0
       },
       "probability": 0.6327,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 12.53,
       "raw_probability": 0.6327,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150166,7 +150166,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -112.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jonquel Jones Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150266,12 +150266,12 @@
         "units": 1.0
       },
       "probability": 0.6026,
-      "profit": null,
+      "profit": 0.8928571428571429,
       "raw_decision": "BET",
       "raw_edge": 7.43,
       "raw_probability": 0.6026,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150288,7 +150288,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": 102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150388,12 +150388,12 @@
         "units": 1.0
       },
       "probability": 0.5591,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.4,
       "raw_probability": 0.5591,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150410,7 +150410,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -145.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Breanna Stewart Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150510,12 +150510,12 @@
         "units": 1.0
       },
       "probability": 0.6559,
-      "profit": null,
+      "profit": 0.6896551724137931,
       "raw_decision": "LEAN",
       "raw_edge": 6.41,
       "raw_probability": 0.6559,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150532,7 +150532,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -134.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "A'ja Wilson Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150635,12 +150635,12 @@
         "units": 1.0
       },
       "probability": 0.7179,
-      "profit": null,
+      "profit": 0.746268656716418,
       "raw_decision": "BET",
       "raw_edge": 14.52,
       "raw_probability": 0.7179,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150657,7 +150657,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": -102.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jackie Young Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150760,12 +150760,12 @@
         "units": 1.0
       },
       "probability": 0.5539,
-      "profit": null,
+      "profit": 0.9803921568627451,
       "raw_decision": "LEAN",
       "raw_edge": 4.9,
       "raw_probability": 0.5539,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150782,7 +150782,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_all_time",
       "odds": 104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jewell Loyd Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -150884,12 +150884,12 @@
         "units": 1.0
       },
       "probability": 0.6031,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 11.29,
       "raw_probability": 0.6031,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -150906,7 +150906,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 121.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Chelsea Gray Over 7.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151011,12 +151011,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 1.21,
       "raw_decision": "BET",
       "raw_edge": 13.08,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151033,7 +151033,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 101.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 11.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151137,12 +151137,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.58,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151159,7 +151159,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -134.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "A'ja Wilson Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151264,12 +151264,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 0.746268656716418,
       "raw_decision": "BET",
       "raw_edge": 9.4,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151286,7 +151286,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 136.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Marine Johannes Over 7.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151388,12 +151388,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 15.96,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151410,7 +151410,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151514,12 +151514,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 10.14,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151536,7 +151536,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Breanna Stewart Over 8.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151638,12 +151638,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.83,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151660,7 +151660,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 153.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 3.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151762,12 +151762,12 @@
         "units": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 35.47,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151784,7 +151784,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -102.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jackie Young Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -151889,12 +151889,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 0.9803921568627451,
       "raw_decision": "BET",
       "raw_edge": 7.84,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -151911,7 +151911,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -124.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152013,12 +152013,12 @@
         "units": 1.0
       },
       "probability": 0.8333,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 27.98,
       "raw_probability": 0.8333,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152035,7 +152035,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -126.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Chelsea Gray Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152140,12 +152140,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 0.7936507936507936,
       "raw_decision": "BET",
       "raw_edge": 10.91,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152162,7 +152162,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -129.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jackie Young Over 5.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152267,12 +152267,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 0.7751937984496124,
       "raw_decision": "BET",
       "raw_edge": 10.33,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152289,7 +152289,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jonquel Jones Over 8.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152391,12 +152391,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 13.18,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152413,7 +152413,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -106.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Sabrina Ionescu Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152515,12 +152515,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 0.9433962264150944,
       "raw_decision": "LEAN",
       "raw_edge": 6.88,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152537,7 +152537,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -111.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Sabrina Ionescu Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152642,12 +152642,12 @@
         "units": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 0.9009009009009009,
       "raw_decision": "BET",
       "raw_edge": 22.39,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152664,7 +152664,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 152.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Leonie Fiebich Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152769,12 +152769,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 18.65,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152791,7 +152791,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 148.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 3.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -152893,12 +152893,12 @@
         "units": 1.0
       },
       "probability": 0.5268,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 12.36,
       "raw_probability": 0.5268,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -152915,7 +152915,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jewell Loyd Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153022,12 +153022,12 @@
         "units": 1.0
       },
       "probability": 0.625,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 13.48,
       "raw_probability": 0.625,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153044,7 +153044,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -119.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Satou Sabally Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153149,12 +153149,12 @@
         "units": 1.0
       },
       "probability": 0.8182,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 27.48,
       "raw_probability": 0.8182,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153171,7 +153171,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -119.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "A'ja Wilson Over 35.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153276,12 +153276,12 @@
         "units": 1.0
       },
       "probability": 0.6622,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 11.88,
       "raw_probability": 0.6622,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153298,7 +153298,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 115.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jackie Young Over 4.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153406,12 +153406,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 11.82,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153428,7 +153428,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chelsea Gray Over 19.5 Points + Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153533,12 +153533,12 @@
         "units": 1.0
       },
       "probability": 0.6805,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 13.5,
       "raw_probability": 0.6805,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153555,7 +153555,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 160.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 19.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153659,12 +153659,12 @@
         "units": 1.0
       },
       "probability": 0.523,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 13.84,
       "raw_probability": 0.523,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153681,7 +153681,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 10.5 Points + Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153783,12 +153783,12 @@
         "units": 1.0
       },
       "probability": 0.631,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 12.36,
       "raw_probability": 0.631,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153805,7 +153805,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 127.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Sabrina Ionescu Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -153910,12 +153910,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 1.27,
       "raw_decision": "BET",
       "raw_edge": 22.61,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -153932,7 +153932,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 129.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Stephanie Talbot Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154039,12 +154039,12 @@
         "units": 1.0
       },
       "probability": 0.625,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 18.83,
       "raw_probability": 0.625,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154061,7 +154061,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -136.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154168,12 +154168,12 @@
         "units": 1.0
       },
       "probability": 0.625,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 4.87,
       "raw_probability": 0.625,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154190,7 +154190,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -172.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jonquel Jones Over 14.5 Points + Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154289,12 +154289,12 @@
         "units": 1.0
       },
       "probability": 0.6868,
-      "profit": null,
+      "profit": 0.5813953488372093,
       "raw_decision": "LEAN",
       "raw_edge": 5.44,
       "raw_probability": 0.6868,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154311,7 +154311,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -129.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jackie Young Over 5.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154413,12 +154413,12 @@
         "units": 1.0
       },
       "probability": 0.6433,
-      "profit": null,
+      "profit": 0.7751937984496124,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.6433,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154435,7 +154435,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -145.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Breanna Stewart Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154534,12 +154534,12 @@
         "units": 1.0
       },
       "probability": 0.6337,
-      "profit": null,
+      "profit": 0.6896551724137931,
       "raw_decision": "LEAN",
       "raw_edge": 4.19,
       "raw_probability": 0.6337,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154556,7 +154556,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": 101.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 11.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154658,12 +154658,12 @@
         "units": 1.0
       },
       "probability": 0.5516,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.4,
       "raw_probability": 0.5516,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154680,7 +154680,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -102.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jackie Young Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154782,12 +154782,12 @@
         "units": 1.0
       },
       "probability": 0.585,
-      "profit": null,
+      "profit": 0.9803921568627451,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.585,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154804,7 +154804,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": 136.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Marine Johannes Over 7.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -154904,12 +154904,12 @@
         "units": 1.0
       },
       "probability": 0.5241,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 10.04,
       "raw_probability": 0.5241,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -154926,7 +154926,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": 104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jonquel Jones Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155026,12 +155026,12 @@
         "units": 1.0
       },
       "probability": 0.5366,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 4.64,
       "raw_probability": 0.5366,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155048,7 +155048,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -132.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chelsea Gray Over 11.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155151,12 +155151,12 @@
         "units": 1.0
       },
       "probability": 0.6632,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 9.42,
       "raw_probability": 0.6632,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155173,7 +155173,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -118.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "A'ja Wilson Over 35.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155275,12 +155275,12 @@
         "units": 1.0
       },
       "probability": 0.6025,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.12,
       "raw_probability": 0.6025,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155297,7 +155297,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "NaLyssa Smith Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155398,12 +155398,12 @@
         "units": 1.0
       },
       "probability": 0.6297,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.45,
       "raw_probability": 0.6297,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155420,7 +155420,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chelsea Gray Over 12.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155523,12 +155523,12 @@
         "units": 1.0
       },
       "probability": 0.6254,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 11.8,
       "raw_probability": 0.6254,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155545,7 +155545,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Pauline Astier Over 10.5 Points + Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155644,12 +155644,12 @@
         "units": 1.0
       },
       "probability": 0.5874,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5874,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155666,7 +155666,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "A'ja Wilson Over 34.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155768,12 +155768,12 @@
         "units": 1.0
       },
       "probability": 0.6317,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.65,
       "raw_probability": 0.6317,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155790,7 +155790,7 @@
       "matchup": "New York Liberty @ Las Vegas Aces",
       "model_key": "wnba_player_props_season",
       "odds": 123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jackie Young Over 19.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -155893,12 +155893,12 @@
         "units": 1.0
       },
       "probability": 0.543,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 9.45,
       "raw_probability": 0.543,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -155906,9 +155906,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1457,
-    "pending_picks": 1054,
+    "decided_picks": 1587,
+    "pending_picks": 924,
     "total_picks": 2561,
-    "trainable_decided_picks": 983
+    "trainable_decided_picks": 1078
   }
 }
