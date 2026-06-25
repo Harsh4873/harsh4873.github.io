@@ -157357,12 +157357,12 @@
         "team": "Toronto Blue Jays"
       },
       "probability": 0.5706,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": 13.75,
       "raw_probability": 0.6613,
       "raw_units": null,
-      "result": "pending",
+      "result": "push",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": null
@@ -163020,7 +163020,7 @@
       "matchup": "Houston Astros @ Toronto Blue Jays",
       "model_key": "mlb_player_props_all_time",
       "odds": 136.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jake Meyers Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -163119,12 +163119,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6359,
-      "profit": null,
+      "profit": 1.36,
       "raw_decision": "BET",
       "raw_edge": 21.22,
       "raw_probability": 0.6359,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -163383,7 +163383,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_all_time",
       "odds": 184.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Tarik Skubal Over 1.5 Walks Allowed",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -163478,12 +163478,12 @@
         "units": 1.0
       },
       "probability": 0.5796,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 22.75,
       "raw_probability": 0.5796,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -163800,7 +163800,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "mlb_player_props_all_time",
       "odds": 114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jacob Gonzalez Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -163899,12 +163899,12 @@
         "weather_factor": 1.01
       },
       "probability": 0.6991,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 23.18,
       "raw_probability": 0.6991,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -164163,7 +164163,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 186.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Daylen Lile Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -164266,12 +164266,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 23.37,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -164411,7 +164411,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 116.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Carter Jensen Over 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -164512,12 +164512,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8333,
-      "profit": null,
+      "profit": 1.16,
       "raw_decision": "BET",
       "raw_edge": 37.04,
       "raw_probability": 0.8333,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -165582,7 +165582,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "mlb_player_props_hot_l10",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jacob Gonzalez Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -165685,12 +165685,12 @@
         "weather_factor": 1.01
       },
       "probability": 0.9167,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 38.4,
       "raw_probability": 0.9167,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -166445,7 +166445,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 126.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Riley Greene Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -166545,12 +166545,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 44.28,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -166838,7 +166838,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 185.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chandler Simpson Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -166938,12 +166938,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 53.44,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -167082,7 +167082,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 177.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Matt Vierling Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -167182,12 +167182,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 52.43,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -167326,7 +167326,7 @@
       "matchup": "Seattle Mariners @ Pittsburgh Pirates",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 176.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Spencer Horwitz Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -167426,12 +167426,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.76,
       "raw_decision": "BET",
       "raw_edge": 52.3,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -167570,7 +167570,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 191.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Chandler Simpson Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -167670,12 +167670,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 54.17,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -167692,7 +167692,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 169.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Miguel Vargas Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -167792,12 +167792,12 @@
         "weather_factor": 1.01
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 51.35,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -167963,7 +167963,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "mlb_player_props_season",
       "odds": 104.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "CJ Abrams Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -168061,12 +168061,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5702,
-      "profit": null,
+      "profit": 1.04,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5702,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -168233,7 +168233,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "mlb_player_props_season",
       "odds": 102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "James Wood Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -168331,12 +168331,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.575,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.575,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -168589,7 +168589,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "mlb_player_props_season",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Kyle Schwarber Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -168687,12 +168687,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6113,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 7.86,
       "raw_probability": 0.6113,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -168829,7 +168829,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_season",
       "odds": 117.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Griffin Jax Under 3.5 Hits Allowed",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -168923,12 +168923,12 @@
         "units": 1.0
       },
       "probability": 0.5408,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.5408,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -169301,7 +169301,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "mlb_player_props_season",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Noah Cameron Under 17.5 Outs Recorded",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -169395,12 +169395,12 @@
         "units": 1.0
       },
       "probability": 0.5344,
-      "profit": null,
+      "profit": 1.2,
       "raw_decision": "BET",
       "raw_edge": 7.99,
       "raw_probability": 0.5344,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -169941,7 +169941,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "scores24_mlb",
       "odds": -222.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (7,5) (Philadelphia Phillies @ Washington Nationals)",
       "pregame_snapshot": {
         "away_team": "Philadelphia Phillies",
@@ -169962,12 +169962,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.45045045045045046,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170027,7 +170027,7 @@
       "matchup": "Houston Astros @ Toronto Blue Jays",
       "model_key": "scores24_mlb",
       "odds": -159.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Toronto Blue Jays ML (Houston Astros @ Toronto Blue Jays)",
       "pregame_snapshot": {
         "away_team": "Houston Astros",
@@ -170048,12 +170048,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170070,7 +170070,7 @@
       "matchup": "Seattle Mariners @ Pittsburgh Pirates",
       "model_key": "scores24_mlb",
       "odds": -102.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Seattle Mariners ML (Seattle Mariners @ Pittsburgh Pirates)",
       "pregame_snapshot": {
         "away_team": "Seattle Mariners",
@@ -170091,12 +170091,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170156,7 +170156,7 @@
       "matchup": "New York Yankees @ Detroit Tigers",
       "model_key": "scores24_mlb",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Over (6,5) (New York Yankees @ Detroit Tigers)",
       "pregame_snapshot": {
         "away_team": "New York Yankees",
@@ -170177,12 +170177,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170242,7 +170242,7 @@
       "matchup": "Cleveland Guardians @ Chicago White Sox",
       "model_key": "scores24_mlb",
       "odds": -182.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (9,5) (Cleveland Guardians @ Chicago White Sox)",
       "pregame_snapshot": {
         "away_team": "Cleveland Guardians",
@@ -170263,12 +170263,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5494505494505495,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170285,7 +170285,7 @@
       "matchup": "Kansas City Royals @ Tampa Bay Rays",
       "model_key": "scores24_mlb",
       "odds": -189.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (6,5) (Kansas City Royals @ Tampa Bay Rays)",
       "pregame_snapshot": {
         "away_team": "Kansas City Royals",
@@ -170306,12 +170306,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5291005291005291,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170328,7 +170328,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "scores24_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total points Under (167,5) (Minnesota Lynx @ Washington Mystics)",
       "pregame_snapshot": {
         "away_team": "Minnesota Lynx",
@@ -170349,12 +170349,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -170500,7 +170500,7 @@
       "matchup": "Washington Nationals vs Philadelphia Phillies",
       "model_key": "sportsgambler_mlb",
       "odds": -141.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Philadelphia Phillies to Win (Washington Nationals vs Philadelphia Phillies)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170516,12 +170516,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7092198581560284,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170576,7 +170576,7 @@
       "matchup": "Tampa Bay Rays vs Kansas City Royals",
       "model_key": "sportsgambler_mlb",
       "odds": -156.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tampa Bay Rays to Win (Tampa Bay Rays vs Kansas City Royals)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170592,12 +170592,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6410256410256411,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170614,7 +170614,7 @@
       "matchup": "Pittsburgh Pirates vs Seattle Mariners",
       "model_key": "sportsgambler_mlb",
       "odds": -108.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Seattle Mariners to Win (Pittsburgh Pirates vs Seattle Mariners)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170630,12 +170630,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170652,7 +170652,7 @@
       "matchup": "Detroit Tigers vs New York Yankees",
       "model_key": "sportsgambler_mlb",
       "odds": 118.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "New York Yankees to Win (Detroit Tigers vs New York Yankees)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170668,12 +170668,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.18,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170690,7 +170690,7 @@
       "matchup": "Toronto Blue Jays vs Houston Astros",
       "model_key": "sportsgambler_mlb",
       "odds": 128.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Houston Astros to Win (Toronto Blue Jays vs Houston Astros)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170706,12 +170706,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.28,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170956,7 +170956,7 @@
       "matchup": "Washington Mystics vs Minnesota Lynx",
       "model_key": "sportsgambler_wnba",
       "odds": -112.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Lynx -8.5 (Washington Mystics vs Minnesota Lynx)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170972,12 +170972,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171108,7 +171108,7 @@
       "matchup": "Tampa Bay Rays vs Kansas City Royals",
       "model_key": "sportytrader_mlb",
       "odds": 123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Kansas City Royals ML (Rays vs Royals)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171124,12 +171124,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171146,7 +171146,7 @@
       "matchup": "Toronto Blue Jays vs Houston Astros",
       "model_key": "sportytrader_mlb",
       "odds": -163.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Toronto Blue Jays win the match (Blue Jays vs Astros)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171162,12 +171162,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171184,7 +171184,7 @@
       "matchup": "Washington Nationals vs Philadelphia Phillies",
       "model_key": "sportytrader_mlb",
       "odds": -104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Over 9.5 (Nationals vs Phillies)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171200,12 +171200,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171222,7 +171222,7 @@
       "matchup": "Pittsburgh Pirates vs Seattle Mariners",
       "model_key": "sportytrader_mlb",
       "odds": -109.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 7.5 Total Runs (Pirates vs Mariners)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171238,12 +171238,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9174311926605505,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171488,7 +171488,7 @@
       "matchup": "Washington Mystics vs Minnesota Lynx",
       "model_key": "sportytrader_wnba",
       "odds": -210.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Minnesota Lynx on the -4.5 line (Mystics vs Lynx)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171504,12 +171504,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171526,7 +171526,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Minnesota Lynx -8.5 (Minnesota Lynx @ Washington Mystics)",
       "pregame_snapshot": {
         "away_team": "Minnesota Lynx",
@@ -171568,12 +171568,12 @@
         "vegas": -8.5
       },
       "probability": 0.5616,
-      "profit": null,
+      "profit": -0.01,
       "raw_decision": "LEAN",
       "raw_edge": 18.22,
       "raw_probability": 0.706,
       "raw_units": 0.03,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.01
@@ -172815,7 +172815,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props",
       "odds": -127.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Michaela Onyenwere Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -172965,12 +172965,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6289,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.94,
       "raw_probability": 0.6289,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -173527,7 +173527,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_all_time",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Courtney Williams Over 4.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -173627,12 +173627,12 @@
         "units": 1.0
       },
       "probability": 0.6378,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 10.51,
       "raw_probability": 0.6378,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -173772,7 +173772,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_all_time",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Sonia Citron Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -173872,12 +173872,12 @@
         "units": 1.0
       },
       "probability": 0.6636,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 20.91,
       "raw_probability": 0.6636,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -173894,7 +173894,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_all_time",
       "odds": -134.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Michaela Onyenwere Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -174023,12 +174023,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6289,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.62,
       "raw_probability": 0.6289,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174414,7 +174414,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_all_time",
       "odds": -145.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Kayla McBride Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -174514,12 +174514,12 @@
         "units": 1.0
       },
       "probability": 0.7961,
-      "profit": null,
+      "profit": 0.6896551724137931,
       "raw_decision": "BET",
       "raw_edge": 20.43,
       "raw_probability": 0.7961,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174536,7 +174536,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Courtney Williams Over 4.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -174638,12 +174638,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 13.4,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174784,7 +174784,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -134.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Michaela Onyenwere Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -174915,12 +174915,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6289,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.62,
       "raw_probability": 0.6289,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175434,7 +175434,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -111.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Olivia Miles Over 18.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175536,12 +175536,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 0.9009009009009009,
       "raw_decision": "BET",
       "raw_edge": 14.06,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175558,7 +175558,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Shakira Austin Over 7.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175660,12 +175660,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 1.08,
       "raw_decision": "BET",
       "raw_edge": 10.26,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175682,7 +175682,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Nia Coffey Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175784,12 +175784,12 @@
         "units": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 19.84,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176187,7 +176187,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -152.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Kayla McBride Over 2.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176292,12 +176292,12 @@
         "units": 1.0
       },
       "probability": 0.8,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 19.68,
       "raw_probability": 0.8,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176442,7 +176442,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 152.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Michaela Onyenwere Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176547,12 +176547,12 @@
         "units": 1.0
       },
       "probability": 0.625,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 22.82,
       "raw_probability": 0.625,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176950,7 +176950,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -134.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Michaela Onyenwere Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -177084,12 +177084,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6289,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.62,
       "raw_probability": 0.6289,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177971,7 +177971,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_season",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Sonia Citron Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178070,12 +178070,12 @@
         "units": 1.0
       },
       "probability": 0.5286,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 7.41,
       "raw_probability": 0.5286,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178092,7 +178092,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_season",
       "odds": -113.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Natasha Howard Over 22.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178191,12 +178191,12 @@
         "units": 1.0
       },
       "probability": 0.605,
-      "profit": null,
+      "profit": 0.8849557522123894,
       "raw_decision": "BET",
       "raw_edge": 7.45,
       "raw_probability": 0.605,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178578,7 +178578,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_season",
       "odds": -133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Courtney Williams Over 19.5 Points + Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178677,12 +178677,12 @@
         "units": 1.0
       },
       "probability": 0.6258,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.5,
       "raw_probability": 0.6258,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178699,7 +178699,7 @@
       "matchup": "Minnesota Lynx @ Washington Mystics",
       "model_key": "wnba_player_props_season",
       "odds": -134.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Michaela Onyenwere Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -178828,12 +178828,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6289,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.62,
       "raw_probability": 0.6289,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -179084,9 +179084,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1624,
-    "pending_picks": 1170,
+    "decided_picks": 1677,
+    "pending_picks": 1116,
     "total_picks": 2844,
-    "trainable_decided_picks": 1109
+    "trainable_decided_picks": 1144
   }
 }
