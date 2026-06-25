@@ -157021,12 +157021,12 @@
         "team": "Athletics"
       },
       "probability": 0.5805,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": 15.04,
       "raw_probability": 0.6742,
       "raw_units": null,
-      "result": "pending",
+      "result": "push",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": null
@@ -162249,7 +162249,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props",
       "odds": -165.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Gage Jump Over 4.5 Strikeouts",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -162393,12 +162393,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.667,
-      "profit": null,
+      "profit": 0.6060606060606061,
       "raw_decision": "LEAN",
       "raw_edge": 4.43,
       "raw_probability": 0.667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -162536,7 +162536,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_all_time",
       "odds": 135.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Lawrence Butler Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -162635,12 +162635,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6445,
-      "profit": null,
+      "profit": 1.35,
       "raw_decision": "BET",
       "raw_edge": 21.9,
       "raw_probability": 0.6445,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -162657,7 +162657,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_all_time",
       "odds": 123.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Alex Freeland Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -162756,12 +162756,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6554,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 20.7,
       "raw_probability": 0.6554,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -162899,7 +162899,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_all_time",
       "odds": 131.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jeff McNeil Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -162998,12 +162998,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6804,
-      "profit": null,
+      "profit": 1.31,
       "raw_decision": "BET",
       "raw_edge": 24.75,
       "raw_probability": 0.6804,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -163141,7 +163141,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_all_time",
       "odds": 113.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jase Bowen Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -163240,12 +163240,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.7075,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 23.8,
       "raw_probability": 0.7075,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -164042,7 +164042,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_all_time",
       "odds": 119.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Eli White Under 0.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -164141,12 +164141,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6848,
-      "profit": null,
+      "profit": 1.19,
       "raw_decision": "BET",
       "raw_edge": 22.82,
       "raw_probability": 0.6848,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB All Time Props",
       "sport": "MLB",
       "units": 1.0
@@ -164288,7 +164288,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Josh Bell Over 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -164389,12 +164389,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 30.56,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -164811,7 +164811,7 @@
       "matchup": "Arizona Diamondbacks @ St. Louis Cardinals",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 160.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Ildemaro Vargas Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -164914,12 +164914,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 28.21,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -165182,7 +165182,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Byron Buxton Over 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -165283,12 +165283,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8333,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 34.31,
       "raw_probability": 0.8333,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -165707,7 +165707,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Miguel Andujar Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -165810,12 +165810,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 1.54,
       "raw_decision": "BET",
       "raw_edge": 27.3,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -165832,7 +165832,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 184.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Drake Baldwin Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -165935,12 +165935,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 1.84,
       "raw_decision": "BET",
       "raw_edge": 23.12,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -166076,7 +166076,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_hot_l10",
       "odds": 148.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Xander Bogaerts Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -166179,12 +166179,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 26.34,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Hot (L10) Props",
       "sport": "MLB",
       "units": 1.0
@@ -166201,7 +166201,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 126.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Kody Clemens Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -166301,12 +166301,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.26,
       "raw_decision": "BET",
       "raw_edge": 44.28,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -166716,7 +166716,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 173.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Fernando Tatis Jr. Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -166816,12 +166816,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.73,
       "raw_decision": "BET",
       "raw_edge": 51.9,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -167204,7 +167204,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "mlb_player_props_matchup_h2h",
       "odds": 178.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Ozzie Albies Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -167304,12 +167304,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 52.56,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Matchup (H2H) Props",
       "sport": "MLB",
       "units": 1.0
@@ -168709,7 +168709,7 @@
       "matchup": "Arizona Diamondbacks @ St. Louis Cardinals",
       "model_key": "mlb_player_props_season",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Corbin Carroll Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -168807,12 +168807,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.557,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 7.16,
       "raw_probability": 0.557,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -169065,7 +169065,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "mlb_player_props_season",
       "odds": 103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Shea Langeliers Over 1.5 Total Bases",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -169163,12 +169163,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.5721,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 7.95,
       "raw_probability": 0.5721,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLB Season Props",
       "sport": "MLB",
       "units": 1.0
@@ -169726,7 +169726,7 @@
       "matchup": "Milwaukee Brewers @ Cincinnati Reds",
       "model_key": "scores24_mlb",
       "odds": -143.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers ML (Milwaukee Brewers @ Cincinnati Reds)",
       "pregame_snapshot": {
         "away_team": "Milwaukee Brewers",
@@ -169747,12 +169747,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6993006993006993,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -169769,7 +169769,7 @@
       "matchup": "Arizona Diamondbacks @ St. Louis Cardinals",
       "model_key": "scores24_mlb",
       "odds": -137.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (8,5) (Arizona Diamondbacks @ St. Louis Cardinals)",
       "pregame_snapshot": {
         "away_team": "Arizona Diamondbacks",
@@ -169790,12 +169790,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7299270072992701,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -169984,7 +169984,7 @@
       "matchup": "Los Angeles Dodgers @ Minnesota Twins",
       "model_key": "scores24_mlb",
       "odds": -161.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Los Angeles Dodgers ML (Los Angeles Dodgers @ Minnesota Twins)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Dodgers",
@@ -170005,12 +170005,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6211180124223602,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170113,7 +170113,7 @@
       "matchup": "Athletics @ San Francisco Giants",
       "model_key": "scores24_mlb",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (9,5) (Athletics @ San Francisco Giants)",
       "pregame_snapshot": {
         "away_team": "Athletics",
@@ -170134,12 +170134,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6493506493506493,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170199,7 +170199,7 @@
       "matchup": "Atlanta Braves @ San Diego Padres",
       "model_key": "scores24_mlb",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Atlanta Braves ML (Atlanta Braves @ San Diego Padres)",
       "pregame_snapshot": {
         "away_team": "Atlanta Braves",
@@ -170220,12 +170220,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -170371,7 +170371,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "scores24_wnba",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Portland Fire (W) ML (Portland Fire @ Chicago Sky)",
       "pregame_snapshot": {
         "away_team": "Portland Fire",
@@ -170392,12 +170392,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -170414,7 +170414,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "scores24_wnba",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Phoenix Mercury (W) Handicap (+9,5) (Phoenix Mercury @ Indiana Fever)",
       "pregame_snapshot": {
         "away_team": "Phoenix Mercury",
@@ -170435,12 +170435,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -170457,7 +170457,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "scores24_wnba",
       "odds": -119.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Atlanta Dream (W) Total points Over (83,5) (Atlanta Dream @ Golden State Valkyries)",
       "pregame_snapshot": {
         "away_team": "Atlanta Dream",
@@ -170478,12 +170478,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -170728,7 +170728,7 @@
       "matchup": "Minnesota Twins vs Los Angeles Dodgers",
       "model_key": "sportsgambler_mlb",
       "odds": 145.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Minnesota Twins to Win (Minnesota Twins vs Los Angeles Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170744,12 +170744,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170766,7 +170766,7 @@
       "matchup": "San Francisco Giants vs Athletics",
       "model_key": "sportsgambler_mlb",
       "odds": 108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "San Francisco Giants to Win (San Francisco Giants vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170782,12 +170782,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.08,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170804,7 +170804,7 @@
       "matchup": "St. Louis Cardinals vs Arizona Diamondbacks",
       "model_key": "sportsgambler_mlb",
       "odds": 107.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Arizona Diamondbacks to Win (St. Louis Cardinals vs Arizona Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170820,12 +170820,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.07,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170842,7 +170842,7 @@
       "matchup": "Cincinnati Reds vs Milwaukee Brewers",
       "model_key": "sportsgambler_mlb",
       "odds": -143.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers to Win (Cincinnati Reds vs Milwaukee Brewers)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170858,12 +170858,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6993006993006993,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170880,7 +170880,7 @@
       "matchup": "San Diego Padres vs Atlanta Braves",
       "model_key": "sportsgambler_mlb",
       "odds": 112.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "San Diego Padres to Win (San Diego Padres vs Atlanta Braves)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170896,12 +170896,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.12,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -170918,7 +170918,7 @@
       "matchup": "Indiana Fever vs Phoenix Mercury",
       "model_key": "sportsgambler_wnba",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Fever -7.5 (Indiana Fever vs Phoenix Mercury)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -170934,12 +170934,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -170994,7 +170994,7 @@
       "matchup": "Golden State Valkyries vs Atlanta Dream",
       "model_key": "sportsgambler_wnba",
       "odds": -139.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Dream Moneyline (Golden State Valkyries vs Atlanta Dream)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171010,12 +171010,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171032,7 +171032,7 @@
       "matchup": "Chicago Sky vs Portland Fire",
       "model_key": "sportsgambler_wnba",
       "odds": -112.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Fire +2.5 (Chicago Sky vs Portland Fire)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171048,12 +171048,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171070,7 +171070,7 @@
       "matchup": "San Francisco Giants vs Athletics",
       "model_key": "sportytrader_mlb",
       "odds": -117.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Athletics ML (Giants vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171086,12 +171086,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171260,7 +171260,7 @@
       "matchup": "Minnesota Twins vs Los Angeles Dodgers",
       "model_key": "sportytrader_mlb",
       "odds": -175.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Dodgers ML (Twins vs Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171276,12 +171276,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5714285714285714,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171298,7 +171298,7 @@
       "matchup": "San Diego Padres vs Atlanta Braves",
       "model_key": "sportytrader_mlb",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Braves -120 (Padres vs Braves)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171314,12 +171314,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -171374,7 +171374,7 @@
       "matchup": "Indiana Fever vs Phoenix Mercury",
       "model_key": "sportytrader_wnba",
       "odds": 430.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Indiana Fever to cover the -5.5 spread (Fever vs Mercury)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171390,12 +171390,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171412,7 +171412,7 @@
       "matchup": "Chicago Sky vs Portland Fire",
       "model_key": "sportytrader_wnba",
       "odds": -116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 170.5 (Sky vs Fire)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171428,12 +171428,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171450,7 +171450,7 @@
       "matchup": "Golden State Valkyries vs Atlanta Dream",
       "model_key": "sportytrader_wnba",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Atlanta Dream ML (Valkyries vs Dream)",
       "pregame_snapshot": {
         "date": "2026-06-24",
@@ -171466,12 +171466,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -171646,7 +171646,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 171.5 (Portland Fire vs Chicago Sky)",
       "pregame_snapshot": {
         "away_team": "Portland Fire",
@@ -171682,12 +171682,12 @@
         "vegas": 171.5
       },
       "probability": 0.6022,
-      "profit": null,
+      "profit": -0.02,
       "raw_decision": "LEAN",
       "raw_edge": 24.14,
       "raw_probability": 0.7652,
       "raw_units": 0.04,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -171822,7 +171822,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 172.5 (Portland Fire vs Chicago Sky)",
       "pregame_snapshot": {
         "away_team": "Portland Fire",
@@ -171858,12 +171858,12 @@
         "vegas": 172.5
       },
       "probability": 0.6194,
-      "profit": null,
+      "profit": -0.02,
       "raw_decision": "LEAN",
       "raw_edge": 26.43,
       "raw_probability": 0.7881,
       "raw_units": 0.04,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -172110,7 +172110,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 170.5 (Portland Fire vs Chicago Sky)",
       "pregame_snapshot": {
         "away_team": "Portland Fire",
@@ -172146,12 +172146,12 @@
         "vegas": 170.5
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -0.02,
       "raw_decision": "LEAN",
       "raw_edge": 21.46,
       "raw_probability": 0.7384,
       "raw_units": 0.04,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -172282,7 +172282,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Portland Fire +4.5 (Portland Fire @ Chicago Sky)",
       "pregame_snapshot": {
         "away_team": "Portland Fire",
@@ -172320,12 +172320,12 @@
         "vegas": 4.5
       },
       "probability": 0.5559,
-      "profit": null,
+      "profit": -0.03,
       "raw_decision": "BET",
       "raw_edge": 17.34,
       "raw_probability": 0.6972,
       "raw_units": 0.05,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.03
@@ -172644,7 +172644,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props",
       "odds": -137.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Alyssa Thomas Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -172793,12 +172793,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6086,
-      "profit": null,
+      "profit": 0.7299270072992701,
       "raw_decision": "LEAN",
       "raw_edge": 3.05,
       "raw_probability": 0.6086,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -172987,7 +172987,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props",
       "odds": -127.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Janelle Salaun Over 11.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -173136,12 +173136,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6291,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.96,
       "raw_probability": 0.6291,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -173158,7 +173158,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_all_time",
       "odds": 125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Natasha Cloud Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -173261,12 +173261,12 @@
         "units": 1.0
       },
       "probability": 0.5456,
-      "profit": null,
+      "profit": 1.25,
       "raw_decision": "BET",
       "raw_edge": 10.12,
       "raw_probability": 0.5456,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -173283,7 +173283,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_all_time",
       "odds": -102.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Gabby Williams Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -173383,12 +173383,12 @@
         "units": 1.0
       },
       "probability": 0.5869,
-      "profit": null,
+      "profit": 0.9803921568627451,
       "raw_decision": "BET",
       "raw_edge": 8.19,
       "raw_probability": 0.5869,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -173405,7 +173405,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_all_time",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jordin Canada Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -173505,12 +173505,12 @@
         "units": 1.0
       },
       "probability": 0.7422,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 24.22,
       "raw_probability": 0.7422,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -173649,7 +173649,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_all_time",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Carla Leite Over 2.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -173750,12 +173750,12 @@
         "units": 1.0
       },
       "probability": 0.5832,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 9.77,
       "raw_probability": 0.5832,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174045,7 +174045,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_all_time",
       "odds": 124.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Bridget Carleton Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -174145,12 +174145,12 @@
         "units": 1.0
       },
       "probability": 0.5609,
-      "profit": null,
+      "profit": 1.24,
       "raw_decision": "BET",
       "raw_edge": 11.45,
       "raw_probability": 0.5609,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174167,7 +174167,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_all_time",
       "odds": 114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Kamilla Cardoso Over 8.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -174270,12 +174270,12 @@
         "units": 1.0
       },
       "probability": 0.5476,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.03,
       "raw_probability": 0.5476,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174292,7 +174292,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_all_time",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Kahleah Copper Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -174392,12 +174392,12 @@
         "units": 1.0
       },
       "probability": 0.6598,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 15.98,
       "raw_probability": 0.6598,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA All Time Props",
       "sport": "WNBA",
       "units": 1.0
@@ -174660,7 +174660,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -126.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Alyssa Thomas Over 8.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -174762,12 +174762,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 10.91,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175062,7 +175062,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 134.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Emily Engstler Over 5.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175164,12 +175164,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 15.6,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175186,7 +175186,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 115.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Angel Reese Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175288,12 +175288,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 20.16,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175310,7 +175310,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_hot_l10",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Angel Reese Over 13.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175412,12 +175412,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 13.18,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175806,7 +175806,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_hot_l10",
       "odds": 125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Natasha Cloud Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -175911,12 +175911,12 @@
         "units": 1.0
       },
       "probability": 0.5833,
-      "profit": null,
+      "profit": 1.25,
       "raw_decision": "BET",
       "raw_edge": 13.89,
       "raw_probability": 0.5833,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Hot (L10) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -175933,7 +175933,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -113.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Naz Hillmon Over 8.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176038,12 +176038,12 @@
         "units": 1.0
       },
       "probability": 0.8,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 26.95,
       "raw_probability": 0.8,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176060,7 +176060,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jordin Canada Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176165,12 +176165,12 @@
         "units": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 25.0,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176314,7 +176314,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -127.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Caitlin Clark Over 8.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176420,12 +176420,12 @@
         "units": 1.0
       },
       "probability": 0.8333,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 27.39,
       "raw_probability": 0.8333,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176569,7 +176569,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Alyssa Thomas Over 7.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176674,12 +176674,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 17.65,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176696,7 +176696,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Monique Billings Over 7.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176801,12 +176801,12 @@
         "units": 1.0
       },
       "probability": 0.6667,
-      "profit": null,
+      "profit": 1.03,
       "raw_decision": "BET",
       "raw_edge": 17.41,
       "raw_probability": 0.6667,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -176823,7 +176823,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "DeWanna Bonner Over 10.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -176928,12 +176928,12 @@
         "units": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 0.970873786407767,
       "raw_decision": "BET",
       "raw_edge": 24.26,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177106,7 +177106,7 @@
       "matchup": "Portland Fire @ Chicago Sky",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 106.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Bridget Carleton Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177211,12 +177211,12 @@
         "units": 1.0
       },
       "probability": 0.7,
-      "profit": null,
+      "profit": 1.06,
       "raw_decision": "BET",
       "raw_edge": 21.46,
       "raw_probability": 0.7,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177233,7 +177233,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": 103.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Naz Hillmon Over 9.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177338,12 +177338,12 @@
         "units": 1.0
       },
       "probability": 0.8,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 30.74,
       "raw_probability": 0.8,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177360,7 +177360,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_matchup_h2h",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Rhyne Howard Over 3.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177465,12 +177465,12 @@
         "units": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 20.45,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Matchup (H2H) Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177487,7 +177487,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_season",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Angel Reese Over 25.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177586,12 +177586,12 @@
         "units": 1.0
       },
       "probability": 0.6038,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.6038,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177608,7 +177608,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_season",
       "odds": 109.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Gabby Williams Over 19.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177707,12 +177707,12 @@
         "units": 1.0
       },
       "probability": 0.5278,
-      "profit": null,
+      "profit": 1.09,
       "raw_decision": "LEAN",
       "raw_edge": 4.93,
       "raw_probability": 0.5278,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177729,7 +177729,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_season",
       "odds": 101.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Kahleah Copper Over 3.5 Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177828,12 +177828,12 @@
         "units": 1.0
       },
       "probability": 0.5445,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 4.7,
       "raw_probability": 0.5445,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -177850,7 +177850,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_season",
       "odds": -119.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Allisha Gray Over 20.5 Points + Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -177949,12 +177949,12 @@
         "units": 1.0
       },
       "probability": 0.6096,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.62,
       "raw_probability": 0.6096,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178213,7 +178213,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_season",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Aliyah Boston Over 16.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178313,12 +178313,12 @@
         "units": 1.0
       },
       "probability": 0.5569,
-      "profit": null,
+      "profit": 0.970873786407767,
       "raw_decision": "LEAN",
       "raw_edge": 4.95,
       "raw_probability": 0.5569,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178335,7 +178335,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_season",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jordin Canada Over 6.5 Assists",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178434,12 +178434,12 @@
         "units": 1.0
       },
       "probability": 0.58,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.0,
       "raw_probability": 0.58,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178456,7 +178456,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_season",
       "odds": -113.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Naz Hillmon Over 8.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178556,12 +178556,12 @@
         "units": 1.0
       },
       "probability": 0.5838,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.33,
       "raw_probability": 0.5838,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178850,7 +178850,7 @@
       "matchup": "Phoenix Mercury @ Indiana Fever",
       "model_key": "wnba_player_props_season",
       "odds": 121.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Aliyah Boston Over 17.5 Points",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -178950,12 +178950,12 @@
         "units": 1.0
       },
       "probability": 0.5318,
-      "profit": null,
+      "profit": 1.21,
       "raw_decision": "BET",
       "raw_edge": 7.93,
       "raw_probability": 0.5318,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -178972,7 +178972,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "wnba_player_props_season",
       "odds": -109.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Gabby Williams Over 18.5 Points + Rebounds",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -179071,12 +179071,12 @@
         "units": 1.0
       },
       "probability": 0.5735,
-      "profit": null,
+      "profit": 0.9174311926605505,
       "raw_decision": "LEAN",
       "raw_edge": 5.2,
       "raw_probability": 0.5735,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Season Props",
       "sport": "WNBA",
       "units": 1.0
@@ -179084,9 +179084,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1677,
-    "pending_picks": 1116,
+    "decided_picks": 1752,
+    "pending_picks": 1040,
     "total_picks": 2844,
-    "trainable_decided_picks": 1144
+    "trainable_decided_picks": 1197
   }
 }
