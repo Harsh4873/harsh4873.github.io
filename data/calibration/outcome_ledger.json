@@ -182101,7 +182101,7 @@
       "matchup": "New York Yankees @ Boston Red Sox",
       "model_key": "mlb_player_props",
       "odds": -177.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Max Schuemann Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -182250,12 +182250,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6912,
-      "profit": null,
+      "profit": 0.5649717514124294,
       "raw_decision": "LEAN",
       "raw_edge": 5.22,
       "raw_probability": 0.6912,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -182272,7 +182272,7 @@
       "matchup": "Texas Rangers @ Toronto Blue Jays",
       "model_key": "mlb_player_props",
       "odds": -176.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Myles Straw Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -182420,12 +182420,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.6962,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.85,
       "raw_probability": 0.6962,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -182442,7 +182442,7 @@
       "matchup": "Houston Astros @ Detroit Tigers",
       "model_key": "mlb_player_props",
       "odds": -156.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Troy Melton Over 3.5 Strikeouts",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -182587,12 +182587,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6878,
-      "profit": null,
+      "profit": 0.6410256410256411,
       "raw_decision": "BET",
       "raw_edge": 7.84,
       "raw_probability": 0.6878,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -182609,7 +182609,7 @@
       "matchup": "Chicago Cubs @ New York Mets",
       "model_key": "scores24_mlb",
       "odds": -137.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Over (7,5) (Chicago Cubs @ New York Mets)",
       "pregame_snapshot": {
         "away_team": "Chicago Cubs",
@@ -182630,12 +182630,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -182652,7 +182652,7 @@
       "matchup": "Houston Astros @ Detroit Tigers",
       "model_key": "scores24_mlb",
       "odds": -122.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Detroit Tigers ML (Houston Astros @ Detroit Tigers)",
       "pregame_snapshot": {
         "away_team": "Houston Astros",
@@ -182673,12 +182673,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -182781,7 +182781,7 @@
       "matchup": "Texas Rangers @ Toronto Blue Jays",
       "model_key": "scores24_mlb",
       "odds": -169.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Texas Rangers Handicap (+1,5) (Texas Rangers @ Toronto Blue Jays)",
       "pregame_snapshot": {
         "away_team": "Texas Rangers",
@@ -182802,12 +182802,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.591715976331361,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -182824,7 +182824,7 @@
       "matchup": "New York Yankees @ Boston Red Sox",
       "model_key": "scores24_mlb",
       "odds": -156.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Yankees ML (New York Yankees @ Boston Red Sox)",
       "pregame_snapshot": {
         "away_team": "New York Yankees",
@@ -182845,12 +182845,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -182910,7 +182910,7 @@
       "matchup": "Philadelphia Phillies @ Washington Nationals",
       "model_key": "scores24_mlb",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Under (8,5) (Philadelphia Phillies @ Washington Nationals)",
       "pregame_snapshot": {
         "away_team": "Philadelphia Phillies",
@@ -182931,12 +182931,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -182974,12 +182974,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "push",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -182996,7 +182996,7 @@
       "matchup": "Dallas Wings @ Las Vegas Aces",
       "model_key": "scores24_wnba",
       "odds": -169.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Las Vegas Aces (W) ML (Dallas Wings @ Las Vegas Aces)",
       "pregame_snapshot": {
         "away_team": "Dallas Wings",
@@ -183017,12 +183017,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.591715976331361,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183039,7 +183039,7 @@
       "matchup": "New York Liberty @ Seattle Storm",
       "model_key": "scores24_wnba",
       "odds": -139.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Seattle Storm (W) Handicap (+15,5) (New York Liberty @ Seattle Storm)",
       "pregame_snapshot": {
         "away_team": "New York Liberty",
@@ -183060,12 +183060,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7194244604316546,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183082,7 +183082,7 @@
       "matchup": "Los Angeles Sparks @ Toronto Tempo",
       "model_key": "scores24_wnba",
       "odds": 133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total points Under (180,5) (Los Angeles Sparks @ Toronto Tempo)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Sparks",
@@ -183103,12 +183103,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183125,7 +183125,7 @@
       "matchup": "Detroit Tigers vs Houston Astros",
       "model_key": "sportsgambler_mlb",
       "odds": -116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Detroit Tigers to Win (Detroit Tigers vs Houston Astros)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183141,12 +183141,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183179,12 +183179,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "push",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183201,7 +183201,7 @@
       "matchup": "Boston Red Sox vs New York Yankees",
       "model_key": "sportsgambler_mlb",
       "odds": -167.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Yankees to Win (Boston Red Sox vs New York Yankees)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183217,12 +183217,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183239,7 +183239,7 @@
       "matchup": "Toronto Blue Jays vs Texas Rangers",
       "model_key": "sportsgambler_mlb",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Toronto Blue Jays to Win (Toronto Blue Jays vs Texas Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183255,12 +183255,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183277,7 +183277,7 @@
       "matchup": "New York Mets vs Chicago Cubs",
       "model_key": "sportsgambler_mlb",
       "odds": -114.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Mets to Win (New York Mets vs Chicago Cubs)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183293,12 +183293,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183315,7 +183315,7 @@
       "matchup": "Washington Nationals vs Philadelphia Phillies",
       "model_key": "sportsgambler_mlb",
       "odds": -189.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Philadelphia Phillies to Win (Washington Nationals vs Philadelphia Phillies)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183331,12 +183331,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5291005291005291,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183353,7 +183353,7 @@
       "matchup": "Las Vegas Aces vs Dallas Wings",
       "model_key": "sportsgambler_wnba",
       "odds": -108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Aces -5.5 (Las Vegas Aces vs Dallas Wings)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183369,12 +183369,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9259259259259259,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183391,7 +183391,7 @@
       "matchup": "Toronto Tempo vs Los Angeles Sparks",
       "model_key": "sportsgambler_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tempo Moneyline (Toronto Tempo vs Los Angeles Sparks)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183407,12 +183407,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183429,7 +183429,7 @@
       "matchup": "Seattle Storm vs New York Liberty",
       "model_key": "sportsgambler_wnba",
       "odds": -104.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Liberty -12.5 (Seattle Storm vs New York Liberty)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183445,12 +183445,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183467,7 +183467,7 @@
       "matchup": "New York Mets vs Chicago Cubs",
       "model_key": "sportytrader_mlb",
       "odds": 158.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Cubs -1.5 (Mets vs Cubs)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183483,12 +183483,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183505,7 +183505,7 @@
       "matchup": "Toronto Blue Jays vs Texas Rangers",
       "model_key": "sportytrader_mlb",
       "odds": 129.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Texas ML (Blue Jays vs Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183521,12 +183521,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.29,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183543,7 +183543,7 @@
       "matchup": "Washington Nationals vs Philadelphia Phillies",
       "model_key": "sportytrader_mlb",
       "odds": -186.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Philadelphia Phillies ML (Nationals vs Phillies)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183559,12 +183559,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5376344086021505,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183581,7 +183581,7 @@
       "matchup": "Toronto Blue Jays vs Texas Rangers",
       "model_key": "sportytrader_mlb",
       "odds": -118.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 7.5 Total Runs (Blue Jays vs Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183597,12 +183597,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.847457627118644,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -183660,7 +183660,7 @@
       "matchup": "Seattle Storm vs New York Liberty",
       "model_key": "sportytrader_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Storm +12.5 (Storm vs Liberty)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183676,12 +183676,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183698,7 +183698,7 @@
       "matchup": "Las Vegas Aces vs Dallas Wings",
       "model_key": "sportytrader_wnba",
       "odds": -217.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Las Vegas Aces on the moneyline (Aces vs Wings)",
       "pregame_snapshot": {
         "date": "2026-06-25",
@@ -183714,12 +183714,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.4608294930875576,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -183736,7 +183736,7 @@
       "matchup": "New York Liberty @ Seattle Storm",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Liberty -11.5 (New York Liberty @ Seattle Storm)",
       "pregame_snapshot": {
         "away_team": "New York Liberty",
@@ -183774,12 +183774,12 @@
         "vegas": -11.5
       },
       "probability": 0.5615,
-      "profit": null,
+      "profit": -0.03,
       "raw_decision": "BET",
       "raw_edge": 19.89,
       "raw_probability": 0.7227,
       "raw_units": 0.05,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.03
@@ -183852,7 +183852,7 @@
       "matchup": "Dallas Wings @ Las Vegas Aces",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Dallas Wings +5.5 (Dallas Wings @ Las Vegas Aces)",
       "pregame_snapshot": {
         "away_team": "Dallas Wings",
@@ -183890,12 +183890,12 @@
         "vegas": 5.5
       },
       "probability": 0.5566,
-      "profit": null,
+      "profit": -0.03,
       "raw_decision": "BET",
       "raw_edge": 18.78,
       "raw_probability": 0.7116,
       "raw_units": 0.05,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.03
@@ -184026,7 +184026,7 @@
       "matchup": "Los Angeles Sparks @ Toronto Tempo",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 180.5 (Los Angeles Sparks vs Toronto Tempo)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Sparks",
@@ -184062,12 +184062,12 @@
         "vegas": 180.5
       },
       "probability": 0.5619,
-      "profit": null,
+      "profit": -0.01,
       "raw_decision": "LEAN",
       "raw_edge": 19.94,
       "raw_probability": 0.7232,
       "raw_units": 0.03,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.01
@@ -184144,7 +184144,7 @@
       "matchup": "New York Liberty @ Seattle Storm",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Liberty -8.5 (New York Liberty @ Seattle Storm)",
       "pregame_snapshot": {
         "away_team": "New York Liberty",
@@ -184186,12 +184186,12 @@
         "vegas": -8.5
       },
       "probability": 0.5773,
-      "profit": null,
+      "profit": -0.02,
       "raw_decision": "LEAN",
       "raw_edge": 22.27,
       "raw_probability": 0.7465,
       "raw_units": 0.04,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -184610,7 +184610,7 @@
       "matchup": "Dallas Wings @ Las Vegas Aces",
       "model_key": "wnba_player_props",
       "odds": -128.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Chelsea Gray Over 11.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -184762,12 +184762,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6798,
-      "profit": null,
+      "profit": 0.78125,
       "raw_decision": "BET",
       "raw_edge": 11.84,
       "raw_probability": 0.6798,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -184775,9 +184775,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1757,
-    "pending_picks": 1138,
+    "decided_picks": 1787,
+    "pending_picks": 1106,
     "total_picks": 2947,
-    "trainable_decided_picks": 1199
+    "trainable_decided_picks": 1207
   }
 }
