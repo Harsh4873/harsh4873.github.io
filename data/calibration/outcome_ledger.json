@@ -190512,7 +190512,7 @@
       "matchup": "Los Angeles Dodgers @ San Diego Padres",
       "model_key": "scores24_mlb",
       "odds": -222.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (9,5) (Los Angeles Dodgers @ San Diego Padres)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Dodgers",
@@ -190533,12 +190533,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.45045045045045046,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -190598,7 +190598,7 @@
       "matchup": "Athletics @ Los Angeles Angels",
       "model_key": "scores24_mlb",
       "odds": -167.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Under (9,5) (Athletics @ Los Angeles Angels)",
       "pregame_snapshot": {
         "away_team": "Athletics",
@@ -190619,12 +190619,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -191071,7 +191071,7 @@
       "matchup": "Atlanta Dream @ Golden State Valkyries",
       "model_key": "scores24_wnba",
       "odds": -189.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total points Over (156,5) (Atlanta Dream @ Golden State Valkyries)",
       "pregame_snapshot": {
         "away_team": "Atlanta Dream",
@@ -191092,12 +191092,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -191352,7 +191352,7 @@
       "matchup": "San Diego Padres vs Los Angeles Dodgers",
       "model_key": "sportsgambler_mlb",
       "odds": -156.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Los Angeles Dodgers to Win (San Diego Padres vs Los Angeles Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-26",
@@ -191368,12 +191368,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -191694,7 +191694,7 @@
       "matchup": "Los Angeles Angels vs Athletics",
       "model_key": "sportsgambler_mlb",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Los Angeles Angels to Win (Los Angeles Angels vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-06-26",
@@ -191710,12 +191710,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -191770,7 +191770,7 @@
       "matchup": "Golden State Valkyries vs Atlanta Dream",
       "model_key": "sportsgambler_wnba",
       "odds": -108.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Valkyries Moneyline (Golden State Valkyries vs Atlanta Dream)",
       "pregame_snapshot": {
         "date": "2026-06-26",
@@ -191786,12 +191786,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9259259259259259,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -191998,7 +191998,7 @@
       "matchup": "San Diego Padres vs Los Angeles Dodgers",
       "model_key": "sportytrader_mlb",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 7.5 (Padres vs Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-26",
@@ -192014,12 +192014,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8695652173913043,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -192036,7 +192036,7 @@
       "matchup": "San Francisco Giants vs Atlanta Braves",
       "model_key": "sportytrader_mlb",
       "odds": -116.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Braves ML (Giants vs Braves)",
       "pregame_snapshot": {
         "date": "2026-06-26",
@@ -192052,12 +192052,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8620689655172413,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -192340,7 +192340,7 @@
       "matchup": "Golden State Valkyries vs Atlanta Dream",
       "model_key": "sportytrader_wnba",
       "odds": -170.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Atlanta Dream on the +3.5 line (Valkyries vs Dream)",
       "pregame_snapshot": {
         "date": "2026-06-26",
@@ -192356,12 +192356,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5882352941176471,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -193353,8 +193353,8 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1831,
-    "pending_picks": 1225,
+    "decided_picks": 1840,
+    "pending_picks": 1216,
     "total_picks": 3112,
     "trainable_decided_picks": 1214
   }
