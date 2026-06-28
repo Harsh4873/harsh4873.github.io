@@ -198928,7 +198928,7 @@
       "matchup": "Los Angeles Dodgers @ San Diego Padres",
       "model_key": "scores24_mlb",
       "odds": -222.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Under (9,5) (Los Angeles Dodgers @ San Diego Padres)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Dodgers",
@@ -198949,12 +198949,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199229,7 +199229,7 @@
       "matchup": "Athletics @ Los Angeles Angels",
       "model_key": "scores24_mlb",
       "odds": -167.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (9,5) (Athletics @ Los Angeles Angels)",
       "pregame_snapshot": {
         "away_team": "Athletics",
@@ -199250,12 +199250,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5988023952095808,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199315,7 +199315,7 @@
       "matchup": "Washington Nationals @ Baltimore Orioles",
       "model_key": "scores24_mlb",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles ML (Washington Nationals @ Baltimore Orioles)",
       "pregame_snapshot": {
         "away_team": "Washington Nationals",
@@ -199336,12 +199336,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199401,7 +199401,7 @@
       "matchup": "Atlanta Braves @ San Francisco Giants",
       "model_key": "scores24_mlb",
       "odds": -169.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "San Francisco Giants Handicap (+1,5) (Atlanta Braves @ San Francisco Giants)",
       "pregame_snapshot": {
         "away_team": "Atlanta Braves",
@@ -199422,12 +199422,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.591715976331361,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199444,7 +199444,7 @@
       "matchup": "Colorado Rockies @ Minnesota Twins",
       "model_key": "scores24_mlb",
       "odds": -141.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (8,5) (Colorado Rockies @ Minnesota Twins)",
       "pregame_snapshot": {
         "away_team": "Colorado Rockies",
@@ -199465,12 +199465,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7092198581560284,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199573,7 +199573,7 @@
       "matchup": "Los Angeles Sparks @ Indiana Fever",
       "model_key": "scores24_wnba",
       "odds": -143.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total points Under (179,5) (Los Angeles Sparks @ Indiana Fever)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Sparks",
@@ -199594,12 +199594,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -199616,7 +199616,7 @@
       "matchup": "Atlanta Dream @ Seattle Storm",
       "model_key": "scores24_wnba",
       "odds": -137.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total points Under (168,5) (Atlanta Dream @ Seattle Storm)",
       "pregame_snapshot": {
         "away_team": "Atlanta Dream",
@@ -199637,12 +199637,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -199659,7 +199659,7 @@
       "matchup": "Baltimore Orioles vs Washington Nationals",
       "model_key": "sportsgambler_mlb",
       "odds": 102.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Washington Nationals to Win (Baltimore Orioles vs Washington Nationals)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199675,12 +199675,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.02,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199773,7 +199773,7 @@
       "matchup": "Los Angeles Angels vs Athletics",
       "model_key": "sportsgambler_mlb",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Athletics to Win (Los Angeles Angels vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199789,12 +199789,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199887,7 +199887,7 @@
       "matchup": "Minnesota Twins vs Colorado Rockies",
       "model_key": "sportsgambler_mlb",
       "odds": -147.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Minnesota Twins to Win (Minnesota Twins vs Colorado Rockies)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199903,12 +199903,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199925,7 +199925,7 @@
       "matchup": "San Diego Padres vs Los Angeles Dodgers",
       "model_key": "sportsgambler_mlb",
       "odds": 155.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "San Diego Padres to Win (San Diego Padres vs Los Angeles Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199941,12 +199941,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199963,7 +199963,7 @@
       "matchup": "San Francisco Giants vs Atlanta Braves",
       "model_key": "sportsgambler_mlb",
       "odds": -130.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "San Francisco Giants to Win (San Francisco Giants vs Atlanta Braves)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199979,12 +199979,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7692307692307693,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200001,7 +200001,7 @@
       "matchup": "Indiana Fever vs Los Angeles Sparks",
       "model_key": "sportsgambler_wnba",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 178.5 Points (Indiana Fever vs Los Angeles Sparks)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200017,12 +200017,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9523809523809523,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -200039,7 +200039,7 @@
       "matchup": "Seattle Storm vs Atlanta Dream",
       "model_key": "sportsgambler_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 166.5 Points (Seattle Storm vs Atlanta Dream)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200055,12 +200055,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -200077,7 +200077,7 @@
       "matchup": "Baltimore Orioles vs Washington Nationals",
       "model_key": "sportytrader_mlb",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Washington Nationals win the match (Orioles vs Nationals)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200093,12 +200093,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8333333333333334,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200153,7 +200153,7 @@
       "matchup": "Minnesota Twins vs Colorado Rockies",
       "model_key": "sportytrader_mlb",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 9.0 (Twins vs Rockies)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200169,12 +200169,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8695652173913043,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200191,7 +200191,7 @@
       "matchup": "San Diego Padres vs Los Angeles Dodgers",
       "model_key": "sportytrader_mlb",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 7.5 (Padres vs Dodgers)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200207,12 +200207,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8695652173913043,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200229,7 +200229,7 @@
       "matchup": "San Francisco Giants vs Atlanta Braves",
       "model_key": "sportytrader_mlb",
       "odds": -116.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Braves ML (Giants vs Braves)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200245,12 +200245,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200305,7 +200305,7 @@
       "matchup": "Seattle Storm vs Atlanta Dream",
       "model_key": "sportytrader_wnba",
       "odds": -182.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Seattle Storm to cover the +10.5 spread (Storm vs Dream)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200321,12 +200321,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5494505494505495,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -200645,7 +200645,7 @@
       "matchup": "Atlanta Dream @ Seattle Storm",
       "model_key": "wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Atlanta Dream -7.5 (Atlanta Dream @ Seattle Storm)",
       "pregame_snapshot": {
         "away_team": "Atlanta Dream",
@@ -200683,12 +200683,12 @@
         "vegas": -7.5
       },
       "probability": 0.5637,
-      "profit": null,
+      "profit": -0.03,
       "raw_decision": "BET",
       "raw_edge": 20.22,
       "raw_probability": 0.726,
       "raw_units": 0.06,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.03
@@ -201158,9 +201158,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1862,
-    "pending_picks": 1343,
+    "decided_picks": 1882,
+    "pending_picks": 1323,
     "total_picks": 3263,
-    "trainable_decided_picks": 1219
+    "trainable_decided_picks": 1220
   }
 }
