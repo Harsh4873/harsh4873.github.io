@@ -201281,7 +201281,7 @@
       "matchup": "Arizona Diamondbacks @ Tampa Bay Rays",
       "model_key": "mlb_first_five",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tampa Bay Rays F5 ML",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -201316,12 +201316,12 @@
         "team": "Tampa Bay Rays"
       },
       "probability": 0.558,
-      "profit": null,
+      "profit": 0.22727272727272727,
       "raw_decision": "BET",
       "raw_edge": 12.81,
       "raw_probability": 0.6519,
       "raw_units": null,
-      "result": "pending",
+      "result": "win",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": 0.25
@@ -202706,7 +202706,7 @@
       "matchup": "Texas Rangers @ Toronto Blue Jays",
       "model_key": "mlb_first_five",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Texas Rangers F5 ML",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -202741,12 +202741,12 @@
         "team": "Texas Rangers"
       },
       "probability": 0.558,
-      "profit": null,
+      "profit": 0.22727272727272727,
       "raw_decision": "LEAN",
       "raw_edge": 12.33,
       "raw_probability": 0.6471,
       "raw_units": null,
-      "result": "pending",
+      "result": "win",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": 0.25
@@ -206380,7 +206380,7 @@
       "matchup": "Washington Nationals @ Baltimore Orioles",
       "model_key": "scores24_mlb",
       "odds": -192.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles ML (Washington Nationals @ Baltimore Orioles)",
       "pregame_snapshot": {
         "away_team": "Washington Nationals",
@@ -206401,12 +206401,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -206466,7 +206466,7 @@
       "matchup": "Miami Marlins @ St. Louis Cardinals",
       "model_key": "scores24_mlb",
       "odds": -145.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "St. Louis Cardinals ML (Miami Marlins @ St. Louis Cardinals)",
       "pregame_snapshot": {
         "away_team": "Miami Marlins",
@@ -206487,12 +206487,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6896551724137931,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -206713,6 +206713,49 @@
       "units": 1.0
     },
     {
+      "bet_type": "total",
+      "cache_type": "model_cache",
+      "calibration_group": "model:scores24_mlb|source:scores24mlb|sport:mlb|bet:total",
+      "date": "2026-06-28",
+      "decision": "BET",
+      "edge": null,
+      "id": "7f92b562323b2eb42181d828",
+      "market_implied_probability": 0.5614035087719298,
+      "matchup": "Los Angeles Dodgers @ San Diego Padres",
+      "model_key": "scores24_mlb",
+      "odds": -128.0,
+      "outcome": null,
+      "pick": "Total Over (7,5) (Los Angeles Dodgers @ San Diego Padres)",
+      "pregame_snapshot": {
+        "away_team": "Los Angeles Dodgers",
+        "date": "2026-06-28",
+        "decision": "BET",
+        "edge": null,
+        "game": "Los Angeles Dodgers @ San Diego Padres",
+        "home_team": "San Diego Padres",
+        "matchup": "Los Angeles Dodgers @ San Diego Padres",
+        "odds": -128,
+        "pick": "Total Over (7,5) (Los Angeles Dodgers @ San Diego Padres)",
+        "probability": null,
+        "source": "Scores24MLB",
+        "source_url": "https://scores24.live/en/baseball/m-28-06-2026-san-diego-padres-los-angeles-dodgers-prediction",
+        "sport": "MLB",
+        "start_time": "2026-06-28T20:10Z",
+        "tip": "Total Over (7,5)",
+        "units": 1
+      },
+      "probability": null,
+      "profit": null,
+      "raw_decision": "BET",
+      "raw_edge": null,
+      "raw_probability": null,
+      "raw_units": 1.0,
+      "result": "pending",
+      "source": "Scores24MLB",
+      "sport": "MLB",
+      "units": 1.0
+    },
+    {
       "bet_type": "moneyline",
       "cache_type": "model_cache",
       "calibration_group": "model:scores24_mlb|source:scores24mlb|sport:mlb|bet:moneyline",
@@ -206767,7 +206810,7 @@
       "matchup": "Arizona Diamondbacks @ Tampa Bay Rays",
       "model_key": "scores24_mlb",
       "odds": -192.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tampa Bay Rays ML (Arizona Diamondbacks @ Tampa Bay Rays)",
       "pregame_snapshot": {
         "away_team": "Arizona Diamondbacks",
@@ -206788,12 +206831,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5208333333333334,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -206810,7 +206853,7 @@
       "matchup": "Colorado Rockies @ Minnesota Twins",
       "model_key": "scores24_mlb",
       "odds": -141.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Minnesota Twins ML (Colorado Rockies @ Minnesota Twins)",
       "pregame_snapshot": {
         "away_team": "Colorado Rockies",
@@ -206831,12 +206874,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7092198581560284,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -206896,7 +206939,7 @@
       "matchup": "Texas Rangers @ Toronto Blue Jays",
       "model_key": "scores24_mlb",
       "odds": -149.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Over (7,5) (Texas Rangers @ Toronto Blue Jays)",
       "pregame_snapshot": {
         "away_team": "Texas Rangers",
@@ -206917,12 +206960,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -206957,49 +207000,6 @@
         "sport": "MLB",
         "start_time": "2026-06-28T18:10Z",
         "tip": "Chicago White Sox Win",
-        "units": 1
-      },
-      "probability": null,
-      "profit": null,
-      "raw_decision": "BET",
-      "raw_edge": null,
-      "raw_probability": null,
-      "raw_units": 1.0,
-      "result": "pending",
-      "source": "Scores24MLB",
-      "sport": "MLB",
-      "units": 1.0
-    },
-    {
-      "bet_type": "total",
-      "cache_type": "model_cache",
-      "calibration_group": "model:scores24_mlb|source:scores24mlb|sport:mlb|bet:total",
-      "date": "2026-06-28",
-      "decision": "BET",
-      "edge": null,
-      "id": "b98c3e560f828618fae9fb59",
-      "market_implied_probability": 0.5708154506437768,
-      "matchup": "Los Angeles Dodgers @ San Diego Padres",
-      "model_key": "scores24_mlb",
-      "odds": -133.0,
-      "outcome": null,
-      "pick": "Total Under (8,5) (Los Angeles Dodgers @ San Diego Padres)",
-      "pregame_snapshot": {
-        "away_team": "Los Angeles Dodgers",
-        "date": "2026-06-28",
-        "decision": "BET",
-        "edge": null,
-        "game": "Los Angeles Dodgers @ San Diego Padres",
-        "home_team": "San Diego Padres",
-        "matchup": "Los Angeles Dodgers @ San Diego Padres",
-        "odds": -133,
-        "pick": "Total Under (8,5) (Los Angeles Dodgers @ San Diego Padres)",
-        "probability": null,
-        "source": "Scores24MLB",
-        "source_url": "https://scores24.live/en/baseball/m-27-06-2026-san-diego-padres-los-angeles-dodgers-prediction",
-        "sport": "MLB",
-        "start_time": "2026-06-28T20:10Z",
-        "tip": "Total Under (8,5)",
         "units": 1
       },
       "probability": null,
@@ -207068,7 +207068,7 @@
       "matchup": "Minnesota Lynx @ Dallas Wings",
       "model_key": "scores24_wnba",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total points Under (182,5) (Minnesota Lynx @ Dallas Wings)",
       "pregame_snapshot": {
         "away_team": "Minnesota Lynx",
@@ -207089,12 +207089,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6493506493506493,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -207197,7 +207197,7 @@
       "matchup": "St. Louis Cardinals vs Miami Marlins",
       "model_key": "sportsgambler_mlb",
       "odds": 112.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Miami Marlins to Win (St. Louis Cardinals vs Miami Marlins)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207213,12 +207213,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -207425,7 +207425,7 @@
       "matchup": "Tampa Bay Rays vs Arizona Diamondbacks",
       "model_key": "sportsgambler_mlb",
       "odds": 150.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Arizona Diamondbacks to Win (Tampa Bay Rays vs Arizona Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207441,12 +207441,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -207463,7 +207463,7 @@
       "matchup": "Toronto Blue Jays vs Texas Rangers",
       "model_key": "sportsgambler_mlb",
       "odds": -135.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Toronto Blue Jays to Win (Toronto Blue Jays vs Texas Rangers)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207479,12 +207479,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -207615,7 +207615,7 @@
       "matchup": "Baltimore Orioles vs Washington Nationals",
       "model_key": "sportsgambler_mlb",
       "odds": -208.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles to Win (Baltimore Orioles vs Washington Nationals)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207631,12 +207631,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -207691,7 +207691,7 @@
       "matchup": "Minnesota Twins vs Colorado Rockies",
       "model_key": "sportsgambler_mlb",
       "odds": 132.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Colorado Rockies to Win (Minnesota Twins vs Colorado Rockies)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207707,12 +207707,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -207805,7 +207805,7 @@
       "matchup": "Dallas Wings vs Minnesota Lynx",
       "model_key": "sportsgambler_wnba",
       "odds": -112.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Under 177.5 Points (Dallas Wings vs Minnesota Lynx)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207821,12 +207821,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8928571428571429,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -207957,7 +207957,7 @@
       "matchup": "Dallas Wings vs Minnesota Lynx",
       "model_key": "sportytrader_wnba",
       "odds": -179.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Over 173.5 (Wings vs Lynx)",
       "pregame_snapshot": {
         "date": "2026-06-28",
@@ -207973,12 +207973,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -209543,9 +209543,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1882,
-    "pending_picks": 1481,
+    "decided_picks": 1897,
+    "pending_picks": 1466,
     "total_picks": 3421,
-    "trainable_decided_picks": 1220
+    "trainable_decided_picks": 1222
   }
 }
