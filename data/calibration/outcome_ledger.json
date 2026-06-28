@@ -194594,12 +194594,12 @@
         "team": "Cincinnati Reds"
       },
       "probability": 0.5603,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": 13.16,
       "raw_probability": 0.6554,
       "raw_units": null,
-      "result": "pending",
+      "result": "push",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": 0.25
@@ -194822,12 +194822,12 @@
         "team": "Milwaukee Brewers"
       },
       "probability": 0.5887,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": 17.22,
       "raw_probability": 0.696,
       "raw_units": null,
-      "result": "pending",
+      "result": "push",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": 0.25
@@ -198548,7 +198548,7 @@
       "matchup": "Miami Marlins @ St. Louis Cardinals",
       "model_key": "mlb_player_props",
       "odds": -168.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jimmy Crooks Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -198696,12 +198696,12 @@
         "weather_factor": 1.05
       },
       "probability": 0.6902,
-      "profit": null,
+      "profit": 0.5952380952380952,
       "raw_decision": "LEAN",
       "raw_edge": 6.33,
       "raw_probability": 0.6902,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -198885,7 +198885,7 @@
       "matchup": "Philadelphia Phillies @ New York Mets",
       "model_key": "scores24_mlb",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (7,5) (Philadelphia Phillies @ New York Mets)",
       "pregame_snapshot": {
         "away_team": "Philadelphia Phillies",
@@ -198906,12 +198906,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6493506493506493,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -198971,7 +198971,7 @@
       "matchup": "Miami Marlins @ St. Louis Cardinals",
       "model_key": "scores24_mlb",
       "odds": 100.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Miami Marlins ML (Miami Marlins @ St. Louis Cardinals)",
       "pregame_snapshot": {
         "away_team": "Miami Marlins",
@@ -198992,12 +198992,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199143,7 +199143,7 @@
       "matchup": "Seattle Mariners @ Cleveland Guardians",
       "model_key": "scores24_mlb",
       "odds": -147.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Seattle Mariners ML (Seattle Mariners @ Cleveland Guardians)",
       "pregame_snapshot": {
         "away_team": "Seattle Mariners",
@@ -199164,12 +199164,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199186,7 +199186,7 @@
       "matchup": "Arizona Diamondbacks @ Tampa Bay Rays",
       "model_key": "scores24_mlb",
       "odds": -161.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tampa Bay Rays ML (Arizona Diamondbacks @ Tampa Bay Rays)",
       "pregame_snapshot": {
         "away_team": "Arizona Diamondbacks",
@@ -199207,12 +199207,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6211180124223602,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199272,7 +199272,7 @@
       "matchup": "Cincinnati Reds @ Pittsburgh Pirates",
       "model_key": "scores24_mlb",
       "odds": -116.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Cincinnati Reds ML (Cincinnati Reds @ Pittsburgh Pirates)",
       "pregame_snapshot": {
         "away_team": "Cincinnati Reds",
@@ -199293,12 +199293,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8620689655172413,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199487,7 +199487,7 @@
       "matchup": "Chicago Cubs @ Milwaukee Brewers",
       "model_key": "scores24_mlb",
       "odds": -164.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Milwaukee Brewers ML (Chicago Cubs @ Milwaukee Brewers)",
       "pregame_snapshot": {
         "away_team": "Chicago Cubs",
@@ -199508,12 +199508,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -199697,7 +199697,7 @@
       "matchup": "Cleveland Guardians vs Seattle Mariners",
       "model_key": "sportsgambler_mlb",
       "odds": -152.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Seattle Mariners to Win (Cleveland Guardians vs Seattle Mariners)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199713,12 +199713,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199735,7 +199735,7 @@
       "matchup": "St. Louis Cardinals vs Miami Marlins",
       "model_key": "sportsgambler_mlb",
       "odds": 115.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Miami Marlins to Win (St. Louis Cardinals vs Miami Marlins)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199751,12 +199751,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.15,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199811,7 +199811,7 @@
       "matchup": "Milwaukee Brewers vs Chicago Cubs",
       "model_key": "sportsgambler_mlb",
       "odds": -172.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Milwaukee Brewers to Win (Milwaukee Brewers vs Chicago Cubs)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199827,12 +199827,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -199849,7 +199849,7 @@
       "matchup": "Tampa Bay Rays vs Arizona Diamondbacks",
       "model_key": "sportsgambler_mlb",
       "odds": 130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Arizona Diamondbacks to Win (Tampa Bay Rays vs Arizona Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -199865,12 +199865,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200115,7 +200115,7 @@
       "matchup": "Tampa Bay Rays vs Arizona Diamondbacks",
       "model_key": "sportytrader_mlb",
       "odds": -157.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tampa Bay Rays win the match (Rays vs Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200131,12 +200131,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6369426751592356,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -200267,7 +200267,7 @@
       "matchup": "Milwaukee Brewers vs Chicago Cubs",
       "model_key": "sportytrader_mlb",
       "odds": 130.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Brewers -1.5 (Brewers vs Cubs)",
       "pregame_snapshot": {
         "date": "2026-06-27",
@@ -200283,12 +200283,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -201158,9 +201158,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1849,
-    "pending_picks": 1358,
+    "decided_picks": 1862,
+    "pending_picks": 1343,
     "total_picks": 3263,
-    "trainable_decided_picks": 1218
+    "trainable_decided_picks": 1219
   }
 }
