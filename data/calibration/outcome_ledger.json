@@ -209640,7 +209640,7 @@
       "matchup": "Washington Nationals @ Boston Red Sox",
       "model_key": "mlb_first_five",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Boston Red Sox F5 ML",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -209675,12 +209675,12 @@
         "team": "Boston Red Sox"
       },
       "probability": 0.5558,
-      "profit": null,
+      "profit": 0.22727272727272727,
       "raw_decision": "BET",
       "raw_edge": 11.0,
       "raw_probability": 0.6338,
       "raw_units": null,
-      "result": "pending",
+      "result": "win",
       "source": "MLB First Five",
       "sport": "MLB",
       "units": 0.25
@@ -214195,7 +214195,7 @@
       "matchup": "Texas Rangers @ Cleveland Guardians",
       "model_key": "mlb_player_props",
       "odds": -113.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Steven Kwan Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -214328,12 +214328,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8333,
-      "profit": null,
+      "profit": 0.8849557522123894,
       "raw_decision": "BET",
       "raw_edge": 30.28,
       "raw_probability": 0.8333,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -214350,7 +214350,7 @@
       "matchup": "Washington Nationals @ Boston Red Sox",
       "model_key": "mlb_player_props",
       "odds": -107.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "James Wood Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -214483,12 +214483,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 23.31,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -215127,7 +215127,7 @@
       "matchup": "Chicago White Sox @ Baltimore Orioles",
       "model_key": "mlb_player_props",
       "odds": 103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Dylan Beavers Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -215259,12 +215259,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": 1.03,
       "raw_decision": "BET",
       "raw_edge": 39.27,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -215437,7 +215437,7 @@
       "matchup": "Chicago White Sox @ Baltimore Orioles",
       "model_key": "mlb_player_props",
       "odds": 108.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jackson Holliday Under 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -215569,12 +215569,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8853,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 40.45,
       "raw_probability": 0.8853,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -215591,7 +215591,7 @@
       "matchup": "Washington Nationals @ Boston Red Sox",
       "model_key": "mlb_player_props",
       "odds": 115.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Masataka Yoshida Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -215725,12 +215725,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 1.15,
       "raw_decision": "BET",
       "raw_edge": 28.49,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -215747,7 +215747,7 @@
       "matchup": "Detroit Tigers @ New York Yankees",
       "model_key": "mlb_player_props",
       "odds": -123.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Zach McKinstry Over 0.5 Hits",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -215879,12 +215879,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.9375,
-      "profit": null,
+      "profit": 0.8130081300813008,
       "raw_decision": "BET",
       "raw_edge": 38.59,
       "raw_probability": 0.9375,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -216055,7 +216055,7 @@
       "matchup": "Detroit Tigers @ New York Yankees",
       "model_key": "mlb_player_props",
       "odds": -119.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Cody Bellinger Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -216189,12 +216189,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.8333,
-      "profit": null,
+      "profit": 0.8403361344537815,
       "raw_decision": "BET",
       "raw_edge": 28.99,
       "raw_probability": 0.8333,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -216365,7 +216365,7 @@
       "matchup": "Pittsburgh Pirates @ Philadelphia Phillies",
       "model_key": "mlb_player_props",
       "odds": 103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Aaron Nola Under 5.5 Strikeouts",
       "pregame_snapshot": {
         "actionability": "market_priced",
@@ -216495,12 +216495,12 @@
         "variant_signal_selection": "Under"
       },
       "probability": 0.75,
-      "profit": null,
+      "profit": 1.03,
       "raw_decision": "BET",
       "raw_edge": 25.74,
       "raw_probability": 0.75,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -217022,7 +217022,7 @@
       "matchup": "New York Mets @ Toronto Blue Jays",
       "model_key": "scores24_mlb",
       "odds": -167.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Under (9,5) (New York Mets @ Toronto Blue Jays)",
       "pregame_snapshot": {
         "away_team": "New York Mets",
@@ -217043,12 +217043,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5988023952095808,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -217065,7 +217065,7 @@
       "matchup": "Washington Nationals @ Boston Red Sox",
       "model_key": "scores24_mlb",
       "odds": -182.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Boston Red Sox ML (Washington Nationals @ Boston Red Sox)",
       "pregame_snapshot": {
         "away_team": "Washington Nationals",
@@ -217086,12 +217086,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5494505494505495,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -217151,7 +217151,7 @@
       "matchup": "Chicago White Sox @ Baltimore Orioles",
       "model_key": "scores24_mlb",
       "odds": -133.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Baltimore Orioles ML (Chicago White Sox @ Baltimore Orioles)",
       "pregame_snapshot": {
         "away_team": "Chicago White Sox",
@@ -217172,12 +217172,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -217323,7 +217323,7 @@
       "matchup": "Pittsburgh Pirates @ Philadelphia Phillies",
       "model_key": "scores24_mlb",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Total Over (7,5) (Pittsburgh Pirates @ Philadelphia Phillies)",
       "pregame_snapshot": {
         "away_team": "Pittsburgh Pirates",
@@ -217344,12 +217344,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6493506493506493,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -217409,7 +217409,7 @@
       "matchup": "Detroit Tigers @ New York Yankees",
       "model_key": "scores24_mlb",
       "odds": -213.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total Under (9,5) (Detroit Tigers @ New York Yankees)",
       "pregame_snapshot": {
         "away_team": "Detroit Tigers",
@@ -217430,12 +217430,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -217576,7 +217576,7 @@
       "matchup": "Toronto Blue Jays vs New York Mets",
       "model_key": "sportsgambler_mlb",
       "odds": -132.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Toronto Blue Jays to Win (Toronto Blue Jays vs New York Mets)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -217592,12 +217592,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7575757575757576,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -217614,7 +217614,7 @@
       "matchup": "Philadelphia Phillies vs Pittsburgh Pirates",
       "model_key": "sportsgambler_mlb",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Pittsburgh Pirates to Win (Philadelphia Phillies vs Pittsburgh Pirates)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -217630,12 +217630,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9523809523809523,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -217728,7 +217728,7 @@
       "matchup": "New York Yankees vs Detroit Tigers",
       "model_key": "sportsgambler_mlb",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Detroit Tigers to Win (New York Yankees vs Detroit Tigers)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -217744,12 +217744,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.2,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -217842,7 +217842,7 @@
       "matchup": "Boston Red Sox vs Washington Nationals",
       "model_key": "sportsgambler_mlb",
       "odds": 148.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Washington Nationals to Win (Boston Red Sox vs Washington Nationals)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -217858,12 +217858,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -217956,7 +217956,7 @@
       "matchup": "Baltimore Orioles vs Chicago White Sox",
       "model_key": "sportsgambler_mlb",
       "odds": 112.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Chicago White Sox to Win (Baltimore Orioles vs Chicago White Sox)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -217972,12 +217972,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.12,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -218146,7 +218146,7 @@
       "matchup": "Philadelphia Phillies vs Pittsburgh Pirates",
       "model_key": "sportytrader_mlb",
       "odds": -172.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 7.5 (Phillies vs Pirates)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -218162,12 +218162,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5813953488372093,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -218184,7 +218184,7 @@
       "matchup": "Toronto Blue Jays vs New York Mets",
       "model_key": "sportytrader_mlb",
       "odds": -162.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Under 9.5 (Blue Jays vs Mets)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -218200,12 +218200,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6172839506172839,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -218298,7 +218298,7 @@
       "matchup": "New York Yankees vs Detroit Tigers",
       "model_key": "sportytrader_mlb",
       "odds": -140.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 8.5 (Yankees vs Tigers)",
       "pregame_snapshot": {
         "date": "2026-06-29",
@@ -218314,12 +218314,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -218327,9 +218327,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1922,
-    "pending_picks": 1570,
+    "decided_picks": 1944,
+    "pending_picks": 1548,
     "total_picks": 3550,
-    "trainable_decided_picks": 1237
+    "trainable_decided_picks": 1246
   }
 }
