@@ -236264,12 +236264,12 @@
         "weather_factor": 1.0
       },
       "probability": 0.7061,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": 7.93,
       "raw_probability": 0.7061,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "push",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -236624,7 +236624,7 @@
       "matchup": "St. Louis Cardinals @ Atlanta Braves",
       "model_key": "mlb_player_props",
       "odds": -166.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Jorge Mateo Under 1.5 Hits + Runs + RBIs",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -236773,12 +236773,12 @@
         "weather_factor": 1.005
       },
       "probability": 0.6785,
-      "profit": null,
+      "profit": 0.6024096385542169,
       "raw_decision": "LEAN",
       "raw_edge": 5.44,
       "raw_probability": 0.6785,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -237053,7 +237053,7 @@
       "matchup": "St. Louis Cardinals @ Atlanta Braves",
       "model_key": "scores24_mlb",
       "odds": -135.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Atlanta Braves ML (St. Louis Cardinals @ Atlanta Braves)",
       "pregame_snapshot": {
         "away_team": "St. Louis Cardinals",
@@ -237074,12 +237074,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7407407407407407,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -237663,7 +237663,7 @@
       "matchup": "Atlanta Braves vs St. Louis Cardinals",
       "model_key": "sportsgambler_mlb",
       "odds": -137.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Atlanta Braves to Win (Atlanta Braves vs St. Louis Cardinals)",
       "pregame_snapshot": {
         "date": "2026-07-01",
@@ -237679,12 +237679,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7299270072992701,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -237844,9 +237844,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2049,
-    "pending_picks": 1741,
+    "decided_picks": 2052,
+    "pending_picks": 1737,
     "total_picks": 3868,
-    "trainable_decided_picks": 1296
+    "trainable_decided_picks": 1297
   }
 }
