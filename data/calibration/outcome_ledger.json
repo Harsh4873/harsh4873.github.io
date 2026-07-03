@@ -250219,7 +250219,7 @@
       "matchup": "St. Louis Cardinals @ Chicago Cubs",
       "model_key": "scores24_mlb",
       "odds": 111.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "St. Louis Cardinals ML (St. Louis Cardinals @ Chicago Cubs)",
       "pregame_snapshot": {
         "away_team": "St. Louis Cardinals",
@@ -250240,12 +250240,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.11,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -253633,8 +253633,8 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2115,
-    "pending_picks": 1946,
+    "decided_picks": 2116,
+    "pending_picks": 1945,
     "total_picks": 4141,
     "trainable_decided_picks": 1314
   }
