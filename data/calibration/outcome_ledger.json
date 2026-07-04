@@ -250176,7 +250176,7 @@
       "matchup": "Milwaukee Brewers @ Arizona Diamondbacks",
       "model_key": "scores24_mlb",
       "odds": -164.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers ML (Milwaukee Brewers @ Arizona Diamondbacks)",
       "pregame_snapshot": {
         "away_team": "Milwaukee Brewers",
@@ -250197,12 +250197,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6097560975609756,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -250930,7 +250930,7 @@
       "matchup": "Arizona Diamondbacks vs Milwaukee Brewers",
       "model_key": "sportsgambler_mlb",
       "odds": -164.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers to Win (Arizona Diamondbacks vs Milwaukee Brewers)",
       "pregame_snapshot": {
         "date": "2026-07-03",
@@ -250946,12 +250946,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6097560975609756,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -251386,7 +251386,7 @@
       "matchup": "Arizona Diamondbacks vs Milwaukee Brewers",
       "model_key": "sportytrader_mlb",
       "odds": -155.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Brewers ML (Diamondbacks vs Brewers)",
       "pregame_snapshot": {
         "date": "2026-07-03",
@@ -251402,12 +251402,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6451612903225806,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -253633,8 +253633,8 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2165,
-    "pending_picks": 1896,
+    "decided_picks": 2168,
+    "pending_picks": 1893,
     "total_picks": 4141,
     "trainable_decided_picks": 1327
   }
