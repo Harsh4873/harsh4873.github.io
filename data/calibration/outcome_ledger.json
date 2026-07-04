@@ -258506,7 +258506,7 @@
       "matchup": "New York Yankees vs Minnesota Twins",
       "model_key": "sportsgambler_mlb",
       "odds": -172.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "New York Yankees to Win (New York Yankees vs Minnesota Twins)",
       "pregame_snapshot": {
         "date": "2026-07-04",
@@ -258522,12 +258522,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -259156,7 +259156,7 @@
       "matchup": "New York Yankees vs Minnesota Twins",
       "model_key": "sportytrader_mlb",
       "odds": -115.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 10 (Yankees vs Twins)",
       "pregame_snapshot": {
         "date": "2026-07-04",
@@ -259172,12 +259172,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -261373,8 +261373,8 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2173,
-    "pending_picks": 2024,
+    "decided_picks": 2175,
+    "pending_picks": 2022,
     "total_picks": 4277,
     "trainable_decided_picks": 1329
   }
