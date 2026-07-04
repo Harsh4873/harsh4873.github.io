@@ -258848,7 +258848,7 @@
       "matchup": "Atlanta Dream vs Golden State Valkyries",
       "model_key": "sportsgambler_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 161.5 Points (Atlanta Dream vs Golden State Valkyries)",
       "pregame_snapshot": {
         "date": "2026-07-04",
@@ -258864,12 +258864,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -259308,7 +259308,7 @@
       "matchup": "Atlanta Dream vs Golden State Valkyries",
       "model_key": "sportytrader_wnba",
       "odds": -176.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Under 167.5 (Dream vs Valkyries)",
       "pregame_snapshot": {
         "date": "2026-07-04",
@@ -259324,12 +259324,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -259638,7 +259638,7 @@
       "matchup": "Golden State Valkyries @ Atlanta Dream",
       "model_key": "wnba",
       "odds": 130.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Golden State Valkyries ML (Golden State Valkyries @ Atlanta Dream)",
       "pregame_snapshot": {
         "away_team": "Golden State Valkyries",
@@ -259672,12 +259672,12 @@
         "units": 0.02
       },
       "probability": 0.4685,
-      "profit": null,
+      "profit": 0.026000000000000002,
       "raw_decision": "LEAN",
       "raw_edge": null,
       "raw_probability": 0.562,
       "raw_units": 0.02,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA Model",
       "sport": "WNBA",
       "units": 0.02
@@ -261373,9 +261373,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2170,
-    "pending_picks": 2027,
+    "decided_picks": 2173,
+    "pending_picks": 2024,
     "total_picks": 4277,
-    "trainable_decided_picks": 1328
+    "trainable_decided_picks": 1329
   }
 }
