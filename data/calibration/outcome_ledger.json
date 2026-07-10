@@ -298233,7 +298233,7 @@
       "matchup": "Texas Rangers vs Los Angeles Angels",
       "model_key": "mlb_inning",
       "odds": -120.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Inning 5 - No Run Scored",
       "pregame_snapshot": {
         "actionability": "research_signal",
@@ -298270,12 +298270,12 @@
         "team": ""
       },
       "probability": 0.5456,
-      "profit": null,
+      "profit": 0.20833333333333334,
       "raw_decision": "BET",
       "raw_edge": 16.4,
       "raw_probability": 0.668,
       "raw_units": null,
-      "result": "pending",
+      "result": "win",
       "source": "MLB Inning",
       "sport": "MLB",
       "units": 0.25
@@ -300679,7 +300679,7 @@
       "matchup": "Milwaukee Brewers @ St. Louis Cardinals",
       "model_key": "mlb_player_props",
       "odds": -148.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Logan Henderson Over 4.5 Strikeouts",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -300824,12 +300824,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6864,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": 8.97,
       "raw_probability": 0.6864,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -300846,7 +300846,7 @@
       "matchup": "Athletics @ Detroit Tigers",
       "model_key": "mlb_player_props",
       "odds": -154.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Framber Valdez Under 5.5 Strikeouts",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -300991,12 +300991,12 @@
         "variant_signal_selection": "Under"
       },
       "probability": 0.6441,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 3.78,
       "raw_probability": 0.6441,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "MLBPlayerProps",
       "sport": "MLB",
       "units": 1.0
@@ -301818,7 +301818,7 @@
       "matchup": "Seattle Mariners @ Miami Marlins",
       "model_key": "scores24_mlb",
       "odds": -145.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Seattle Mariners ML (Seattle Mariners @ Miami Marlins)",
       "pregame_snapshot": {
         "away_team": "Seattle Mariners",
@@ -301839,12 +301839,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -301990,7 +301990,7 @@
       "matchup": "Athletics @ Detroit Tigers",
       "model_key": "scores24_mlb",
       "odds": -141.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Detroit Tigers ML (Athletics @ Detroit Tigers)",
       "pregame_snapshot": {
         "away_team": "Athletics",
@@ -302011,12 +302011,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7092198581560284,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -302076,7 +302076,7 @@
       "matchup": "Los Angeles Angels @ Texas Rangers",
       "model_key": "scores24_mlb",
       "odds": -156.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Texas Rangers ML (Los Angeles Angels @ Texas Rangers)",
       "pregame_snapshot": {
         "away_team": "Los Angeles Angels",
@@ -302097,12 +302097,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6410256410256411,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -302248,7 +302248,7 @@
       "matchup": "Milwaukee Brewers @ St. Louis Cardinals",
       "model_key": "scores24_mlb",
       "odds": -133.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers ML (Milwaukee Brewers @ St. Louis Cardinals)",
       "pregame_snapshot": {
         "away_team": "Milwaukee Brewers",
@@ -302269,12 +302269,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7518796992481203,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -302291,7 +302291,7 @@
       "matchup": "Philadelphia Phillies @ Cincinnati Reds",
       "model_key": "scores24_mlb",
       "odds": -164.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Philadelphia Phillies ML (Philadelphia Phillies @ Cincinnati Reds)",
       "pregame_snapshot": {
         "away_team": "Philadelphia Phillies",
@@ -302312,12 +302312,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6097560975609756,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -302420,7 +302420,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "scores24_wnba",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Seattle Storm (W) Handicap (+11,5) (Seattle Storm @ Atlanta Dream)",
       "pregame_snapshot": {
         "away_team": "Seattle Storm",
@@ -302441,12 +302441,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.8,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -302463,7 +302463,7 @@
       "matchup": "St. Louis Cardinals vs Milwaukee Brewers",
       "model_key": "sportsgambler_mlb",
       "odds": -135.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers to Win (St. Louis Cardinals vs Milwaukee Brewers)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302479,12 +302479,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7407407407407407,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302501,7 +302501,7 @@
       "matchup": "Detroit Tigers vs Athletics",
       "model_key": "sportsgambler_mlb",
       "odds": -143.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Detroit Tigers to Win (Detroit Tigers vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302517,12 +302517,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6993006993006993,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302577,7 +302577,7 @@
       "matchup": "Texas Rangers vs Los Angeles Angels",
       "model_key": "sportsgambler_mlb",
       "odds": -152.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Texas Rangers to Win (Texas Rangers vs Los Angeles Angels)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302593,12 +302593,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6578947368421053,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302615,7 +302615,7 @@
       "matchup": "Cincinnati Reds vs Philadelphia Phillies",
       "model_key": "sportsgambler_mlb",
       "odds": -172.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Philadelphia Phillies to Win (Cincinnati Reds vs Philadelphia Phillies)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302631,12 +302631,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5813953488372093,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302653,7 +302653,7 @@
       "matchup": "Miami Marlins vs Seattle Mariners",
       "model_key": "sportsgambler_mlb",
       "odds": 120.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Miami Marlins to Win (Miami Marlins vs Seattle Mariners)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302669,12 +302669,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 1.2,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302805,7 +302805,7 @@
       "matchup": "Atlanta Dream vs Seattle Storm",
       "model_key": "sportsgambler_wnba",
       "odds": -112.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Over 168.5 Points (Atlanta Dream vs Seattle Storm)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302821,12 +302821,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -302843,7 +302843,7 @@
       "matchup": "St. Louis Cardinals vs Milwaukee Brewers",
       "model_key": "sportytrader_mlb",
       "odds": -133.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Milwaukee Brewers on the moneyline (Cardinals vs Brewers)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302859,12 +302859,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7518796992481203,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302881,7 +302881,7 @@
       "matchup": "Texas Rangers vs Los Angeles Angels",
       "model_key": "sportytrader_mlb",
       "odds": -150.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Over 6.5 (Rangers vs Angels)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302897,12 +302897,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6666666666666666,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302919,7 +302919,7 @@
       "matchup": "Cincinnati Reds vs Philadelphia Phillies",
       "model_key": "sportytrader_mlb",
       "odds": -162.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Phillies ML (Reds vs Phillies)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302935,12 +302935,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6172839506172839,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302997,7 +302997,7 @@
       "matchup": "Detroit Tigers vs Athletics",
       "model_key": "sportytrader_mlb",
       "odds": -103.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Tigers ML (Tigers vs Athletics)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -303013,12 +303013,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.970873786407767,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "units": 1.0
@@ -303111,7 +303111,7 @@
       "matchup": "Atlanta Dream vs Seattle Storm",
       "model_key": "sportytrader_wnba",
       "odds": -161.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Seattle Storm on the +13.5 line (Dream vs Storm)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -303127,12 +303127,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6211180124223602,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -304442,7 +304442,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jordin Canada Over 0.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -304576,12 +304576,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5845,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 6.07,
       "raw_probability": 0.5845,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -304754,7 +304754,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Jade Melbourne Over 0.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -304888,12 +304888,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5728,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 4.9,
       "raw_probability": 0.5728,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -304910,7 +304910,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Angel Reese Under 0.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -305044,12 +305044,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5883,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "LEAN",
       "raw_edge": 6.45,
       "raw_probability": 0.5883,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -305225,7 +305225,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "wnba_player_props",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Natisha Hiedeman Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -305375,12 +305375,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.5998,
-      "profit": null,
+      "profit": 0.8,
       "raw_decision": "LEAN",
       "raw_edge": 4.42,
       "raw_probability": 0.5998,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -305397,7 +305397,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "wnba_player_props",
       "odds": -125.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Angel Reese Over 14.5 Points",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -305547,12 +305547,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.5863,
-      "profit": null,
+      "profit": 0.8,
       "raw_decision": "LEAN",
       "raw_edge": 3.07,
       "raw_probability": 0.5863,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -305569,7 +305569,7 @@
       "matchup": "Seattle Storm @ Atlanta Dream",
       "model_key": "wnba_player_props",
       "odds": -148.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Dominique Malonga Over 1.5 Assists",
       "pregame_snapshot": {
         "actionability": "consensus_qualified",
@@ -305719,12 +305719,12 @@
         "variant_signal_selection": "Over"
       },
       "probability": 0.6339,
-      "profit": null,
+      "profit": 0.6756756756756757,
       "raw_decision": "LEAN",
       "raw_edge": 3.71,
       "raw_probability": 0.6339,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBAPlayerProps",
       "sport": "WNBA",
       "units": 1.0
@@ -305732,9 +305732,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2418,
-    "pending_picks": 2524,
+    "decided_picks": 2444,
+    "pending_picks": 2498,
     "total_picks": 5022,
-    "trainable_decided_picks": 1410
+    "trainable_decided_picks": 1419
   }
 }
