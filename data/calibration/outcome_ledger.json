@@ -302119,7 +302119,7 @@
       "matchup": "Arizona Diamondbacks @ San Diego Padres",
       "model_key": "scores24_mlb",
       "odds": -143.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "San Diego Padres ML (Arizona Diamondbacks @ San Diego Padres)",
       "pregame_snapshot": {
         "away_team": "Arizona Diamondbacks",
@@ -302140,12 +302140,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24MLB",
       "sport": "MLB",
       "units": 1.0
@@ -302334,7 +302334,7 @@
       "matchup": "Indiana Fever @ Phoenix Mercury",
       "model_key": "scores24_wnba",
       "odds": -143.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Total points Under (175,5) (Indiana Fever @ Phoenix Mercury)",
       "pregame_snapshot": {
         "away_team": "Indiana Fever",
@@ -302355,12 +302355,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -302377,7 +302377,7 @@
       "matchup": "Las Vegas Aces @ Portland Fire",
       "model_key": "scores24_wnba",
       "odds": -159.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Las Vegas Aces (W) Handicap (-5,5) (Las Vegas Aces @ Portland Fire)",
       "pregame_snapshot": {
         "away_team": "Las Vegas Aces",
@@ -302398,12 +302398,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.6289308176100629,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "Scores24WNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -302539,7 +302539,7 @@
       "matchup": "San Diego Padres vs Arizona Diamondbacks",
       "model_key": "sportsgambler_mlb",
       "odds": -128.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "San Diego Padres to Win (San Diego Padres vs Arizona Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302555,12 +302555,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302691,7 +302691,7 @@
       "matchup": "San Francisco Giants vs Colorado Rockies",
       "model_key": "sportsgambler_mlb",
       "odds": -141.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "San Francisco Giants to Win (San Francisco Giants vs Colorado Rockies)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302707,12 +302707,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.7092198581560284,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "units": 1.0
@@ -302729,7 +302729,7 @@
       "matchup": "Portland Fire vs Las Vegas Aces",
       "model_key": "sportsgambler_wnba",
       "odds": -106.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Fire +8.5 (Portland Fire vs Las Vegas Aces)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302745,12 +302745,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9433962264150944,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -302767,7 +302767,7 @@
       "matchup": "Phoenix Mercury vs Indiana Fever",
       "model_key": "sportsgambler_wnba",
       "odds": -105.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Fever Moneyline (Phoenix Mercury vs Indiana Fever)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -302783,12 +302783,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.9523809523809523,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -303035,7 +303035,7 @@
       "matchup": "Portland Fire vs Las Vegas Aces",
       "model_key": "sportytrader_wnba",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Aces (-8.5) cover the spread (Fire vs Aces)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -303051,12 +303051,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -303073,7 +303073,7 @@
       "matchup": "Phoenix Mercury vs Indiana Fever",
       "model_key": "sportytrader_wnba",
       "odds": -181.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Indiana Fever on the +4.5 line (Mercury vs Fever)",
       "pregame_snapshot": {
         "date": "2026-07-09",
@@ -303089,12 +303089,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.5524861878453039,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportyTraderWNBA",
       "sport": "WNBA",
       "units": 1.0
@@ -303970,7 +303970,7 @@
       "matchup": "Indiana Fever @ Phoenix Mercury",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 0,
       "pick": "Lexie Hull Under 1.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -304106,12 +304106,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5767,
-      "profit": null,
+      "profit": -1.0,
       "raw_decision": "LEAN",
       "raw_edge": 5.29,
       "raw_probability": 0.5767,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "loss",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -304128,7 +304128,7 @@
       "matchup": "Indiana Fever @ Phoenix Mercury",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Monique Billings Under 0.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -304264,12 +304264,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5799,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "LEAN",
       "raw_edge": 5.61,
       "raw_probability": 0.5799,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -304286,7 +304286,7 @@
       "matchup": "Las Vegas Aces @ Portland Fire",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Emily Engstler Under 1.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -304420,12 +304420,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5838,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "LEAN",
       "raw_edge": 6.0,
       "raw_probability": 0.5838,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -304598,7 +304598,7 @@
       "matchup": "Las Vegas Aces @ Portland Fire",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Carla Leite Under 1.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -304732,12 +304732,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5843,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "LEAN",
       "raw_edge": 6.05,
       "raw_probability": 0.5843,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -305066,7 +305066,7 @@
       "matchup": "Las Vegas Aces @ Portland Fire",
       "model_key": "wnba_3pm",
       "odds": -110.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "NaLyssa Smith Under 0.5 3-Point Field Goals",
       "pregame_snapshot": {
         "actionability": "relaxed_consensus_gate",
@@ -305203,12 +305203,12 @@
         "wnba_3pm_relaxed_consensus_gate": true
       },
       "probability": 0.5995,
-      "profit": null,
+      "profit": 0.9090909090909091,
       "raw_decision": "BET",
       "raw_edge": 7.57,
       "raw_probability": 0.5995,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "WNBA3PM",
       "sport": "WNBA",
       "units": 1.0
@@ -305732,9 +305732,9 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 2444,
-    "pending_picks": 2498,
+    "decided_picks": 2458,
+    "pending_picks": 2484,
     "total_picks": 5022,
-    "trainable_decided_picks": 1419
+    "trainable_decided_picks": 1424
   }
 }
