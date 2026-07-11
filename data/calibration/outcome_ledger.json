@@ -159226,12 +159226,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "push",
       "source": "Scores24MLB",
       "sport": "MLB",
       "stake_units": 1.0,
@@ -159983,12 +159983,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "push",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "stake_units": 1.0,
@@ -160451,12 +160451,12 @@
         "units": 1
       },
       "probability": null,
-      "profit": null,
+      "profit": 0.0,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "push",
       "source": "SportyTraderMLB",
       "sport": "MLB",
       "stake_units": 1.0,
@@ -163095,7 +163095,7 @@
   "schema_version": 1,
   "summary": {
     "decided_picks": 1795,
-    "pending_picks": 357,
+    "pending_picks": 354,
     "total_picks": 2191,
     "trainable_decided_picks": 761
   }
