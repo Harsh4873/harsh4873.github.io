@@ -177190,7 +177190,7 @@
       "ml_calibration_excluded": false,
       "model_key": "sportsgambler_mlb",
       "odds": 180.0,
-      "outcome": null,
+      "outcome": 1,
       "pick": "Arizona Diamondbacks to Win (Los Angeles Dodgers vs Arizona Diamondbacks)",
       "pregame_snapshot": {
         "date": "2026-07-12",
@@ -177207,12 +177207,12 @@
       },
       "probability": null,
       "probability_source": "",
-      "profit": null,
+      "profit": 1.8,
       "raw_decision": "BET",
       "raw_edge": null,
       "raw_probability": null,
       "raw_units": 1.0,
-      "result": "pending",
+      "result": "win",
       "source": "SportsGamblerMLB",
       "sport": "MLB",
       "stake_units": 1.0,
@@ -178691,8 +178691,8 @@
   ],
   "schema_version": 1,
   "summary": {
-    "decided_picks": 1912,
-    "pending_picks": 332,
+    "decided_picks": 1913,
+    "pending_picks": 331,
     "total_picks": 2286,
     "trainable_decided_picks": 135
   }
