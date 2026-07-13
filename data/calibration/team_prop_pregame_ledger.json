@@ -148139,6 +148139,7 @@
       "raw_decision": "BET",
       "raw_probability": 0.82,
       "raw_stake": 1.25,
+      "result": "loss",
       "revision": 1,
       "selection": "h2h:detroit pistons",
       "slate_date": "2026-07-13",
@@ -148909,6 +148910,7 @@
       "raw_decision": "BET",
       "raw_probability": 0.82,
       "raw_stake": 1.25,
+      "result": "loss",
       "revision": 1,
       "selection": "h2h:detroit pistons",
       "slate_date": "2026-07-13",
@@ -149589,7 +149591,7 @@
       "financial_eligibility_reason": "assumed_or_proxy_price",
       "financial_eligible": false,
       "game_id": "823443",
-      "game_start_time": "2026-07-15T00:00:00Z",
+      "game_start_time": "2026-07-15T00:00Z",
       "home_team": "National League All-Stars",
       "id": "team-pregame-rev-df709bc1bd401427c7d84093",
       "market": "f5_side",
@@ -149655,6 +149657,7 @@
       "sport": "MLB",
       "stable_id": "team-pregame-3ba436b021314aed7ce3f3a5",
       "stake": 0.0,
+      "start_time": "2026-07-15T00:00Z",
       "supersedes_id": "team-pregame-rev-be4fb015e2da2925b4da5e85"
     },
     {
@@ -149846,7 +149849,7 @@
       "financial_eligibility_reason": "assumed_or_proxy_price",
       "financial_eligible": false,
       "game_id": "823443",
-      "game_start_time": "2026-07-15T00:00:00Z",
+      "game_start_time": "2026-07-15T00:00Z",
       "home_team": "National League All-Stars",
       "id": "team-pregame-rev-b8ed39f24f3ddf47fc4cda95",
       "market": "f5_total",
@@ -149912,6 +149915,7 @@
       "sport": "MLB",
       "stable_id": "team-pregame-b0c2aef94242df09d571c66a",
       "stake": 0.0,
+      "start_time": "2026-07-15T00:00Z",
       "supersedes_id": null
     }
   ],
