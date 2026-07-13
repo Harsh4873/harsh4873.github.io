@@ -161495,6 +161495,49 @@
       "units": 1.0
     },
     {
+      "bet_type": "total",
+      "cache_type": "model_cache",
+      "calibration_eligible": true,
+      "calibration_exclusion_reason": null,
+      "calibration_group": "model:sportytrader_wnba|source:sportytraderwnba|sport:wnba|bet:total",
+      "date": "2026-07-13",
+      "decision": "BET",
+      "edge": null,
+      "id": "1638a49b4b032287db27dd95",
+      "market_implied_probability": 0.5348837209302325,
+      "matchup": "Minnesota Lynx vs Phoenix Mercury",
+      "ml_calibration_excluded": false,
+      "model_key": "sportytrader_wnba",
+      "odds": -115.0,
+      "outcome": null,
+      "pick": "Lynx (-12.5) cover the spread (Lynx vs Mercury)",
+      "pregame_snapshot": {
+        "date": "2026-07-13",
+        "decision": "BET",
+        "edge": null,
+        "game": "Minnesota Lynx vs Phoenix Mercury",
+        "matchup": "Minnesota Lynx vs Phoenix Mercury",
+        "odds": -115,
+        "pick": "Lynx (-12.5) cover the spread (Lynx vs Mercury)",
+        "probability": null,
+        "source": "SportyTraderWNBA",
+        "sport": "WNBA",
+        "units": 1
+      },
+      "probability": null,
+      "probability_source": "",
+      "profit": null,
+      "raw_decision": "BET",
+      "raw_edge": null,
+      "raw_probability": null,
+      "raw_units": 1.0,
+      "result": "pending",
+      "source": "SportyTraderWNBA",
+      "sport": "WNBA",
+      "stake_units": 1.0,
+      "units": 1.0
+    },
+    {
       "bet_type": "totals",
       "cache_type": "model_cache",
       "calibration_eligible": true,
@@ -161624,8 +161667,8 @@
   "schema_version": 1,
   "summary": {
     "decided_picks": 1910,
-    "pending_picks": 70,
-    "total_picks": 2022,
+    "pending_picks": 71,
+    "total_picks": 2023,
     "trainable_decided_picks": 128
   }
 }
