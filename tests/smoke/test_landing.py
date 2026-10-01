@@ -77,6 +77,7 @@ def test_landing_routes_every_app_without_new_tabs():
         "/shotlab/",
         "/degree/",
         "/radar/",
+        "/timer/",
     }
     app_cards = [link for link in parser.links if "app-card" in link.get("class", "")]
 
@@ -169,7 +170,7 @@ def test_robots_and_sitemap_index_only_public_routes():
 
     assert "User-agent: *" in robots
     assert "Sitemap: https://harsh.bet/sitemap.xml" in robots
-    for private in ("/today/", "/daymark/", "/slate/", "/fare/", "/recipes/", "/gym/", "/notes/", "/degree/", "/research/", "/quizlet/", "/radar/"):
+    for private in ("/today/", "/daymark/", "/slate/", "/fare/", "/recipes/", "/gym/", "/notes/", "/degree/", "/research/", "/quizlet/", "/radar/", "/timer/"):
         assert f"Disallow: {private}" in robots
     assert "Disallow: /\n" not in robots
     assert "Disallow: /portfolio/" not in robots
