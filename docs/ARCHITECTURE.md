@@ -21,6 +21,7 @@ Harsh4873/shotlab              ──> harsh.bet/shotlab/
 Harsh4873/degree               ──> harsh.bet/degree/
 Harsh4873/radar                ──> harsh.bet/radar/
 Harsh4873/timer                ──> harsh.bet/timer/
+Harsh4873/planner              ──> harsh.bet/planner/
 ```
 
 The `/apps/` launcher is a small Vite + TypeScript page with no framework, persistence, authentication, model pipeline, or runtime API dependency. Its anchors work without JavaScript. The domain root redirects to `/portfolio/`.

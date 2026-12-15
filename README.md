@@ -24,6 +24,7 @@
 | `/degree/` | Degree Canvas | `Harsh4873/degree` |
 | `/radar/` | Radar (literature, campus, paid studies) | `Harsh4873/radar` |
 | `/timer/` | Timer | `Harsh4873/timer` |
+| `/planner/` | Planner (placeholder) | `Harsh4873/planner` |
 
 The user-site repository owns the `harsh.bet` custom domain. GitHub Pages applies that domain to the project repositories at their matching paths, so project repositories do not contain a `CNAME` file.
 
