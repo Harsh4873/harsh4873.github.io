@@ -11,20 +11,21 @@
 | `/apps/` | App launcher | `Harsh4873/harsh4873.github.io` |
 | `/today/` | Shared daily operating view | `Harsh4873/harsh4873.github.io` |
 | `/pickledger/` | PickLedger | `Harsh4873/pickledger` |
+| `/simulator/` | Simulator | `Harsh4873/simulator` |
 | `/daymark/` | Daymark | `Harsh4873/daymark` |
 | `/slate/` | Slate | `Harsh4873/slate` |
 | `/gym/` | Gym | `Harsh4873/gym` |
 | `/fare/` | Fare | `Harsh4873/fare` |
 | `/recipes/` | Recipes | `Harsh4873/recipes` |
 | `/genes/` | MtbScope | `Harsh4873/genes` |
-| `/research/` | Recall (papers) | `Harsh4873/research` |
+| `/research/` | Paper reader | `Harsh4873/research` |
 | `/quizlet/` | Quizlet (exam flashcards) | `Harsh4873/quizlet` |
 | `/notes/` | Notes | `Harsh4873/notes` |
 | `/shotlab/` | ShotLab | `Harsh4873/shotlab` |
 | `/degree/` | Degree Canvas | `Harsh4873/degree` |
-| `/radar/` | Radar (literature, campus, paid studies) | `Harsh4873/radar` |
+| `/radar/` | Radar (campus events and paid studies) | `Harsh4873/radar` |
 | `/timer/` | Timer | `Harsh4873/timer` |
-| `/planner/` | Planner (placeholder) | `Harsh4873/planner` |
+| `/planner/` | Planner | `Harsh4873/planner` |
 
 The user-site repository owns the `harsh.bet` custom domain. GitHub Pages applies that domain to the project repositories at their matching paths, so project repositories do not contain a `CNAME` file.
 

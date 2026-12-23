@@ -14,6 +14,7 @@ PROJECT_PATHS = (
     "/daymark/",
     "/slate/",
     "/pickledger/",
+    "/simulator/",
     "/genes/",
     "/research/",
     "/quizlet/",
@@ -33,6 +34,7 @@ PUBLIC_INDEX_PATHS = (
     "https://harsh.bet/apps/",
     "https://harsh.bet/portfolio/",
     "https://harsh.bet/pickledger/",
+    "https://harsh.bet/simulator/",
     "https://harsh.bet/genes/",
     "https://harsh.bet/shotlab/",
 )

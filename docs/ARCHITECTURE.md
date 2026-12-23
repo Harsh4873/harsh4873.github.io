@@ -8,6 +8,7 @@ Harsh4873/harsh4873.github.io  ──> harsh.bet/            (redirects to /port
                                       harsh.bet/today/
 Harsh4873/portfolio            ──> harsh.bet/portfolio/
 Harsh4873/pickledger           ──> harsh.bet/pickledger/
+Harsh4873/simulator            ──> harsh.bet/simulator/
 Harsh4873/daymark              ──> harsh.bet/daymark/
 Harsh4873/slate                ──> harsh.bet/slate/
 Harsh4873/gym                  ──> harsh.bet/gym/

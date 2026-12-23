@@ -67,6 +67,7 @@ def test_landing_routes_every_app_without_new_tabs():
         "/daymark/",
         "/slate/",
         "/pickledger/",
+        "/simulator/",
         "/genes/",
         "/research/",
         "/quizlet/",
@@ -180,6 +181,7 @@ def test_robots_and_sitemap_index_only_public_routes():
         "https://harsh.bet/apps/",
         "https://harsh.bet/portfolio/",
         "https://harsh.bet/pickledger/",
+        "https://harsh.bet/simulator/",
         "https://harsh.bet/genes/",
         "https://harsh.bet/shotlab/",
     }
