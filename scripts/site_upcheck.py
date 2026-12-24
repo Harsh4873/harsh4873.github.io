@@ -27,6 +27,7 @@ PROJECT_PATHS = (
     "/radar/",
     "/timer/",
     "/planner/",
+    "/video/",
 )
 
 PUBLIC_INDEX_PATHS = (
@@ -55,7 +56,8 @@ def main() -> int:
 
     source_contract = (
         ('<link rel="canonical" href="https://harsh.bet/apps/"', "canonical URL"),
-        ('<meta name="theme-color" content="#151513"', "dark theme color"),
+        ('<link rel="apple-touch-icon" sizes="180x180" href="/apps/apple-touch-icon.png"', "Home Screen icon"),
+        ('<link rel="manifest" href="/apps/manifest.webmanifest"', "web app manifest"),
         ('href="../src/styles/landing.css"', "landing stylesheet entry"),
         ('src="../src/main.ts"', "TypeScript module entry"),
         ('href="/today/"', "Today dashboard route"),
@@ -82,14 +84,13 @@ def main() -> int:
         today_contract = (
             ('href="https://harsh.bet/today/"', "Today canonical URL"),
             ('src="../src/today/main.ts"', "Today TypeScript entry"),
-            ('id="priority-card"', "Today priority card"),
-            ('id="advice-card"', "Today advice card"),
-            ('id="nutrition-card"', "Today nutrition card"),
-            ('id="workout-card"', "Today workout card"),
-            ('id="trend-card"', "Today trend card"),
-            ('data-theme-option="light"', "Today light theme control"),
-            ('data-theme-option="system"', "Today system theme control"),
-            ('data-theme-option="dark"', "Today dark theme control"),
+            ('id="today-date"', "Today date heading"),
+            ('id="summary"', "Today summary line"),
+            ('id="column-one"', "Today first column"),
+            ('id="column-two"', "Today second column"),
+            ('id="not-set-up"', "Today first-use section"),
+            ('id="theme"', "Today theme control"),
+            ('href="/today/apple-touch-icon.png"', "Today Home Screen icon"),
         )
         for marker, label in today_contract:
             if marker not in today_html:
@@ -114,11 +115,16 @@ def main() -> int:
             failures.append(f"compiled asset is missing: {reference}")
 
     # Every app icon the landing references must actually ship. A missing one
-    # renders as a broken image in both the rail and the grid, and nothing else
-    # here would catch it - the page still builds and every link still works.
+    # renders as a broken image, and nothing else here would catch it - the page
+    # still builds and every link still works.
     for icon in sorted(set(re.findall(r'src="(/app-icons/[^"]+)"', source))):
         if not (DIST / icon.lstrip("/")).is_file():
             failures.append(f"app icon is missing from the build: {icon}")
+
+    for name in ("apple-touch-icon.png", "favicon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"):
+        for page in ("apps", "today"):
+            if not (DIST / page / name).is_file():
+                failures.append(f"dist/{page}/{name} is missing")
 
     cname = DIST / "CNAME"
     if not cname.is_file() or cname.read_text(encoding="utf-8").strip() != "harsh.bet":

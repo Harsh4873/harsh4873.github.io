@@ -23,13 +23,14 @@ Harsh4873/degree               ──> harsh.bet/degree/
 Harsh4873/radar                ──> harsh.bet/radar/
 Harsh4873/timer                ──> harsh.bet/timer/
 Harsh4873/planner              ──> harsh.bet/planner/
+Harsh4873/video                ──> harsh.bet/video/
 ```
 
-The `/apps/` launcher is a small Vite + TypeScript page with no framework, persistence, authentication, model pipeline, or runtime API dependency. Its anchors work without JavaScript. The domain root redirects to `/portfolio/`.
+The `/apps/` page is plain HTML and CSS built with Vite. Its links work without JavaScript; the one script only shows the Add to Home Screen steps in iPhone Safari. `/today/` is TypeScript with no framework. The domain root redirects to `/portfolio/`.
 
 Each project repository builds and deploys its own `dist/` artifact through GitHub Actions. The user-site repository is the only repository with `CNAME`; GitHub Pages inherits that custom domain for project-site paths.
 
-## Landing deployment
+## Deployment
 
 `.github/workflows/deploy-pages.yml` runs on pushes to `main` and manual dispatches:
 

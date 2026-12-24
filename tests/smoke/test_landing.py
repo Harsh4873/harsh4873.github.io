@@ -1,11 +1,28 @@
 from __future__ import annotations
 
+import json
+import re
+import struct
 from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree
 
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+def _png_header(path: Path) -> tuple[int, int, int, int]:
+    data = path.read_bytes()
+    assert data[:8] == b"\x89PNG\r\n\x1a\n", f"{path} is not a PNG"
+    return struct.unpack(">IIBB", data[16:26])
+
+
+def _png_size(path: Path) -> tuple[int, int]:
+    return _png_header(path)[:2]
+
+
+def _png_color_type(path: Path) -> int:
+    return _png_header(path)[3]
 
 
 class LandingParser(HTMLParser):
@@ -62,7 +79,6 @@ def test_root_redirects_to_portfolio():
 def test_landing_routes_every_app_without_new_tabs():
     _, parser = _landing()
     expected_paths = {
-        "/",
         "/today/",
         "/daymark/",
         "/slate/",
@@ -89,29 +105,59 @@ def test_landing_routes_every_app_without_new_tabs():
     assert all(link.get("target") in (None, "") for link in app_cards)
 
 
-def test_landing_uses_the_app_rail_and_shared_theme():
+def test_every_app_has_its_own_icon_and_says_what_it_is():
+    html, _ = _landing()
+    cards = re.findall(
+        r'<a class="app-card" href="([^"]+)"><img class="app-icon" src="/app-icons/([a-z-]+)\.webp"[^>]*alt=""[^>]*/><strong>([^<]+)</strong><span>([^<]+)</span></a>',
+        html,
+    )
+    app_cards = html.count('class="app-card"')
+
+    assert len(cards) == app_cards, "every card needs an icon, a name and a few words on what it does"
+    icons = [icon for _, icon, _, _ in cards]
+    assert len(set(icons)) == len(icons), "two apps share an icon"
+    for icon in icons:
+        assert (ROOT / "public" / "app-icons" / f"{icon}.webp").is_file()
+
+
+def test_landing_and_today_can_be_added_to_a_home_screen():
+    for page in ("apps", "today"):
+        html = (ROOT / page / "index.html").read_text(encoding="utf-8")
+        folder = ROOT / "public" / page
+
+        assert f'<link rel="apple-touch-icon" sizes="180x180" href="/{page}/apple-touch-icon.png" />' in html
+        assert f'<link rel="manifest" href="/{page}/manifest.webmanifest" />' in html
+        assert "viewport-fit=cover" in html
+        manifest = json.loads((folder / "manifest.webmanifest").read_text(encoding="utf-8"))
+        assert manifest["display"] == "standalone"
+        assert manifest["start_url"] == f"/{page}/"
+        # The other apps live at sibling paths; a narrower scope would open them in a browser sheet.
+        assert manifest["scope"] == "/"
+        for icon in manifest["icons"]:
+            path = ROOT / "public" / icon["src"].lstrip("/")
+            assert _png_size(path) == tuple(int(side) for side in icon["sizes"].split("x"))
+        assert _png_size(folder / "apple-touch-icon.png") == (180, 180)
+        # iPhones paint transparent pixels black, so the touch icon has to be solid.
+        assert _png_color_type(folder / "apple-touch-icon.png") in (2, 3)
+
+
+def test_landing_follows_the_saved_theme_and_works_without_javascript():
     html, _ = _landing()
     css = (ROOT / "src" / "styles" / "landing.css").read_text(encoding="utf-8")
-    script = (ROOT / "src" / "main.ts").read_text(encoding="utf-8")
 
-    assert 'class="app-rail"' in html
-    assert ".app-rail:hover" in css
-    assert ".app-rail:focus-within" in css
-    assert "transform: translateX" in css
-    assert ":root[data-theme='light']" in css
-    assert "--accent-deep: #500000;" in css
-    assert "--bg: #151513;" in css
-    assert "data-mobile-open" in script
-    assert "Escape" in script
-    assert "linear-gradient" not in css
-    assert "radial-gradient" not in css
+    assert "harsh-theme" in html
+    assert ":root[data-theme='dark']" in css
+    assert "gradient(" not in css
+    assert "text-transform: uppercase" not in css
+    assert 'id="ios-tip" hidden' in html
 
 
 def test_landing_is_responsive_and_accessible():
     css = (ROOT / "src" / "styles" / "landing.css").read_text(encoding="utf-8")
 
     assert ":focus-visible" in css
-    assert "@media (max-width: 820px)" in css
+    assert "@media (min-width: 640px)" in css
+    assert "@media (min-width: 1080px)" in css
     assert "min-width: 320px" in css
     assert not (ROOT / "data").exists()
     assert not (ROOT / "models").exists()

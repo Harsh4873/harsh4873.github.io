@@ -2,340 +2,67 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cut">
-<title>Today · Documentation</title>
-<meta name="description" content="How Today turns what Slate, Daymark, Fare and Gym keep on this device into a short, explained plan for the day.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help - Today</title>
+<meta name="description" content="How to use Today.">
 <meta name="color-scheme" content="light dark">
-<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/today/favicon.png">
 <style>
-/* harsh.bet docs kit v1. One self-contained page per app; edit --accent per app. */
-:root{
-  --accent:#4d7c0f;--accent-ink:var(--accent);
-  --bg:#f7f7f5;--panel:#ffffff;--panel-2:#f1f1ee;--ink:#17181b;--ink-2:#4a4d55;--ink-3:#7a7e88;
-  --line:#e3e3df;--code:#f3f2ee;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05);
-  --soft:color-mix(in oklab,var(--accent) 12%,transparent);
-  --soft-2:color-mix(in oklab,var(--accent) 22%,transparent);
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --r:14px;
-}
-@media (prefers-color-scheme:dark){:root{--accent-ink:color-mix(in oklab,var(--accent) 50%,#fff);
-  --bg:#0e0f12;--panel:#16181d;--panel-2:#1c1f25;--ink:#eceef2;--ink-2:#b7bcc6;--ink-3:#868c98;
-  --line:#272b33;--code:#1b1e24;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
-}}
+:root{--bg:#fafafa;--text:#1a1c1e;--soft:#555b61;--line:#dfe2e5;--accent:#c2410c}
+@media (prefers-color-scheme:dark){:root{--bg:#131416;--text:#eceef0;--soft:#a9b0b7;--line:#2e3236;--accent:#ff9a5c}}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:hidden}
-a{color:var(--accent-ink);text-underline-offset:2px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--panel);padding:8px 12px}
-
-/* top bar */
-.bar{position:sticky;top:0;z-index:5;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
-  background:color-mix(in oklab,var(--bg) 82%,transparent);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
-.bar-in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 20px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:650;color:var(--ink);text-decoration:none;min-width:0}
-.dot{width:22px;height:22px;border-radius:7px;background:var(--accent);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);flex:none}
-.brand small{color:var(--ink-3);font-weight:500}
-.bar .sp{flex:1}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);
-  background:var(--panel);color:var(--ink);text-decoration:none;font-size:14px;font-weight:550;white-space:nowrap}
-.btn:hover{border-color:var(--accent-ink)}
-.btn.primary{background:var(--accent);border-color:var(--accent-ink);color:#fff}
-
-/* hero */
-.hero{max-width:1180px;margin:0 auto;padding:44px 20px 8px}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;font:600 12px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;
-  color:var(--accent-ink);background:var(--soft);padding:7px 10px;border-radius:999px}
-.hero h1{font-size:clamp(32px,6vw,54px);line-height:1.05;letter-spacing:-.02em;margin:16px 0 10px}
-.hero p.lede{font-size:clamp(17px,2.2vw,20px);color:var(--ink-2);max-width:760px;margin:0}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chip{font-size:13px;padding:5px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--ink-2)}
-
-/* layout */
-.wrap{max-width:1180px;margin:0 auto;padding:24px 20px 80px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px}
-nav.toc{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;font-size:14px}
-nav.toc b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-3);margin-bottom:8px}
-nav.toc a{display:block;padding:6px 10px;border-left:2px solid var(--line);color:var(--ink-2);text-decoration:none}
-nav.toc a.on{color:var(--ink);border-left-color:var(--accent-ink);background:var(--soft);border-radius:0 8px 8px 0}
-nav.toc details summary{display:none}
-main{min-width:0}
-section{scroll-margin-top:80px;padding-top:8px;margin-bottom:56px}
-h2{font-size:clamp(24px,3.2vw,30px);letter-spacing:-.01em;margin:0 0 6px;display:flex;align-items:center;gap:10px}
-h2 .n{font:600 13px/1 var(--mono);color:var(--accent-ink);background:var(--soft);padding:6px 8px;border-radius:8px}
-h3{font-size:19px;margin:28px 0 8px}
-h4{font-size:15px;margin:18px 0 6px;color:var(--ink-2);text-transform:uppercase;letter-spacing:.06em}
-.sub{color:var(--ink-2);margin:0 0 18px}
-p,li{color:var(--ink)}
-ul,ol{padding-left:22px}
-li+li{margin-top:4px}
-hr{border:0;border-top:1px solid var(--line);margin:28px 0}
-
-/* cards */
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin:18px 0}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;box-shadow:var(--shadow)}
-.card h4{margin:0 0 6px;text-transform:none;letter-spacing:0;font-size:16px;color:var(--ink)}
-.card p{margin:0;color:var(--ink-2);font-size:15px}
-.card .ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--soft);color:var(--accent-ink);margin-bottom:10px;font-size:18px}
-.stat{font:700 clamp(24px,3vw,30px)/1.1 var(--sans);letter-spacing:-.02em}
-.stat+small{color:var(--ink-3);font-size:13px}
-
-/* flow diagram */
-.flow{display:flex;align-items:stretch;gap:0;margin:20px 0;overflow-x:auto;padding-bottom:4px}
-.flow .step{flex:1 1 0;min-width:150px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:14px;position:relative}
-.flow .step b{display:block;font-size:15px}
-.flow .step span{display:block;color:var(--ink-2);font-size:13.5px;margin-top:4px}
-.flow .step .k{font:600 11px/1 var(--mono);color:var(--accent-ink);text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px;display:block}
-.flow .arrow{flex:0 0 28px;display:grid;place-items:center;color:var(--ink-3)}
-.flow .arrow::before{content:"→";font-size:20px}
-@media (max-width:760px){.flow{flex-direction:column}.flow .arrow{flex-basis:26px}.flow .arrow::before{content:"↓"}}
-
-/* callouts */
-.note{border:1px solid var(--soft-2);background:var(--soft);border-radius:var(--r);padding:14px 16px;margin:18px 0}
-.note.warn{border-color:color-mix(in oklab,#d97706 40%,transparent);background:color-mix(in oklab,#d97706 10%,transparent)}
-.note b:first-child{display:block;margin-bottom:2px}
-.note p{margin:4px 0 0}
-
-/* math */
-.eq{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:14px 16px;margin:14px 0;overflow-x:auto}
-.eq math{font-size:1.15em}
-.eq .cap{display:block;font-size:13px;color:var(--ink-3);margin-top:8px}
-math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math",serif}
-
-/* tables */
-.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:var(--r);margin:16px 0;background:var(--panel)}
-table{border-collapse:collapse;width:100%;font-size:14.5px}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);background:var(--panel-2)}
-tr:last-child td{border-bottom:0}
-td code,li code,p code{font:13.5px var(--mono);background:var(--code);padding:1px 5px;border-radius:5px;word-break:break-word}
-pre{background:var(--code);border:1px solid var(--line);border-radius:10px;padding:14px;overflow-x:auto;font:13px/1.55 var(--mono)}
-
-/* key-value + tags */
-dl.kv{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:14px 0}
-dl.kv dt{font-weight:600}
-dl.kv dd{margin:0;color:var(--ink-2)}
-@media (max-width:560px){dl.kv{grid-template-columns:1fr}dl.kv dd{margin-bottom:8px}}
-.tag{display:inline-block;font:600 12px/1 var(--sans);padding:5px 8px;border-radius:6px;background:var(--panel-2);border:1px solid var(--line);color:var(--ink-2);margin:2px 4px 2px 0}
-.tag.a{background:var(--soft);border-color:var(--soft-2);color:var(--accent-ink)}
-
-/* numbered steps */
-ol.steps{list-style:none;padding:0;counter-reset:s;margin:16px 0}
-ol.steps>li{counter-increment:s;position:relative;padding:2px 0 14px 44px;margin:0}
-ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--soft);color:var(--accent-ink);font:700 13px/28px var(--sans);text-align:center}
-ol.steps>li::after{content:"";position:absolute;left:13.5px;top:32px;bottom:2px;width:1px;background:var(--line)}
-ol.steps>li:last-child::after{display:none}
-
-/* faq */
-details.faq{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0}
-details.faq summary{cursor:pointer;font-weight:600;list-style:none}
-details.faq summary::-webkit-details-marker{display:none}
-details.faq summary::after{content:"+";float:right;color:var(--ink-3)}
-details.faq[open] summary::after{content:"–"}
-figure{margin:18px 0}
-figure svg{max-width:100%;height:auto;display:block}
-figcaption{font-size:13px;color:var(--ink-3);margin-top:6px}
-
-footer{border-top:1px solid var(--line);color:var(--ink-3);font-size:14px}
-footer .in{max-width:1180px;margin:0 auto;padding:24px 20px calc(32px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
-
-/* phone */
-@media (max-width:900px){
-  .wrap{grid-template-columns:1fr;gap:12px;padding-top:12px}
-  nav.toc{position:static;max-height:none}
-  nav.toc details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
-  nav.toc details summary{display:block;cursor:pointer;font-weight:600}
-  nav.toc b{display:none}
-  nav.toc details[open] summary{margin-bottom:8px}
-  .hero{padding-top:28px}
-  .brand small{display:none}
-}
-@media print{.bar,nav.toc{display:none}.wrap{display:block}body{background:#fff}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:680px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+header a{min-height:44px;display:inline-flex;align-items:center}
+a{color:var(--accent)}
+h1{margin:20px 0 8px;font-size:32px;line-height:1.2}
+h2{margin:36px 0 8px;font-size:20px;line-height:1.3}
+p{margin:0 0 12px}
+.intro{color:var(--soft);font-size:17px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin:0 0 6px}
+footer{margin-top:44px;padding-top:18px;padding-bottom:40px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
 </style>
 </head>
 <body>
-<a class="skip" href="#content">Skip to content</a>
-<header class="bar"><div class="bar-in">
-  <a class="brand" href="../"><span class="dot" aria-hidden="true"></span>Today <small>Documentation</small></a>
-  <span class="sp"></span>
-  <a class="btn primary" href="../">Open Today</a>
-</div></header>
-
-<div class="hero">
-  <span class="eyebrow">Documentation</span>
-  <h1>Today</h1>
-  <p class="lede">How Today turns what Slate, Daymark, Fare and Gym keep on this device into a short, explained plan for the day.</p>
-  <div class="meta"><span class="chip">harsh.bet/today</span><span class="chip">Updated Dec 11, 2026</span></div>
-</div>
-
-<div class="wrap">
-  <nav class="toc" aria-label="On this page"><details open><summary>Contents</summary><b>On this page</b>
-    <!-- TOC links are filled in by the script below from the section headings -->
-  </details></nav>
-  <main id="content">
-
-<section id="overview">
-  <h2>Overview</h2>
-  <p class="sub">Today is one read-only screen for the day. It reads what Slate, Daymark, Fare and Gym already keep on this device and turns it into a short plan: the task to start, the habits still open, the food and training left, and how the last few weeks are moving.</p>
-  <div class="grid">
-    <div class="card"><div class="stat">4</div><small>apps read: Slate, Daymark, Fare and Gym</small></div>
-    <div class="card"><div class="stat">3</div><small>suggestions at most, each with its evidence</small></div>
-    <div class="card"><div class="stat">0</div><small>writes back to any app</small></div>
-    <div class="card"><div class="stat">0</div><small>servers involved; it all runs in the browser</small></div>
-  </div>
-  <div class="note"><b>Same device, same browser</b><p>Today can only see what the other apps saved in this browser on harsh.bet. Open Slate, Daymark, Fare or Gym here first and Today will find them. Anything it can't find shows as not connected.</p></div>
+<header><a href="/today/">Back to Today</a></header>
+<main>
+<h1>Using Today</h1>
+<p class="intro">Today puts what is left of your day on one page: tasks from Slate, habits from Daymark, food from Fare and your workout from Gym.</p>
+<section id="set-it-up">
+<h2>Set it up</h2>
+<ul>
+<li>Use Slate, Daymark, Fare or Gym in the same browser. Whatever you save there shows up here the next time you open Today.</li>
+<li>You don’t need all four. An app you haven’t used is listed at the bottom with a link to open it.</li>
+</ul>
 </section>
-
-<section id="using">
-  <h2>Using it</h2>
-  <div class="grid">
-    <div class="card"><div class="ico">💡</div><h4>Advice</h4><p>Up to three suggested actions, most urgent first. Each says which app it came from and why.</p></div>
-    <div class="card"><div class="ico">🎯</div><h4>Priority</h4><p>The one Slate task to start next, and why it ranks first.</p></div>
-    <div class="card"><div class="ico">📅</div><h4>Due</h4><p>Every Slate task due today or overdue.</p></div>
-    <div class="card"><div class="ico">✅</div><h4>Habits</h4><p>Daymark habits still open today, the ones carrying recent misses, and weekly or monthly goals still in progress.</p></div>
-    <div class="card"><div class="ico">🥗</div><h4>Nutrition</h4><p>Calories and protein eaten today from Fare, against your targets.</p></div>
-    <div class="card"><div class="ico">🏋️</div><h4>Workout</h4><p>Today's Gym plan by block, with what's done and skipped.</p></div>
-    <div class="card"><div class="ico">📈</div><h4>Trends</h4><p>Four weeks of nutrition, training and habit consistency, and a sentence on whether they're moving together.</p></div>
-  </div>
-  <dl class="kv">
-    <dt>Refresh</dt><dd>The ↻ button reads the apps again. Today also refreshes when another tab saves data and when you come back to the tab.</dd>
-    <dt>Theme</dt><dd>Light, system or dark, saved in this browser.</dd>
-    <dt>Sources</dt><dd>The strip at the bottom shows which of the four apps were found.</dd>
-  </dl>
+<section id="what-each-part-shows">
+<h2>What each part shows</h2>
+<ul>
+<li><strong>To do</strong>: tasks that are late, then due today, then the next few on your lists.</li>
+<li><strong>Habits</strong>: the ones not finished today, any “at most” limits, and weekly or monthly goals still open.</li>
+<li><strong>Workout</strong>: today’s session from Gym, or the home workout if Gym is set to Home. Finished moves are crossed out.</li>
+<li><strong>Food</strong>: calories and protein logged today against the goals you set in Fare.</li>
+<li><strong>Last four weeks</strong>: how much of your goals you hit on the days you logged. It appears once there are two weeks to compare.</li>
+</ul>
 </section>
-
-<section id="reading">
-  <h2>How it reads the apps</h2>
-  <div class="flow">
-    <div class="step"><span class="k">Find</span><b>Saved copies</b><span>Each app's local storage copy and its IndexedDB copy</span></div>
-    <div class="arrow" aria-hidden="true"></div>
-    <div class="step"><span class="k">Check</span><b>Shape</b><span>A copy that doesn't look like that app's data is ignored</span></div>
-    <div class="arrow" aria-hidden="true"></div>
-    <div class="step"><span class="k">Pick</span><b>Newest</b><span>The more recently saved copy wins</span></div>
-    <div class="arrow" aria-hidden="true"></div>
-    <div class="step"><span class="k">Build</span><b>Today</b><span>Ranking, advice, pressure and trends</span></div>
-  </div>
-  <div class="tbl"><table>
-    <thead><tr><th>App</th><th>What Today uses</th></tr></thead>
-    <tbody>
-      <tr><td><b>Slate</b></td><td>Open tasks, due dates and section order</td></tr>
-      <tr><td><b>Daymark</b></td><td>Habits, their schedules, pauses and check-ins, and which day the week starts on</td></tr>
-      <tr><td><b>Fare</b></td><td>Today's logged foods and the calorie and protein targets</td></tr>
-      <tr><td><b>Gym</b></td><td>The weekly program and the workout logs</td></tr>
-    </tbody>
-  </table></div>
+<section id="on-an-iphone">
+<h2>On an iPhone</h2>
+<ul>
+<li>An iPhone keeps the data of each Home Screen icon apart. If you add Today, Slate and Gym as three icons, Today can’t see the other two.</li>
+<li>To keep them together, add the <a href="/apps/">Apps page</a> to your Home Screen and open everything from that one icon, or use them all in Safari.</li>
+</ul>
 </section>
-
-<section id="ranking">
-  <h2>Picking the priority task</h2>
-  <p>Open Slate tasks are sorted in four groups, then by due date, then by Slate's own section and task order:</p>
-  <ol class="steps">
-    <li><b>Overdue.</b> Due before today. Shows as "Overdue since" the date.</li>
-    <li><b>Due today.</b></li>
-    <li><b>Due later.</b> Shows the date.</li>
-    <li><b>No due date.</b> Shows as "First in Slate".</li>
-  </ol>
-  <p>The first task after sorting is the priority. A habit counts as carrying misses when it was scheduled and not done or skipped on any of the last 14 days.</p>
+<section id="good-to-know">
+<h2>Good to know</h2>
+<ul>
+<li>Today only reads. It never adds, changes or deletes anything in the other apps.</li>
+<li>Nothing is sent anywhere. The page is put together on your device.</li>
+<li>It updates when you come back to it, or when another tab saves something.</li>
+</ul>
 </section>
-
-<section id="advice">
-  <h2>The advice rules</h2>
-  <p class="sub">Every suggestion comes from a fixed rule, so the same data always gives the same advice. Each rule has a weight; the three highest show.</p>
-  <div class="tbl"><table>
-    <thead><tr><th>Rule</th><th>When it fires</th><th>Weight</th></tr></thead>
-    <tbody>
-      <tr><td>Move the overdue task first</td><td>The priority task is overdue</td><td>96</td></tr>
-      <tr><td>Reduce to a minimum day</td><td>Two of the three weekly consistency scores fell by more than 8 points</td><td>88</td></tr>
-      <tr><td>Start the priority task</td><td>The priority task isn't overdue</td><td>82</td></tr>
-      <tr><td>Restart a habit</td><td>A daily habit is carrying misses</td><td>78</td></tr>
-      <tr><td>Make the next meal protein-forward</td><td>After 1 PM with 35% or more of the protein target left</td><td>76 on a training day, 68 otherwise</td></tr>
-      <tr><td>Close a flexible window</td><td>A weekly or monthly goal ends within a day</td><td>74</td></tr>
-      <tr><td>Keep room for court time</td><td>Today's Gym plan has basketball or badminton</td><td>72</td></tr>
-      <tr><td>Training is handled</td><td>Every planned movement is done or skipped</td><td>38</td></tr>
-      <tr><td>Protein is covered</td><td>The protein target is met</td><td>35</td></tr>
-      <tr><td>Keep the day simple</td><td>Nothing else fired</td><td>20</td></tr>
-    </tbody>
-  </table></div>
-</section>
-
-<section id="pressure">
-  <h2>Day pressure</h2>
-  <p>A 0 to 100 estimate of how much the day is asking, built only from load. No source on the device knows your calendar, so it never guesses how much free time you have.</p>
-  <div class="eq">
-    <math display="block"><mrow><mtext>score</mtext><mo>=</mo><mo>min</mo><mo>(</mo><mn>28</mn><mo>,</mo><mn>9</mn><mi>d</mi><mo>)</mo><mo>+</mo><mo>min</mo><mo>(</mo><mn>22</mn><mo>,</mo><mn>3</mn><mi>m</mi><mo>)</mo><mo>+</mo><mo>min</mo><mo>(</mo><mn>10</mn><mo>,</mo><mn>2.5</mn><mi>h</mi><mo>)</mo><mo>+</mo><mo>min</mo><mo>(</mo><mn>20</mn><mo>,</mo><mn>1.5</mn><mi>b</mi><mo>)</mo><mo>+</mo><mo>min</mo><mo>(</mo><mn>12</mn><mo>,</mo><mn>1.5</mn><mi>w</mi><mo>)</mo><mo>+</mo><mn>8</mn><mi>g</mi></mrow></math>
-    <span class="cap"><i>d</i> tasks due, <i>m</i> recent habit misses, <i>h</i> habits due today, <i>b</i> other open tasks, <i>w</i> workout movements still open, and <i>g</i> the share of the protein target still open after 3 PM. Capped at 100.</span>
-  </div>
-  <div class="grid">
-    <div class="card"><h4><span class="tag">Light</span></h4><p>Under 25</p></div>
-    <div class="card"><h4><span class="tag">Manageable</span></h4><p>25 to 49</p></div>
-    <div class="card"><h4><span class="tag a">Loaded</span></h4><p>50 to 69</p></div>
-    <div class="card"><h4><span class="tag a">Tight</span></h4><p>70 and up</p></div>
-  </div>
-  <p>Confidence is Medium with two or more apps found and Low otherwise. It never says High, because the calendar is missing.</p>
-</section>
-
-<section id="trends">
-  <h2>Trends</h2>
-  <p>Each of the last four weeks gets three scores from 0 to 1, averaged over the days that have data:</p>
-  <div class="eq">
-    <math display="block"><mrow><mtext>adherence</mtext><mo>(</mo><mi>x</mi><mo>,</mo><mi>t</mi><mo>)</mo><mo>=</mo><mrow><mo>{</mo><mtable columnalign="left"><mtr><mtd><mi>x</mi><mo>/</mo><mi>t</mi></mtd><mtd><mi>x</mi><mo>≤</mo><mi>t</mi></mtd></mtr><mtr><mtd><mo>max</mo><mo>(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo>−</mo><mi>x</mi><mo>/</mo><mi>t</mi><mo>)</mo></mtd><mtd><mi>x</mi><mo>&gt;</mo><mi>t</mi></mtd></mtr></mtable></mrow></mrow></math>
-    <span class="cap">Nutrition is the average adherence of calories and protein to their targets, so overshooting costs as much as falling short.</span>
-  </div>
-  <dl class="kv">
-    <dt>Training</dt><dd>Movements completed over movements planned that day; a skipped day is 0.</dd>
-    <dt>Habits</dt><dd>The average progress of the habits scheduled that day.</dd>
-    <dt>Direction</dt><dd>A change of more than 4 points week over week counts as up or down. When two or three scores move the same way, Today says so.</dd>
-  </dl>
-</section>
-
-<section id="privacy">
-  <h2>Privacy</h2>
-  <p>Today runs entirely in your browser. It reads the other apps' saved copies on this device and never writes to them, never sends them anywhere, and has no account or server. The only thing it saves is your theme choice. The page is kept out of search engines.</p>
-</section>
-
-<section id="dev">
-  <h2>Development</h2>
-  <p>Today lives in the main harsh.bet repository next to the app launcher, built with Vite and TypeScript.</p>
-  <pre>npm ci
-npm test          # data contract and smoke tests
-npm run typecheck
-npm run upcheck   # build and route checks</pre>
-  <p>A saved Slate payload is kept as a test fixture so Today notices if Slate's storage shape changes.</p>
-</section>
-
-<section id="faq">
-  <h2>FAQ</h2>
-  <details class="faq"><summary>Why does an app show as not connected?</summary><p>Nothing from it is saved in this browser yet. Open the app on harsh.bet in the same browser, and Today will pick it up on the next refresh.</p></details>
-  <details class="faq"><summary>Can Today change my tasks or logs?</summary><p>No. It only reads. Every link opens the app that owns the data.</p></details>
-</section>
-
 </main>
-</div>
-
-<footer><div class="in">
-  <span>Today · harsh.bet</span>
-  <a href="../">Back to Today</a>
-  <a href="https://github.com/Harsh4873/harsh4873.github.io">Source on GitHub</a>
-</div></footer>
-
-<script>
-(function(){
-  var nav=document.querySelector('nav.toc details'),secs=[].slice.call(document.querySelectorAll('main section[id]'));
-  secs.forEach(function(s,i){
-    var h=s.querySelector('h2');if(!h)return;
-    if(!h.querySelector('.n')){var n=document.createElement('span');n.className='n';n.textContent=String(i+1).padStart(2,'0');h.prepend(n)}
-    var a=document.createElement('a');a.href='#'+s.id;a.textContent=h.textContent.replace(/^\d+/,'').trim();nav.appendChild(a);
-  });
-  if(matchMedia('(max-width:900px)').matches)nav.open=false;
-  nav.addEventListener('click',function(e){if(e.target.tagName==='A'&&matchMedia('(max-width:900px)').matches)nav.open=false});
-  var links=[].slice.call(nav.querySelectorAll('a'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-20% 0px -70% 0px'});
-    secs.forEach(function(s){io.observe(s)});
-  }
-})();
-</script>
+<footer><a href="https://github.com/Harsh4873/harsh4873.github.io">Source code</a></footer>
 </body>
 </html>

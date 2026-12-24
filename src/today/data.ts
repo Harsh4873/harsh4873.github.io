@@ -2,6 +2,8 @@ import type {
   AppData,
   DaymarkState,
   FareState,
+  GymState,
+  HomeLogEntry,
   LogsByDate,
   ProgramByDay,
   SlateState,
@@ -149,12 +151,32 @@ function parseGymStorage<T>(key: string, nestedKey: string): T | null {
   }
 }
 
-function readGym(): AppData<{ program: ProgramByDay | null; logs: LogsByDate }> {
+function readHomeLog(): HomeLogEntry[] {
+  try {
+    const parsed: unknown = JSON.parse(window.localStorage.getItem('harsh-gym-home-log-v1') ?? '[]');
+    return Array.isArray(parsed)
+      ? parsed.filter((entry): entry is HomeLogEntry => typeof object(entry)?.dateKey === 'string')
+      : [];
+  } catch {
+    return [];
+  }
+}
+
+function readTrainingMode(): GymState['mode'] {
+  try {
+    return window.localStorage.getItem('harsh-gym-mode-v1') === 'home' ? 'home' : 'gym';
+  } catch {
+    return 'gym';
+  }
+}
+
+function readGym(): AppData<GymState> {
   const program = parseGymStorage<ProgramByDay>('harsh-gym-program-v1', 'program');
   const logs = parseGymStorage<LogsByDate>('harsh-gym-logs-v1', 'logs') ?? {};
-  const connected = Boolean(program || Object.keys(logs).length);
+  const homeLog = readHomeLog();
+  const connected = Boolean(program || Object.keys(logs).length || homeLog.length);
   return {
-    state: connected ? { program, logs } : null,
+    state: connected ? { program, logs, mode: readTrainingMode(), homeLog } : null,
     connected,
     source: connected ? 'localstorage' : 'none',
   };

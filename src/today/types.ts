@@ -87,9 +87,7 @@ export interface FareState {
 export interface Exercise {
   id: string;
   name: string;
-  kind: 'strength' | 'cardio' | 'mobility';
-  target?: { sets?: number; minutes?: number };
-  workoutBlock?: 1 | 2;
+  kind: string;
   workoutLabel?: string;
 }
 
@@ -101,8 +99,24 @@ export interface WorkoutLog {
   exerciseSnapshot?: Exercise[];
 }
 
+export type TrainingMode = 'gym' | 'home';
+
+export interface HomeLogEntry {
+  dateKey: DateKey;
+  title: string;
+  completed: boolean;
+}
+
+/** Keyed by Gym's session names, which start with the weekday: "Mon CBAT", "Tue LBSA". */
 export type ProgramByDay = Record<string, Exercise[]>;
 export type LogsByDate = Record<DateKey, WorkoutLog>;
+
+export interface GymState {
+  program: ProgramByDay | null;
+  logs: LogsByDate;
+  mode: TrainingMode;
+  homeLog: HomeLogEntry[];
+}
 
 export interface AppData<T> {
   state: T | null;
@@ -114,7 +128,7 @@ export interface TodaySources {
   daymark: AppData<DaymarkState>;
   slate: AppData<SlateState>;
   fare: AppData<FareState>;
-  gym: AppData<{ program: ProgramByDay | null; logs: LogsByDate }>;
+  gym: AppData<GymState>;
 }
 
 export interface HabitStatus {
@@ -123,13 +137,11 @@ export interface HabitStatus {
   target: number;
   ratio: number;
   complete: boolean;
-  label: string;
-  previousMisses: number;
 }
 
 export interface TrendWeek {
   label: string;
-  nutrition: number | null;
-  training: number | null;
+  food: number | null;
+  workouts: number | null;
   habits: number | null;
 }

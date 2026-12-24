@@ -1,29 +1,33 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Harsh Dave - Apps</title>
-    <meta name="description" content="Apps by Harsh Dave." />
-    <meta name="theme-color" content="#151513" />
-    <meta property="og:title" content="Harsh Dave - Apps" />
-    <meta property="og:description" content="Apps by Harsh Dave." />
+    <meta name="description" content="Apps by Harsh Dave: a workout log, a to-do list, a research paper reader, flashcards, graded sports picks and more. Free, with no account." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="Apps by Harsh Dave" />
+    <meta property="og:description" content="A workout log, a to-do list, a paper reader, flashcards, graded sports picks and more. Free, with no account." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://harsh.bet/apps/" />
+    <meta property="og:image" content="https://harsh.bet/apps/share.jpg" />
     <meta property="og:site_name" content="harsh.bet" />
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="apple-mobile-web-app-title" content="Apps" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="canonical" href="https://harsh.bet/apps/" />
+    <link rel="icon" type="image/png" href="/apps/favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apps/apple-touch-icon.png" />
+    <link rel="manifest" href="/apps/manifest.webmanifest" />
     <script>
       (() => {
+        let theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
         try {
-          const savedTheme = localStorage.getItem('harsh-theme');
-          const theme = savedTheme === 'light' || savedTheme === 'dark'
-            ? savedTheme
-            : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-          document.documentElement.dataset.theme = theme;
-        } catch {
-          document.documentElement.dataset.theme = 'dark';
-        }
+          const saved = localStorage.getItem('harsh-theme');
+          if (saved === 'light' || saved === 'dark') theme = saved;
+        } catch { /* storage can be blocked; the phone's own setting still applies */ }
+        document.documentElement.dataset.theme = theme;
+        document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#101113' : '#ffffff';
       })();
     </script>
     <link rel="stylesheet" href="../src/styles/landing.css" />
@@ -31,59 +35,52 @@
   <body>
     <a class="skip-link" href="#main-content">Skip to apps</a>
 
-    <aside class="app-rail" aria-label="App navigation">
-      <div class="rail-topline">
-        <a class="rail-mark" href="#main-content" aria-label="Harsh Dave, apps">HD</a>
-        <button class="mobile-menu-button" type="button" data-menu-toggle aria-expanded="false" aria-controls="app-rail-content">Menu</button>
-      </div>
+    <header class="top">
+      <a class="home-link" href="/"><img src="/app-icons/portfolio.webp" width="36" height="36" alt="" />Harsh Dave</a>
+      <a class="help-link" href="/documentation/">Help</a>
+    </header>
 
-      <nav class="rail-content app-nav" id="app-rail-content" aria-label="Apps">
-        <a href="/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/portfolio.png" alt="" /></span><strong>Portfolio</strong></a>
-        <a href="/today/" class="app-nav-link"><span class="nav-icon today-icon" aria-hidden="true">TOD</span><strong>Today</strong></a>
-        <a href="/pickledger/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/pickledger.png" alt="" /></span><strong>PickLedger</strong></a>
-        <a href="/simulator/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/simulator.svg" alt="" /></span><strong>Simulator</strong></a>
-        <a href="/genes/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/mtbscope.svg" alt="" /></span><strong>MtbScope</strong></a>
-        <a href="/research/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/paper-reader.svg" alt="" /></span><strong>Paper reader</strong></a>
-        <a href="/quizlet/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/flashcards.svg" alt="" /></span><strong>Flashcards</strong></a>
-        <a href="/radar/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/radar.svg" alt="" /></span><strong>Radar</strong></a>
-        <a href="/daymark/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/daymark.png" alt="" /></span><strong>Daymark</strong></a>
-        <a href="/slate/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/slate.png" alt="" /></span><strong>Slate</strong></a>
-        <a href="/notes/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/notes.png" alt="" /></span><strong>Notes</strong></a>
-        <a href="/fare/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/fare.png" alt="" /></span><strong>Fare</strong></a>
-        <a href="/recipes/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/recipes.svg" alt="" /></span><strong>Recipes</strong></a>
-        <a href="/gym/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/gym.png" alt="" /></span><strong>Gym</strong></a>
-        <a href="/shotlab/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/shotlab.png" alt="" /></span><strong>ShotLab</strong></a>
-        <a href="/degree/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/degree.svg" alt="" /></span><strong>Degree</strong></a>
-        <a href="/video/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/video.svg" alt="" /></span><strong>Video</strong></a>
-        <a href="/timer/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/timer.svg" alt="" /></span><strong>Timer</strong></a>
-        <a href="/planner/" class="app-nav-link"><span class="nav-icon"><img src="/app-icons/planner.svg" alt="" /></span><strong>Planner</strong></a>
-        <a href="/documentation/" class="app-nav-link"><span class="nav-icon today-icon" aria-hidden="true">DOC</span><strong>Docs</strong></a>
-      </nav>
-    </aside>
-    <button class="rail-scrim" type="button" data-menu-close aria-label="Close menu" tabindex="-1"></button>
-
-    <main class="app-launcher" id="main-content" aria-label="Apps">
-      <div class="app-grid">
-        <a class="app-card" href="/"><img class="app-icon" src="/app-icons/portfolio.png" alt="" /><strong>Portfolio</strong></a>
-        <a class="app-card" href="/today/"><span class="app-icon today-app-icon" aria-hidden="true"><span>TOD</span></span><strong>Today</strong></a>
-        <a class="app-card" href="/pickledger/"><img class="app-icon" src="/app-icons/pickledger.png" alt="" /><strong>PickLedger</strong></a>
-        <a class="app-card" href="/simulator/"><img class="app-icon" src="/app-icons/simulator.svg" alt="" /><strong>Simulator</strong></a>
-        <a class="app-card" href="/genes/"><img class="app-icon" src="/app-icons/mtbscope.svg" alt="" /><strong>MtbScope</strong></a>
-        <a class="app-card" href="/research/"><img class="app-icon" src="/app-icons/paper-reader.svg" alt="" /><strong>Paper reader</strong></a>
-        <a class="app-card" href="/quizlet/"><img class="app-icon" src="/app-icons/flashcards.svg" alt="" /><strong>Flashcards</strong></a>
-        <a class="app-card" href="/radar/"><img class="app-icon" src="/app-icons/radar.svg" alt="" /><strong>Radar</strong></a>
-        <a class="app-card" href="/daymark/"><img class="app-icon" src="/app-icons/daymark.png" alt="" /><strong>Daymark</strong></a>
-        <a class="app-card" href="/slate/"><img class="app-icon" src="/app-icons/slate.png" alt="" /><strong>Slate</strong></a>
-        <a class="app-card" href="/notes/"><img class="app-icon" src="/app-icons/notes.png" alt="" /><strong>Notes</strong></a>
-        <a class="app-card" href="/fare/"><img class="app-icon" src="/app-icons/fare.png" alt="" /><strong>Fare</strong></a>
-        <a class="app-card" href="/recipes/"><img class="app-icon" src="/app-icons/recipes.svg" alt="" /><strong>Recipes</strong></a>
-        <a class="app-card" href="/gym/"><img class="app-icon" src="/app-icons/gym.png" alt="" /><strong>Gym</strong></a>
-        <a class="app-card" href="/shotlab/"><img class="app-icon" src="/app-icons/shotlab.png" alt="" /><strong>ShotLab</strong></a>
-        <a class="app-card" href="/degree/"><img class="app-icon" src="/app-icons/degree.svg" alt="" /><strong>Degree</strong></a>
-        <a class="app-card" href="/video/"><img class="app-icon" src="/app-icons/video.svg" alt="" /><strong>Video</strong></a>
-        <a class="app-card" href="/timer/"><img class="app-icon" src="/app-icons/timer.svg" alt="" /><strong>Timer</strong></a>
-        <a class="app-card" href="/planner/"><img class="app-icon" src="/app-icons/planner.svg" alt="" /><strong>Planner</strong></a>
+    <main id="main-content">
+      <div class="intro">
+        <h1>Apps</h1>
+        <p>Free to use, no account needed. What you add is saved in your own browser.</p>
       </div>
+      <div class="groups">
+        <section class="group group-day" aria-labelledby="group-day">
+          <h2 id="group-day">Every day</h2>
+          <ul>
+            <li><a class="app-card" href="/today/"><img class="app-icon" src="/app-icons/today.webp" width="96" height="96" alt="" /><strong>Today</strong><span>Your day on one page</span></a></li>
+            <li><a class="app-card" href="/daymark/"><img class="app-icon" src="/app-icons/daymark.webp" width="96" height="96" alt="" /><strong>Daymark</strong><span>Habit tracker</span></a></li>
+            <li><a class="app-card" href="/slate/"><img class="app-icon" src="/app-icons/slate.webp" width="96" height="96" alt="" /><strong>Slate</strong><span>To-do list</span></a></li>
+            <li><a class="app-card" href="/planner/"><img class="app-icon" src="/app-icons/planner.webp" width="96" height="96" alt="" /><strong>Planner</strong><span>Day planner</span></a></li>
+            <li><a class="app-card" href="/notes/"><img class="app-icon" src="/app-icons/notes.webp" width="96" height="96" alt="" /><strong>Notes</strong><span>Notes and lists</span></a></li>
+            <li><a class="app-card" href="/timer/"><img class="app-icon" src="/app-icons/timer.webp" width="96" height="96" alt="" /><strong>Timer</strong><span>Focus timer</span></a></li>
+            <li><a class="app-card" href="/gym/"><img class="app-icon" src="/app-icons/gym.webp" width="96" height="96" alt="" /><strong>Gym</strong><span>Workout log</span></a></li>
+            <li><a class="app-card" href="/fare/"><img class="app-icon" src="/app-icons/fare.webp" width="96" height="96" alt="" /><strong>Fare</strong><span>Calories and macros</span></a></li>
+            <li><a class="app-card" href="/recipes/"><img class="app-icon" src="/app-icons/recipes.webp" width="96" height="96" alt="" /><strong>Recipes</strong><span>Vegetarian meals</span></a></li>
+          </ul>
+        </section>
+        <section class="group group-school" aria-labelledby="group-school">
+          <h2 id="group-school">School and research</h2>
+          <ul>
+            <li><a class="app-card" href="/degree/"><img class="app-icon" src="/app-icons/degree.webp" width="96" height="96" alt="" loading="lazy" /><strong>Degree</strong><span>Master’s course planner</span></a></li>
+            <li><a class="app-card" href="/research/"><img class="app-icon" src="/app-icons/paper-reader.webp" width="96" height="96" alt="" loading="lazy" /><strong>Paper reader</strong><span>Read research papers</span></a></li>
+            <li><a class="app-card" href="/quizlet/"><img class="app-icon" src="/app-icons/flashcards.webp" width="96" height="96" alt="" loading="lazy" /><strong>Flashcards</strong><span>Make and study decks</span></a></li>
+            <li><a class="app-card" href="/genes/"><img class="app-icon" src="/app-icons/mtbscope.webp" width="96" height="96" alt="" loading="lazy" /><strong>MtbScope</strong><span>Tuberculosis genes</span></a></li>
+            <li><a class="app-card" href="/radar/"><img class="app-icon" src="/app-icons/radar.webp" width="96" height="96" alt="" loading="lazy" /><strong>Radar</strong><span>Texas A&amp;M events</span></a></li>
+            <li><a class="app-card" href="/video/"><img class="app-icon" src="/app-icons/video.webp" width="96" height="96" alt="" loading="lazy" /><strong>Video</strong><span>YouTube key points</span></a></li>
+          </ul>
+        </section>
+        <section class="group group-sports" aria-labelledby="group-sports">
+          <h2 id="group-sports">Sports</h2>
+          <ul>
+            <li><a class="app-card" href="/pickledger/"><img class="app-icon" src="/app-icons/pickledger.webp" width="96" height="96" alt="" loading="lazy" /><strong>PickLedger</strong><span>Graded sports picks</span></a></li>
+            <li><a class="app-card" href="/simulator/"><img class="app-icon" src="/app-icons/simulator.webp" width="96" height="96" alt="" loading="lazy" /><strong>Simulator</strong><span>Game simulations</span></a></li>
+            <li><a class="app-card" href="/shotlab/"><img class="app-icon" src="/app-icons/shotlab.webp" width="96" height="96" alt="" loading="lazy" /><strong>ShotLab</strong><span>Check your jump shot</span></a></li>
+          </ul>
+        </section>
+      </div>
+      <p class="ios-tip" id="ios-tip" hidden>To keep an app on your Home Screen, open it, tap Share, then Add to Home Screen. On newer iPhones, Share is under the three dots next to the address.</p>
     </main>
 
     <script type="module" src="../src/main.ts"></script>

@@ -1,35 +1,8 @@
-import { deriveDashboard, formatShortDate, type DashboardModel } from './derive';
+import { deriveToday, formatShortDate, type FoodSummary, type HabitSummary, type TaskRow, type TaskSummary, type TodayModel, type WorkoutSummary } from './derive';
 import { readTodaySources } from './data';
-import type { Exercise, HabitStatus, SlateTask, TrendWeek } from './types';
+import type { HabitStatus, TrendWeek } from './types';
 
-const dashboard = document.querySelector<HTMLElement>('#dashboard');
-const dateNode = document.querySelector<HTMLElement>('#today-date');
-const syncNode = document.querySelector<HTMLElement>('#sync-state');
-const refreshButton = document.querySelector<HTMLButtonElement>('#refresh-button');
-const systemTheme = window.matchMedia('(prefers-color-scheme: light)');
-
-type ThemePreference = 'light' | 'system' | 'dark';
-
-function applyTheme(preference: ThemePreference, persist = true): void {
-  const resolved = preference === 'system' ? systemTheme.matches ? 'light' : 'dark' : preference;
-  document.documentElement.dataset.theme = resolved;
-  document.documentElement.dataset.themePreference = preference;
-  document.querySelectorAll<HTMLButtonElement>('[data-theme-option]').forEach((button) => {
-    button.setAttribute('aria-pressed', String(button.dataset.themeOption === preference));
-  });
-  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', resolved === 'light' ? '#efeee9' : '#10110f');
-  if (persist) {
-    try { window.localStorage.setItem('harsh-theme', preference); } catch { /* keep the in-memory preference */ }
-  }
-}
-
-document.querySelectorAll<HTMLButtonElement>('[data-theme-option]').forEach((button) => {
-  button.addEventListener('click', () => applyTheme(button.dataset.themeOption as ThemePreference));
-});
-systemTheme.addEventListener('change', () => {
-  if (document.documentElement.dataset.themePreference === 'system') applyTheme('system', false);
-});
-applyTheme((document.documentElement.dataset.themePreference as ThemePreference) || 'system', false);
+const byId = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
 
 function escapeHtml(value: unknown): string {
   return String(value ?? '')
@@ -40,322 +13,224 @@ function escapeHtml(value: unknown): string {
     .replaceAll("'", '&#039;');
 }
 
-function setHtml(id: string, html: string): void {
-  const node = document.querySelector<HTMLElement>(`#${id}`);
-  if (node) node.innerHTML = html;
+function number(value: number): string {
+  return new Intl.NumberFormat(undefined, { maximumFractionDigits: value < 10 ? 1 : 0 }).format(value);
 }
 
-function formatNumber(value: number): string {
-  return new Intl.NumberFormat(undefined, { maximumFractionDigits: 1 }).format(Math.round(value * 10) / 10);
+function count(amount: number, one: string, many = `${one}s`): string {
+  return `${amount} ${amount === 1 ? one : many}`;
 }
 
-function panelHeader(kicker: string, title: string, href: string, label: string): string {
-  return `
-    <header class="panel-header">
-      <div><span class="eyebrow">${escapeHtml(kicker)}</span><h2>${escapeHtml(title)}</h2></div>
-      <a class="source-link" href="${href}" aria-label="Open ${escapeHtml(label)}">${escapeHtml(label)} <span aria-hidden="true">↗</span></a>
-    </header>`;
-}
+/* --------------------------------------------------------------- theme */
 
-function emptyState(app: string, href: string, message: string): string {
-  return `
-    <div class="empty-state">
-      <span class="empty-mark" aria-hidden="true">○</span>
-      <p>${escapeHtml(message)}</p>
-      <a href="${href}">Open ${escapeHtml(app)} to connect this device <span aria-hidden="true">↗</span></a>
-    </div>`;
-}
+const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+const themeSelect = byId<HTMLSelectElement>('theme');
 
-function hero(model: DashboardModel): void {
-  const title = document.querySelector<HTMLElement>('#hero-title');
-  const detail = document.querySelector<HTMLElement>('#hero-detail');
-  const kicker = document.querySelector<HTMLElement>('#hero-kicker');
-  if (!title || !detail || !kicker) return;
-
-  if (model.priority && /Overdue|Due today/.test(model.priority.reason)) {
-    kicker.textContent = model.priority.reason;
-    title.textContent = model.priority.task.title;
-    detail.textContent = `This ranks first across ${model.dueTasks.length} due or overdue unfinished task${model.dueTasks.length === 1 ? '' : 's'}.`;
-  } else if (model.workout?.exercises.length) {
-    kicker.textContent = 'Training plan';
-    title.textContent = model.workout.blocks[0]?.label ?? 'Today’s workout';
-    detail.textContent = `${model.workout.exercises.length} movements${model.workout.courtSports.length ? `, including ${model.workout.courtSports.map((sport) => sport.name).join(' and ')}` : ''}.`;
-  } else if (model.dueHabits.length) {
-    kicker.textContent = 'Open obligation';
-    title.textContent = model.dueHabits[0].habit.name;
-    detail.textContent = model.dueHabits[0].label;
-  } else {
-    kicker.textContent = 'Today';
-    title.textContent = model.connectedCount ? 'Nothing urgent is asking for attention.' : 'Connect the four apps on this device.';
-    detail.textContent = model.connectedCount ? 'Use the source cards below for the rest of the day.' : 'Open each source app once, then refresh this view.';
-  }
-
-  setHtml('hero-meta', `
-    <div><strong>${model.dueTasks.length}</strong><span>tasks due</span></div>
-    <div><strong>${model.openTasks}</strong><span>tasks open</span></div>
-    <div><strong>${model.dueHabits.length}</strong><span>habits open</span></div>
-  `);
-}
-
-function renderAdvice(model: DashboardModel): void {
-  const pressure = model.pressure;
-  const factors = pressure.factors.length
-    ? `<ul class="pressure-factors">${pressure.factors.map((factor) => `<li>${escapeHtml(factor)}</li>`).join('')}</ul>`
-    : '<p class="pressure-clear">No material pressure factors detected.</p>';
-  const advice = model.advice.map((insight, index) => `
-    <article class="advice-item ${insight.tone}">
-      <div class="advice-rank"><span>${String(index + 1).padStart(2, '0')}</span><i aria-hidden="true"></i></div>
-      <div class="advice-copy">
-        <div class="advice-source"><span>${escapeHtml(insight.source)}</span><strong>${escapeHtml(insight.tone)}</strong></div>
-        <h3>${escapeHtml(insight.title)}</h3>
-        <p>${escapeHtml(insight.detail)}</p>
-        <details><summary>Why this recommendation</summary><p>${escapeHtml(insight.evidence)}</p></details>
-      </div>
-      <a href="${insight.href}" aria-label="Open ${escapeHtml(insight.source)} for ${escapeHtml(insight.title)}">↗</a>
-    </article>`).join('');
-
-  setHtml('advice-card', `
-    <div class="advice-heading">
-      <div><span class="eyebrow">Decision support</span><h2>What the signals suggest</h2><p>Rules combine urgency, open workload, fuel, training, and recent consistency. Nothing is written back.</p></div>
-      <div class="pressure-meter" style="--pressure:${pressure.score}" role="meter" aria-label="Day pressure" aria-valuenow="${pressure.score}" aria-valuemin="0" aria-valuemax="100">
-        <div><strong>${pressure.score}</strong><span>${pressure.label}</span></div>
-      </div>
-    </div>
-    <div class="advice-layout">
-      <aside class="pressure-explain">
-        <span class="eyebrow">Day pressure</span>
-        <h3>${pressure.label} · ${pressure.confidence.toLowerCase()} confidence in recorded load</h3>
-        ${factors}
-        <p class="open-window"><span>Coverage</span><strong>Load only · schedule unavailable</strong></p>
-        <small>Pressure describes remaining load, not performance.</small>
-      </aside>
-      <div class="advice-list">${advice}</div>
-    </div>`);
-}
-
-function renderPriority(model: DashboardModel): void {
-  let content: string;
-  if (!model.sources.slate.connected) {
-    content = emptyState('Slate', '/slate/', 'Slate has not left a readable task list on this device yet.');
-  } else if (!model.priority) {
-    content = '<div class="resolved-state"><span aria-hidden="true">✓</span><strong>No unfinished tasks</strong><p>Slate is clear.</p></div>';
-  } else {
-    const { task, section, reason } = model.priority;
-    content = `
-      <div class="priority-task">
-        <span class="reason-chip${reason.startsWith('Overdue') ? ' critical' : ''}">${escapeHtml(reason)}</span>
-        <h3>${escapeHtml(task.title)}</h3>
-        <p>${escapeHtml(section)}${task.notes ? ` · ${escapeHtml(task.notes)}` : ''}</p>
-      </div>
-      <div class="ranking-note"><span>Ranked by</span><strong>overdue → due today → future due → list order</strong></div>`;
-  }
-  setHtml('priority-card', `${panelHeader('Priority', 'Most important unfinished', '/slate/', 'Slate')}${content}`);
-}
-
-function dueTaskRow(task: SlateTask, todayKey: string, section: string): string {
-  const overdue = Boolean(task.due && task.due < todayKey);
-  return `
-    <li class="timeline-row">
-      <time>${overdue ? escapeHtml(formatShortDate(task.due ?? todayKey)) : 'Today'}</time>
-      <span class="timeline-rule" style="--block-color:${overdue ? 'var(--coral)' : 'var(--lime)'}"></span>
-      <div><strong>${escapeHtml(task.title)}</strong><span>${overdue ? 'overdue' : escapeHtml(section)}</span></div>
-    </li>`;
-}
-
-// Slate retired its schedule blocks, so this card shows what Slate can still
-// answer honestly: everything it holds that is due today or already late.
-function renderSchedule(model: DashboardModel): void {
-  const sections = new Map((model.sources.slate.state?.sections ?? []).map((section) => [section.id, section.title]));
-  const content = !model.sources.slate.connected
-    ? emptyState('Slate', '/slate/', 'Today’s due tasks will appear after Slate is opened on this device.')
-    : model.dueTasks.length
-      ? `<ol class="timeline">${model.dueTasks.map((task) => dueTaskRow(task, model.todayKey, sections.get(task.sectionId) ?? 'Tasks')).join('')}</ol>`
-      : `<div class="resolved-state quiet"><strong>Nothing is due today</strong><p>${model.openTasks === 0
-        ? 'Slate has no open tasks left.'
-        : model.openTasks === 1
-          ? 'The one open task in Slate is not dated for today.'
-          : `None of the ${model.openTasks} open tasks in Slate are dated for today.`}</p></div>`;
-  setHtml('schedule-card', `${panelHeader('Due', 'What today asks of you', '/slate/', 'Slate')}${content}`);
-}
-
-function habitRow(status: HabitStatus, kind: 'overdue' | 'due' | 'flexible'): string {
-  const meta = kind === 'overdue'
-    ? `${status.previousMisses} missed scheduled day${status.previousMisses === 1 ? '' : 's'} in the last 14`
-    : kind === 'flexible'
-      ? `${status.label} · ${status.habit.period} window`
-      : status.label;
-  return `
-    <li class="habit-row">
-      <div><strong>${escapeHtml(status.habit.name)}</strong><span>${escapeHtml(meta)}</span></div>
-      <div class="mini-progress" role="progressbar" aria-label="${escapeHtml(status.habit.name)} progress" aria-valuenow="${Math.round(status.ratio * 100)}" aria-valuemin="0" aria-valuemax="100">
-        <span style="width:${Math.round(status.ratio * 100)}%"></span>
-      </div>
-    </li>`;
-}
-
-function habitGroup(title: string, statuses: HabitStatus[], kind: 'overdue' | 'due' | 'flexible'): string {
-  if (!statuses.length) return '';
-  return `<section class="habit-group"><h3>${escapeHtml(title)} <span>${statuses.length}</span></h3><ul>${statuses.map((status) => habitRow(status, kind)).join('')}</ul></section>`;
-}
-
-function renderHabits(model: DashboardModel): void {
-  let content: string;
-  if (!model.sources.daymark.connected) {
-    content = emptyState('Daymark', '/daymark/', 'Habit obligations will appear after Daymark is opened on this device.');
-  } else {
-    const overdueIds = new Set(model.overdueHabits.map((status) => status.habit.id));
-    const dueOnly = model.dueHabits.filter((status) => !overdueIds.has(status.habit.id));
-    content = [
-      habitGroup('Truly overdue', model.overdueHabits, 'overdue'),
-      habitGroup('Due today', dueOnly, 'due'),
-      habitGroup('Flexible', model.flexibleHabits, 'flexible'),
-    ].join('') || '<div class="resolved-state"><span aria-hidden="true">✓</span><strong>Habits handled</strong><p>No open habit obligations remain today.</p></div>';
-  }
-  setHtml('habits-card', `${panelHeader('Consistency', 'Flexible vs. overdue', '/daymark/', 'Daymark')}${content}`);
-}
-
-function nutritionMetric(label: string, remaining: number, consumed: number, target: number, unit: string): string {
-  const over = Math.max(0, consumed - target);
-  const percent = target ? Math.min(100, Math.round(consumed / target * 100)) : 0;
-  return `
-    <div class="nutrition-metric">
-      <div class="metric-top"><span>${escapeHtml(label)}</span><small>${formatNumber(consumed)} / ${formatNumber(target)} ${unit}</small></div>
-      <strong>${formatNumber(over || remaining)}<small>${unit}</small></strong>
-      <span class="metric-caption">${over ? 'over target' : 'remaining'}</span>
-      <div class="macro-track" role="progressbar" aria-label="${escapeHtml(label)} consumed" aria-valuenow="${percent}" aria-valuemin="0" aria-valuemax="100"><span style="width:${percent}%"></span></div>
-    </div>`;
-}
-
-function renderNutrition(model: DashboardModel): void {
-  const content = !model.sources.fare.connected || !model.nutrition
-    ? emptyState('Fare', '/fare/', 'Calorie and protein remainder will appear after Fare is opened on this device.')
-    : `
-      <div class="nutrition-grid">
-        ${nutritionMetric('Calories', model.nutrition.remainingCalories, model.nutrition.consumedCalories, model.nutrition.targetCalories, 'kcal')}
-        ${nutritionMetric('Protein', model.nutrition.remainingProtein, model.nutrition.consumedProtein, model.nutrition.targetProtein, 'g')}
-      </div>
-      <p class="card-footnote">Based on ${model.nutrition.entries} item${model.nutrition.entries === 1 ? '' : 's'} logged today. Targets and history stay owned by Fare.</p>`;
-  setHtml('nutrition-card', `${panelHeader('Fuel', 'What remains', '/fare/', 'Fare')}${content}`);
-}
-
-function exerciseTarget(exercise: Exercise): string {
-  if (exercise.target?.minutes) return `${exercise.target.minutes} min`;
-  if (exercise.target?.sets) return `${exercise.target.sets} sets`;
-  return exercise.kind;
-}
-
-function renderWorkout(model: DashboardModel): void {
-  let content: string;
-  if (!model.sources.gym.connected || !model.workout) {
-    content = emptyState('Gym', '/gym/', 'The scheduled workout will appear after Gym is opened on this device.');
-  } else if (!model.workout.exercises.length) {
-    content = '<div class="resolved-state quiet"><strong>No stored workout for today</strong><p>Open Gym to load or adjust the weekly program.</p></div>';
-  } else {
-    const completed = new Set(model.workout.log?.completed ?? []);
-    const skipped = new Set(model.workout.log?.skipped ?? []);
-    content = `
-      ${model.workout.courtSports.length ? `<div class="court-callout"><span>Today</span><strong>${model.workout.courtSports.map((sport) => escapeHtml(sport.name.replace(/\s+minutes/i, ' min'))).join(' + ')}</strong></div>` : '<div class="court-callout quiet"><span>Court</span><strong>No basketball or badminton in today’s Gym plan</strong></div>'}
-      <div class="workout-progress"><strong>${model.workout.completed}<span> / ${model.workout.exercises.length}</span></strong><p>movements complete${model.workout.skipped ? ` · ${model.workout.skipped} skipped` : ''}</p></div>
-      <div class="workout-blocks">
-        ${model.workout.blocks.map((block) => `
-          <section><h3>${escapeHtml(block.label)}</h3><ul>
-            ${block.exercises.map((exercise) => `<li class="${completed.has(exercise.id) ? 'done' : skipped.has(exercise.id) ? 'skipped' : ''}"><span>${completed.has(exercise.id) ? '✓' : skipped.has(exercise.id) ? '–' : '○'}</span><strong>${escapeHtml(exercise.name)}</strong><small>${escapeHtml(exerciseTarget(exercise))}</small></li>`).join('')}
-          </ul></section>`).join('')}
-      </div>`;
-  }
-  setHtml('workout-card', `${panelHeader('Training', 'Scheduled workout', '/gym/', 'Gym')}${content}`);
-}
-
-function metricDelta(weeks: TrendWeek[], metric: keyof Pick<TrendWeek, 'nutrition' | 'training' | 'habits'>): string {
-  const previous = weeks[2][metric];
-  const current = weeks[3][metric];
-  if (previous === null || current === null) return '—';
-  const delta = Math.round((current - previous) * 100);
-  return `${delta > 0 ? '+' : ''}${delta} pts`;
-}
-
-function trendCells(weeks: TrendWeek[], metric: keyof Pick<TrendWeek, 'nutrition' | 'training' | 'habits'>): string {
-  return weeks.map((week) => {
-    const value = week[metric];
-    const height = value === null ? 4 : Math.max(4, Math.round(value * 100));
-    return `<span class="trend-bar${value === null ? ' missing' : ''}" style="height:${height}%" title="${escapeHtml(week.label)}: ${value === null ? 'No data' : `${Math.round(value * 100)}%`}"></span>`;
-  }).join('');
-}
-
-function trendRow(label: string, metric: keyof Pick<TrendWeek, 'nutrition' | 'training' | 'habits'>, weeks: TrendWeek[]): string {
-  return `
-    <div class="trend-row">
-      <div class="trend-label"><strong>${escapeHtml(label)}</strong><span>${metricDelta(weeks, metric)}</span></div>
-      <div class="trend-bars" aria-label="Four-week ${escapeHtml(label.toLowerCase())} trend">${trendCells(weeks, metric)}</div>
-    </div>`;
-}
-
-function renderTrends(model: DashboardModel): void {
-  const hasData = model.trends.some((week) => week.nutrition !== null || week.training !== null || week.habits !== null);
-  const content = hasData
-    ? `
-      <div class="trend-summary"><p>${escapeHtml(model.trendNarrative)}</p><span>Latest 7 days vs. previous 7</span></div>
-      <div class="trend-list">
-        ${trendRow('Nutrition', 'nutrition', model.trends)}
-        ${trendRow('Training', 'training', model.trends)}
-        ${trendRow('Habits', 'habits', model.trends)}
-      </div>
-      <div class="trend-axis">${model.trends.map((week) => `<span>${escapeHtml(week.label)}</span>`).join('')}</div>`
-    : '<div class="empty-state"><span class="empty-mark" aria-hidden="true">↗</span><p>Consistency trends will form from the existing app histories.</p></div>';
-  setHtml('trend-card', `${panelHeader('28 days', 'How the systems move together', '#source-strip', 'Sources')}${content}`);
-}
-
-function renderSources(model: DashboardModel): void {
-  const apps = [
-    ['Daymark', '/daymark/', model.sources.daymark],
-    ['Slate', '/slate/', model.sources.slate],
-    ['Fare', '/fare/', model.sources.fare],
-    ['Gym', '/gym/', model.sources.gym],
-  ] as const;
-  setHtml('source-strip', `
-    <div class="source-intro"><span class="eyebrow">On this device</span><strong>${model.connectedCount} of 4 sources connected</strong></div>
-    <nav aria-label="Source apps">
-      ${apps.map(([name, href, source]) => `<a href="${href}" class="source-pill ${source.connected ? 'connected' : ''}"><span aria-hidden="true"></span><strong>${name}</strong><small>${source.connected ? source.source : 'open to connect'}</small></a>`).join('')}
-    </nav>
-    <p>Today reads existing on-device data and never creates tasks, habits, meals, or workouts.</p>`);
-}
-
-function render(model: DashboardModel): void {
-  if (dateNode) {
-    dateNode.textContent = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(model.now);
-  }
-  hero(model);
-  renderAdvice(model);
-  renderPriority(model);
-  renderSchedule(model);
-  renderHabits(model);
-  renderNutrition(model);
-  renderWorkout(model);
-  renderTrends(model);
-  renderSources(model);
-  dashboard?.setAttribute('aria-busy', 'false');
-}
-
-let loading = false;
-async function refresh(): Promise<void> {
-  if (loading) return;
-  loading = true;
-  refreshButton?.classList.add('is-loading');
-  if (syncNode) syncNode.textContent = 'Reading this device';
+function savedTheme(): string {
   try {
-    const sources = await readTodaySources();
-    const model = deriveDashboard(sources);
-    render(model);
-    if (syncNode) syncNode.textContent = `${model.connectedCount}/4 connected · just now`;
+    const saved = window.localStorage.getItem('harsh-theme');
+    return saved === 'light' || saved === 'dark' ? saved : 'system';
   } catch {
-    if (syncNode) syncNode.textContent = 'Could not refresh';
-  } finally {
-    loading = false;
-    refreshButton?.classList.remove('is-loading');
+    return 'system';
   }
 }
 
-refreshButton?.addEventListener('click', () => void refresh());
+function applyTheme(choice: string): void {
+  const dark = choice === 'dark' || (choice === 'system' && systemDark.matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')?.setAttribute('content', dark ? '#101113' : '#ffffff');
+}
+
+if (themeSelect) {
+  themeSelect.value = savedTheme();
+  themeSelect.addEventListener('change', () => {
+    try { window.localStorage.setItem('harsh-theme', themeSelect.value); } catch { /* applies to this visit only */ }
+    applyTheme(themeSelect.value);
+  });
+}
+systemDark.addEventListener('change', () => applyTheme(themeSelect?.value ?? 'system'));
+
+/* ------------------------------------------------------------ sections */
+
+const APPS = {
+  slate: { name: 'Slate', href: '/slate/', what: 'Your to-do list. Tasks that are due show up here.' },
+  daymark: { name: 'Daymark', href: '/daymark/', what: 'Habits, and which ones are left today.' },
+  fare: { name: 'Fare', href: '/fare/', what: 'What you ate, against your calorie and protein goals.' },
+  gym: { name: 'Gym', href: '/gym/', what: 'Today’s workout and what you have finished.' },
+} as const;
+type AppId = keyof typeof APPS;
+
+function section(id: AppId, title: string, status: string, body: string): string {
+  const app = APPS[id];
+  return `
+    <section class="block" aria-labelledby="${id}-title">
+      <a class="block-head" href="${app.href}">
+        <img src="/app-icons/${id}.webp" width="48" height="48" alt="" />
+        <span><strong id="${id}-title">${title}</strong><small>${escapeHtml(status)}</small></span>
+        <span class="open">Open ${app.name}</span>
+      </a>
+      ${body}
+    </section>`;
+}
+
+function taskRow(task: TaskRow, note: string, late = false): string {
+  return `<li><span>${escapeHtml(task.title)}</span><small${late ? ' class="late"' : ''}>${escapeHtml(note)}</small></li>`;
+}
+
+const NEXT_TASKS = 4;
+
+function tasksSection(tasks: TaskSummary): string {
+  const due = tasks.overdue.length + tasks.today.length;
+  const rows = [
+    ...tasks.overdue.map((task) => taskRow(task, `Was due ${formatShortDate(task.due!)}`, true)),
+    ...tasks.today.map((task) => taskRow(task, 'Due today')),
+    ...tasks.next.slice(0, Math.max(0, NEXT_TASKS - due)).map((task) => taskRow(task, task.due ? `Due ${formatShortDate(task.due)}` : task.list)),
+  ];
+  const shown = rows.length;
+  const more = due + tasks.next.length - shown;
+  const status = due ? `${due} due today` : tasks.next.length ? 'Nothing due today' : 'All done';
+  return section('slate', 'To do', status, `${rows.length ? `<ul class="rows">${rows.join('')}</ul>` : ''}${more > 0 ? `<p class="more">${more} more in Slate</p>` : ''}`);
+}
+
+function habitAmount(status: HabitStatus): string {
+  const { habit, value, target } = status;
+  const unit = habit.unit ? ` ${habit.unit}` : '';
+  const when = habit.period === 'week' ? ' this week' : habit.period === 'month' ? ' this month' : '';
+  if (habit.direction === 'atMost') return `${number(value)} of ${number(target)}${unit} at most`;
+  if (habit.metric === 'check' && habit.period === 'day') return 'Not yet';
+  return `${number(value)} of ${number(target)}${unit}${when}`;
+}
+
+function habitRow(status: HabitStatus): string {
+  const over = status.habit.direction === 'atMost' && status.value > status.target;
+  return `<li><span>${escapeHtml(status.habit.name)}</span><small${over ? ' class="late"' : ''}>${escapeHtml(habitAmount(status))}</small></li>`;
+}
+
+function habitsSection(habits: HabitSummary): string {
+  const rows = [...habits.left, ...habits.limits, ...habits.longer].map(habitRow).join('');
+  const status = habits.total ? `${habits.done} of ${habits.total} done` : 'None scheduled today';
+  return section('daymark', 'Habits', status, rows ? `<ul class="rows">${rows}</ul>` : '');
+}
+
+function meter(label: string, value: number, goal: number, unit: string): string {
+  if (!goal) return `<li class="meter"><span>${label}</span><small>${number(value)}${unit}</small></li>`;
+  const left = goal - value;
+  const note = left >= 0 ? `${number(left)}${unit} left` : `${number(-left)}${unit} over`;
+  return `
+    <li class="meter">
+      <span>${label}</span><small>${number(value)} of ${number(goal)}${unit}, ${note}</small>
+      <progress max="${goal}" value="${Math.min(value, goal)}" aria-label="${label}"></progress>
+    </li>`;
+}
+
+function foodSection(food: FoodSummary): string {
+  const status = food.items ? `${count(food.items, 'item')} logged` : 'Nothing logged yet';
+  return section('fare', 'Food', status, `<ul class="rows">${meter('Calories', food.calories, food.calorieGoal, '')}${meter('Protein', food.protein, food.proteinGoal, ' g')}</ul>`);
+}
+
+function workoutStatus(workout: WorkoutSummary): string {
+  if (workout.finished) return 'Done';
+  if (workout.skippedDay) return 'Skipped today';
+  if (workout.rest) return 'Rest day';
+  if (workout.done) return `${workout.done} of ${workout.exercises.length} done`;
+  return 'Not started';
+}
+
+function workoutSection(workout: WorkoutSummary): string {
+  const words = { open: '', done: 'Done', skipped: 'Skipped' } as const;
+  const rows = workout.exercises.map((exercise) => `<li class="is-${exercise.state}"><span>${escapeHtml(exercise.name)}</span><small>${words[exercise.state]}</small></li>`).join('');
+  const intro = workout.rest ? '' : `<p class="lead">${escapeHtml(workout.title)}${workout.place === 'home' ? ', at home' : ''}</p>`;
+  return section('gym', 'Workout', workoutStatus(workout), `${intro}${rows ? `<ul class="rows">${rows}</ul>` : ''}`);
+}
+
+function weeksSection(weeks: TrendWeek[]): string {
+  const lines = ([['Habits', 'habits'], ['Food', 'food'], ['Workouts', 'workouts']] as const)
+    .filter(([, key]) => weeks.filter((week) => week[key] !== null).length >= 2);
+  if (!lines.length) return '';
+  const cell = (value: number | null) => (value === null ? '<td>None</td>' : `<td>${Math.round(value * 100)}%</td>`);
+  return `
+    <section class="block weeks" aria-labelledby="weeks-title">
+      <h2 id="weeks-title">Last four weeks</h2>
+      <p class="lead">How much of your goals you hit on the days you logged.</p>
+      <div class="table-scroll"><table>
+        <thead><tr><td></td>${weeks.map((week) => `<th scope="col">${escapeHtml(week.label)}</th>`).join('')}</tr></thead>
+        <tbody>${lines.map(([label, key]) => `<tr><th scope="row">${label}</th>${weeks.map((week) => cell(week[key])).join('')}</tr>`).join('')}</tbody>
+      </table></div>
+    </section>`;
+}
+
+/* -------------------------------------------------------------- summary */
+
+function summaryLine(model: TodayModel): string {
+  const parts: string[] = [];
+  if (model.tasks) {
+    const due = model.tasks.overdue.length + model.tasks.today.length;
+    parts.push(due ? `${count(due, 'task')} due` : 'no tasks due');
+  }
+  if (model.habits?.total) parts.push(model.habits.left.length ? `${count(model.habits.left.length, 'habit')} left` : 'habits done');
+  if (model.food?.calorieGoal) {
+    const left = model.food.calorieGoal - model.food.calories;
+    parts.push(left >= 0 ? `${number(left)} calories left` : `${number(-left)} calories over`);
+  }
+  if (model.workout) {
+    parts.push(model.workout.finished ? 'workout done' : model.workout.rest || model.workout.skippedDay ? 'no workout' : model.workout.done ? 'workout started' : 'workout to do');
+  }
+  const text = parts.join(', ');
+  return text ? `${text.charAt(0).toUpperCase()}${text.slice(1)}.` : '';
+}
+
+const isInstalledOnPhone = (navigator as Navigator & { standalone?: boolean }).standalone === true;
+
+function setUp(missing: AppId[], nothing: boolean): string {
+  if (!missing.length) return '';
+  const intro = nothing
+    ? isInstalledOnPhone
+      ? '<h2>Nothing to show in this icon yet</h2><p class="lead">An iPhone keeps each Home Screen icon’s data apart, so this one can’t see your other icons. Open your apps from here once, or use Today inside the Apps icon.</p>'
+      : '<h2>Use any of these apps and your day shows up here</h2><p class="lead">Today reads what they save in this browser. It never changes anything in them.</p>'
+    : '<h2>Not used in this browser yet</h2>';
+  return `
+    <section class="setup">
+      ${intro}
+      <ul>${missing.map((id) => `<li><a href="${APPS[id].href}"><img src="/app-icons/${id}.webp" width="56" height="56" alt="" /><span><strong>${APPS[id].name}</strong><small>${APPS[id].what}</small></span></a></li>`).join('')}</ul>
+    </section>`;
+}
+
+function render(model: TodayModel): void {
+  const date = byId('today-date');
+  if (date) date.textContent = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(model.now);
+
+  const sections: Array<[AppId, string]> = [
+    ['slate', model.tasks ? tasksSection(model.tasks) : ''],
+    ['daymark', model.habits ? habitsSection(model.habits) : ''],
+    ['fare', model.food ? foodSection(model.food) : ''],
+    ['gym', model.workout ? workoutSection(model.workout) : ''],
+  ];
+  const html = Object.fromEntries(sections) as Record<AppId, string>;
+  const missing = sections.filter(([, body]) => !body).map(([id]) => id);
+
+  const summary = byId('summary');
+  if (summary) summary.textContent = summaryLine(model);
+  byId('column-one')!.innerHTML = html.slate + html.daymark;
+  byId('column-two')!.innerHTML = html.gym + html.fare + weeksSection(model.weeks);
+  byId('not-set-up')!.innerHTML = setUp(missing, missing.length === sections.length);
+  byId('day')?.setAttribute('aria-busy', 'false');
+}
+
+let reading = false;
+async function refresh(): Promise<void> {
+  if (reading) return;
+  reading = true;
+  try {
+    render(deriveToday(await readTodaySources()));
+  } catch {
+    const summary = byId('summary');
+    if (summary) summary.textContent = 'Today could not read your apps. Reload the page to try again.';
+  } finally {
+    reading = false;
+  }
+}
+
+// Another tab saved something, or the page came back into view (maybe on a new day).
 window.addEventListener('storage', () => void refresh());
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') void refresh();
