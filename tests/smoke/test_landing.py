@@ -97,6 +97,9 @@ def test_landing_routes_every_app_without_new_tabs():
         "/timer/",
         "/planner/",
         "/video/",
+        "/ledger/",
+        "/stage/",
+        "/convert/",
     }
     app_cards = [link for link in parser.links if "app-card" in link.get("class", "")]
 
@@ -219,7 +222,7 @@ def test_robots_and_sitemap_index_only_public_routes():
 
     assert "User-agent: *" in robots
     assert "Sitemap: https://harsh.bet/sitemap.xml" in robots
-    for private in ("/today/", "/daymark/", "/slate/", "/fare/", "/recipes/", "/gym/", "/notes/", "/degree/", "/research/", "/quizlet/", "/radar/", "/timer/", "/planner/"):
+    for private in ("/today/", "/daymark/", "/slate/", "/fare/", "/recipes/", "/gym/", "/notes/", "/degree/", "/research/", "/quizlet/", "/radar/", "/timer/", "/planner/", "/ledger/", "/stage/"):
         assert f"Disallow: {private}" in robots
     assert "Disallow: /\n" not in robots
     assert "Disallow: /portfolio/" not in robots
@@ -231,4 +234,5 @@ def test_robots_and_sitemap_index_only_public_routes():
         "https://harsh.bet/simulator/",
         "https://harsh.bet/genes/",
         "https://harsh.bet/shotlab/",
+        "https://harsh.bet/convert/",
     }

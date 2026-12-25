@@ -20,8 +20,10 @@ Disallow: /quizlet/
 Disallow: /radar/
 Disallow: /timer/
 Disallow: /planner/
+Disallow: /ledger/
+Disallow: /stage/
 
 Sitemap: https://harsh.bet/sitemap.xml
 
-# Public: / (portfolio), /apps/ (launcher), /portfolio/, /pickledger/, /simulator/, /genes/, /shotlab/
-# Private tools include /timer/ and /planner/.
+# Public: / (portfolio), /apps/ (launcher), /portfolio/, /pickledger/, /simulator/, /genes/, /shotlab/, /convert/
+# Private tools include /timer/, /planner/, /ledger/, and /stage/.

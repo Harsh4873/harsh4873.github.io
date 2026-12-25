@@ -28,6 +28,9 @@ PROJECT_PATHS = (
     "/timer/",
     "/planner/",
     "/video/",
+    "/ledger/",
+    "/stage/",
+    "/convert/",
 )
 
 PUBLIC_INDEX_PATHS = (
@@ -38,6 +41,7 @@ PUBLIC_INDEX_PATHS = (
     "https://harsh.bet/simulator/",
     "https://harsh.bet/genes/",
     "https://harsh.bet/shotlab/",
+    "https://harsh.bet/convert/",
 )
 
 
@@ -147,7 +151,7 @@ def main() -> int:
         for url in PUBLIC_INDEX_PATHS:
             if f"<loc>{url}</loc>" not in sitemap:
                 failures.append(f"dist/sitemap.xml is missing public URL {url}")
-        for private_path in ("today", "daymark", "slate", "fare", "recipes", "gym", "notes", "degree", "research", "quizlet", "radar", "timer", "planner"):
+        for private_path in ("today", "daymark", "slate", "fare", "recipes", "gym", "notes", "degree", "research", "quizlet", "radar", "timer", "planner", "ledger", "stage"):
             if f"https://harsh.bet/{private_path}/" in sitemap:
                 failures.append(f"dist/sitemap.xml exposes robots-disallowed path /{private_path}/")
 

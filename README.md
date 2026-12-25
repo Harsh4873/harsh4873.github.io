@@ -27,6 +27,9 @@
 | `/timer/` | Timer | `Harsh4873/timer` |
 | `/planner/` | Planner | `Harsh4873/planner` |
 | `/video/` | Video | `Harsh4873/video` |
+| `/ledger/` | Ledger (cashflow and prices) | `Harsh4873/ledger` |
+| `/stage/` | Stage (camera teleprompter) | `Harsh4873/stage` |
+| `/convert/` | Convert (text to Excel) | `Harsh4873/convert` |
 
 The user-site repository owns the `harsh.bet` custom domain. GitHub Pages applies that domain to the project repositories at their matching paths, so project repositories do not contain a `CNAME` file.
 
