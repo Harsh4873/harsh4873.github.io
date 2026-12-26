@@ -25,9 +25,9 @@
 | `/radar/` | Radar (campus events and paid studies) | `Harsh4873/radar` |
 | `/timer/` | Timer | `Harsh4873/timer` |
 | `/video/` | Video | `Harsh4873/video` |
-| `/ledger/` | Ledger (cashflow and prices) | `Harsh4873/ledger` |
+| `/ledger/` | Ledger (spending, bills and prices) | `Harsh4873/ledger` |
 | `/stage/` | Stage (camera teleprompter) | `Harsh4873/stage` |
-| `/convert/` | Convert (text to Excel) | `Harsh4873/convert` |
+| `/convert/` | Convert (text to spreadsheet) | `Harsh4873/convert` |
 
 The user-site repository owns the `harsh.bet` custom domain. GitHub Pages applies that domain to the project repositories at their matching paths, so project repositories do not contain a `CNAME` file.
 
@@ -37,7 +37,7 @@ Daymark replaced two older apps, Slate and Planner. Their repositories are archi
 
 ## Icons and the Home Screen
 
-The icons are 3D models rendered in Blender. Each app ships its own `apple-touch-icon.png` (180 by 180, no transparency, since iPhones ignore SVG and fill transparent corners with black), plus 192 and 512 icons and a padded one for Android. `public/app-icons/` holds the copies shown on the apps page.
+The icons are pictures of 3D models. Each app ships its own `apple-touch-icon.png` (180 by 180, no transparency, since iPhones ignore SVG and fill transparent corners with black), plus 192 and 512 icons and a padded one for Android. `public/app-icons/` holds the copies shown on the apps page.
 
 An iPhone keeps a separate copy of saved data for every Home Screen icon. The manifests for `/apps/` and `/today/` use the scope `/`, so opening apps from either icon stays in one window with one set of data.
 
