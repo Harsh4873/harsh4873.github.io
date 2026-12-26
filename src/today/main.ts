@@ -53,8 +53,7 @@ systemDark.addEventListener('change', () => applyTheme(themeSelect?.value ?? 'sy
 /* ------------------------------------------------------------ sections */
 
 const APPS = {
-  slate: { name: 'Slate', href: '/slate/', what: 'Your to-do list. Tasks that are due show up here.' },
-  daymark: { name: 'Daymark', href: '/daymark/', what: 'Habits, and which ones are left today.' },
+  daymark: { name: 'Daymark', href: '/daymark/', what: 'Your habits and to-do lists, and what is left of them today.' },
   fare: { name: 'Fare', href: '/fare/', what: 'What you ate, against your calorie and protein goals.' },
   gym: { name: 'Gym', href: '/gym/', what: 'Today’s workout and what you have finished.' },
 } as const;
@@ -62,11 +61,12 @@ type AppId = keyof typeof APPS;
 
 function section(id: AppId, title: string, status: string, body: string): string {
   const app = APPS[id];
+  const titleId = `${title.toLowerCase().replaceAll(' ', '-')}-title`;
   return `
-    <section class="block" aria-labelledby="${id}-title">
+    <section class="block" aria-labelledby="${titleId}">
       <a class="block-head" href="${app.href}">
         <img src="/app-icons/${id}.webp" width="48" height="48" alt="" />
-        <span><strong id="${id}-title">${title}</strong><small>${escapeHtml(status)}</small></span>
+        <span><strong id="${titleId}">${title}</strong><small>${escapeHtml(status)}</small></span>
         <span class="open">Open ${app.name}</span>
       </a>
       ${body}
@@ -83,13 +83,13 @@ function tasksSection(tasks: TaskSummary): string {
   const due = tasks.overdue.length + tasks.today.length;
   const rows = [
     ...tasks.overdue.map((task) => taskRow(task, `Was due ${formatShortDate(task.due!)}`, true)),
-    ...tasks.today.map((task) => taskRow(task, 'Due today')),
+    ...tasks.today.map((task) => taskRow(task, task.due ? 'Due today' : 'Every day')),
     ...tasks.next.slice(0, Math.max(0, NEXT_TASKS - due)).map((task) => taskRow(task, task.due ? `Due ${formatShortDate(task.due)}` : task.list)),
   ];
   const shown = rows.length;
   const more = due + tasks.next.length - shown;
   const status = due ? `${due} due today` : tasks.next.length ? 'Nothing due today' : 'All done';
-  return section('slate', 'To do', status, `${rows.length ? `<ul class="rows">${rows.join('')}</ul>` : ''}${more > 0 ? `<p class="more">${more} more in Slate</p>` : ''}`);
+  return section('daymark', 'To do', status, `${rows.length ? `<ul class="rows">${rows.join('')}</ul>` : ''}${more > 0 ? `<p class="more">${more} more in Daymark</p>` : ''}`);
 }
 
 function habitAmount(status: HabitStatus): string {
@@ -199,20 +199,19 @@ function render(model: TodayModel): void {
   const date = byId('today-date');
   if (date) date.textContent = new Intl.DateTimeFormat(undefined, { weekday: 'long', month: 'long', day: 'numeric' }).format(model.now);
 
-  const sections: Array<[AppId, string]> = [
-    ['slate', model.tasks ? tasksSection(model.tasks) : ''],
-    ['daymark', model.habits ? habitsSection(model.habits) : ''],
-    ['fare', model.food ? foodSection(model.food) : ''],
-    ['gym', model.workout ? workoutSection(model.workout) : ''],
-  ];
-  const html = Object.fromEntries(sections) as Record<AppId, string>;
-  const missing = sections.filter(([, body]) => !body).map(([id]) => id);
+  const html: Record<AppId, string> = {
+    daymark: (model.tasks ? tasksSection(model.tasks) : '') + (model.habits ? habitsSection(model.habits) : ''),
+    fare: model.food ? foodSection(model.food) : '',
+    gym: model.workout ? workoutSection(model.workout) : '',
+  };
+  const apps = Object.keys(html) as AppId[];
+  const missing = apps.filter((id) => !html[id]);
 
   const summary = byId('summary');
   if (summary) summary.textContent = summaryLine(model);
-  byId('column-one')!.innerHTML = html.slate + html.daymark;
+  byId('column-one')!.innerHTML = html.daymark;
   byId('column-two')!.innerHTML = html.gym + html.fare + weeksSection(model.weeks);
-  byId('not-set-up')!.innerHTML = setUp(missing, missing.length === sections.length);
+  byId('not-set-up')!.innerHTML = setUp(missing, missing.length === apps.length);
   byId('day')?.setAttribute('aria-busy', 'false');
 }
 

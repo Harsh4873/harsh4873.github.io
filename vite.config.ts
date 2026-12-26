@@ -10,6 +10,9 @@ export default defineConfig({
         landing: 'index.html',
         apps: 'apps/index.html',
         today: 'today/index.html',
+        // Old addresses of apps that Daymark replaced.
+        slate: 'slate/index.html',
+        planner: 'planner/index.html',
       },
     },
   },

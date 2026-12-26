@@ -10,7 +10,6 @@ Harsh4873/portfolio            ──> harsh.bet/portfolio/
 Harsh4873/pickledger           ──> harsh.bet/pickledger/
 Harsh4873/simulator            ──> harsh.bet/simulator/
 Harsh4873/daymark              ──> harsh.bet/daymark/
-Harsh4873/slate                ──> harsh.bet/slate/
 Harsh4873/gym                  ──> harsh.bet/gym/
 Harsh4873/fare                 ──> harsh.bet/fare/
 Harsh4873/recipes              ──> harsh.bet/recipes/
@@ -22,13 +21,14 @@ Harsh4873/shotlab              ──> harsh.bet/shotlab/
 Harsh4873/degree               ──> harsh.bet/degree/
 Harsh4873/radar                ──> harsh.bet/radar/
 Harsh4873/timer                ──> harsh.bet/timer/
-Harsh4873/planner              ──> harsh.bet/planner/
 Harsh4873/video                ──> harsh.bet/video/
 ```
 
 The `/apps/` page is plain HTML and CSS built with Vite. Its links work without JavaScript; the one script only shows the Add to Home Screen steps in iPhone Safari. `/today/` is TypeScript with no framework. The domain root redirects to `/portfolio/`.
 
 Each project repository builds and deploys its own `dist/` artifact through GitHub Actions. The user-site repository is the only repository with `CNAME`; GitHub Pages inherits that custom domain for project-site paths.
+
+`/slate/` and `/planner/` belonged to apps that Daymark replaced. This repository answers there now, because Pages is off in those two repositories. Turning it back on in either one takes its path back. `public/slate/sw.js` stands in for Slate's old service worker, so a browser that saved the app for offline use lets go of it.
 
 ## Deployment
 

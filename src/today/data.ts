@@ -4,9 +4,9 @@ import type {
   FareState,
   GymState,
   HomeLogEntry,
+  ListsState,
   LogsByDate,
   ProgramByDay,
-  SlateState,
   TodaySources,
 } from './types';
 
@@ -98,16 +98,14 @@ function validDaymark(value: unknown): value is DaymarkState {
 }
 
 /**
- * Slate's document, already unwrapped from its `{ storageFormat, savedAt,
+ * Daymark's lists, already unwrapped from their `{ storageFormat, savedAt,
  * state }` envelope: `version`, `settings`, `sections`, `tasks`.
  *
- * Requiring a `blocks` array here made this false forever — `blocks` is the
- * retired schedule feature that Slate's own store deliberately drops — so
- * every Slate read reported "not connected". Requiring `version === 1` keeps
- * the check honest: it only passes on the nested document Slate really writes,
- * and a future schema bump reports "not connected" instead of misreading it.
+ * Check only what Daymark really writes. Asking for a field it doesn't save
+ * once hid every task on this page. A future version reads as "not connected"
+ * instead of being misread.
  */
-export function validSlate(value: unknown): value is SlateState {
+export function validLists(value: unknown): value is ListsState {
   const raw = object(value);
   return Boolean(raw && raw.version === 1 && Array.isArray(raw.tasks) && Array.isArray(raw.sections));
 }
@@ -182,8 +180,19 @@ function readGym(): AppData<GymState> {
   };
 }
 
+/** The names go back to Slate, so lists made there open in Daymark as they are. */
+export function readLists(): Promise<AppData<ListsState>> {
+  return mirroredState({
+    localKey: 'slate-todo-state-v1',
+    database: 'slate-todo',
+    store: 'slate-state',
+    key: 'current',
+    validate: validLists,
+  });
+}
+
 export async function readTodaySources(): Promise<TodaySources> {
-  const [daymark, slate, fare] = await Promise.all([
+  const [daymark, lists, fare] = await Promise.all([
     mirroredState({
       localKey: 'daymark-tracker-state-v2',
       database: 'daymark-tracker',
@@ -191,13 +200,7 @@ export async function readTodaySources(): Promise<TodaySources> {
       key: 'current',
       validate: validDaymark,
     }),
-    mirroredState({
-      localKey: 'slate-todo-state-v1',
-      database: 'slate-todo',
-      store: 'slate-state',
-      key: 'current',
-      validate: validSlate,
-    }),
+    readLists(),
     mirroredState({
       localKey: 'fare-state-v1',
       database: 'fare-local',
@@ -207,5 +210,5 @@ export async function readTodaySources(): Promise<TodaySources> {
     }),
   ]);
 
-  return { daymark, slate, fare, gym: readGym() };
+  return { daymark, lists, fare, gym: readGym() };
 }

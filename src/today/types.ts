@@ -1,7 +1,7 @@
 export type DateKey = string;
 export type GoalPeriod = 'day' | 'week' | 'month';
 export type GoalDirection = 'atLeast' | 'atMost';
-export type TimeSlot = 'morning' | 'anytime' | 'evening';
+export type TimeSlot = 'morning' | 'afternoon' | 'evening' | 'anytime';
 
 export interface HabitSchedule {
   type: 'everyday' | 'selectedDays' | 'interval';
@@ -38,32 +38,35 @@ export interface DaymarkState {
   entries: Record<DateKey, Record<string, HabitEntry>>;
 }
 
-export interface SlateTask {
+export interface Task {
   id: string;
   sectionId: string;
   title: string;
   notes: string;
   done: boolean;
+  completedAt?: string;
   due?: DateKey;
   order: number;
   createdAt: string;
+  updatedAt: string;
   deleted?: boolean;
 }
 
-export interface SlateSection {
+export interface TaskList {
   id: string;
   title: string;
   order: number;
+  /** A `routine` list starts unchecked every day. */
+  kind?: 'routine' | 'timeline';
   deleted?: boolean;
 }
 
-// Slate persists `{ storageFormat, savedAt, state }`; this is the `state`.
-// Its retired schedule feature's `blocks` array is gone — Slate's store drops
-// it on load and never writes it — so Today does not model schedule blocks.
-export interface SlateState {
+// Daymark saves its lists as `{ storageFormat, savedAt, state }`; this is the
+// `state`. The field names come from Slate, the to-do app Daymark took over from.
+export interface ListsState {
   version: 1;
-  tasks: SlateTask[];
-  sections: SlateSection[];
+  tasks: Task[];
+  sections: TaskList[];
 }
 
 export interface NutritionValue {
@@ -126,7 +129,7 @@ export interface AppData<T> {
 
 export interface TodaySources {
   daymark: AppData<DaymarkState>;
-  slate: AppData<SlateState>;
+  lists: AppData<ListsState>;
   fare: AppData<FareState>;
   gym: AppData<GymState>;
 }

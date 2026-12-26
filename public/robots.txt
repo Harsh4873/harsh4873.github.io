@@ -9,7 +9,6 @@
 User-agent: *
 Disallow: /today/
 Disallow: /daymark/
-Disallow: /slate/
 Disallow: /fare/
 Disallow: /recipes/
 Disallow: /gym/
@@ -19,11 +18,11 @@ Disallow: /research/
 Disallow: /quizlet/
 Disallow: /radar/
 Disallow: /timer/
-Disallow: /planner/
 Disallow: /ledger/
 Disallow: /stage/
 
 Sitemap: https://harsh.bet/sitemap.xml
 
 # Public: / (portfolio), /apps/ (launcher), /portfolio/, /pickledger/, /simulator/, /genes/, /shotlab/, /convert/
-# Private tools include /timer/, /planner/, /ledger/, and /stage/.
+# Private tools include /timer/, /ledger/, and /stage/.
+# /slate/ and /planner/ only send people to Daymark, and their pages ask not to be indexed.

@@ -81,7 +81,6 @@ def test_landing_routes_every_app_without_new_tabs():
     expected_paths = {
         "/today/",
         "/daymark/",
-        "/slate/",
         "/pickledger/",
         "/simulator/",
         "/genes/",
@@ -95,7 +94,6 @@ def test_landing_routes_every_app_without_new_tabs():
         "/degree/",
         "/radar/",
         "/timer/",
-        "/planner/",
         "/video/",
         "/ledger/",
         "/stage/",
@@ -222,7 +220,7 @@ def test_robots_and_sitemap_index_only_public_routes():
 
     assert "User-agent: *" in robots
     assert "Sitemap: https://harsh.bet/sitemap.xml" in robots
-    for private in ("/today/", "/daymark/", "/slate/", "/fare/", "/recipes/", "/gym/", "/notes/", "/degree/", "/research/", "/quizlet/", "/radar/", "/timer/", "/planner/", "/ledger/", "/stage/"):
+    for private in ("/today/", "/daymark/", "/fare/", "/recipes/", "/gym/", "/notes/", "/degree/", "/research/", "/quizlet/", "/radar/", "/timer/", "/ledger/", "/stage/"):
         assert f"Disallow: {private}" in robots
     assert "Disallow: /\n" not in robots
     assert "Disallow: /portfolio/" not in robots

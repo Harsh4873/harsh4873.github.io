@@ -12,7 +12,6 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 PROJECT_PATHS = (
     "/daymark/",
-    "/slate/",
     "/pickledger/",
     "/simulator/",
     "/genes/",
@@ -26,12 +25,14 @@ PROJECT_PATHS = (
     "/degree/",
     "/radar/",
     "/timer/",
-    "/planner/",
     "/video/",
     "/ledger/",
     "/stage/",
     "/convert/",
 )
+
+# Apps that Daymark replaced. The site answers at their old addresses.
+REPLACED_PATHS = ("/slate/", "/planner/")
 
 PUBLIC_INDEX_PATHS = (
     "https://harsh.bet/",
@@ -100,6 +101,17 @@ def main() -> int:
             if marker not in today_html:
                 failures.append(f"source is missing {label}")
 
+    for path in REPLACED_PATHS:
+        if f'href="{path}"' in source:
+            failures.append(f"the apps page still links to {path}")
+        for page in (path, f"{path}documentation/"):
+            file = DIST / page.strip("/") / "index.html"
+            html = file.read_text(encoding="utf-8") if file.is_file() else ""
+            if "location.replace('/daymark/" not in html:
+                failures.append(f"{page} must send people to Daymark")
+    if not (DIST / "slate" / "sw.js").is_file():
+        failures.append("dist/slate/sw.js is missing, so old copies of Slate would stay installed")
+
     redirect = DIST / "index.html"
     redirect_html = redirect.read_text(encoding="utf-8") if redirect.is_file() else ""
     if "/portfolio/" not in redirect_html or "location.replace" not in redirect_html:
@@ -151,9 +163,12 @@ def main() -> int:
         for url in PUBLIC_INDEX_PATHS:
             if f"<loc>{url}</loc>" not in sitemap:
                 failures.append(f"dist/sitemap.xml is missing public URL {url}")
-        for private_path in ("today", "daymark", "slate", "fare", "recipes", "gym", "notes", "degree", "research", "quizlet", "radar", "timer", "planner", "ledger", "stage"):
+        for private_path in ("today", "daymark", "fare", "recipes", "gym", "notes", "degree", "research", "quizlet", "radar", "timer", "ledger", "stage"):
             if f"https://harsh.bet/{private_path}/" in sitemap:
                 failures.append(f"dist/sitemap.xml exposes robots-disallowed path /{private_path}/")
+        for path in REPLACED_PATHS:
+            if f"https://harsh.bet{path}" in sitemap:
+                failures.append(f"dist/sitemap.xml still lists {path}")
 
     resume = DIST / "resume.pdf"
     if not resume.is_file() or resume.stat().st_size < 100_000:

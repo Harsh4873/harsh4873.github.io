@@ -7,8 +7,8 @@ import type {
   Habit,
   HabitEntry,
   HabitStatus,
-  SlateState,
-  SlateTask,
+  ListsState,
+  Task,
   TodaySources,
   TrendWeek,
   WorkoutLog,
@@ -23,8 +23,9 @@ export interface TaskRow {
 
 export interface TaskSummary {
   overdue: TaskRow[];
+  /** Due today, or in a list that starts over every day. */
   today: TaskRow[];
-  /** Open tasks without a date that matters today, in Slate's own order. */
+  /** Everything else still open, in the order of the lists. */
   next: TaskRow[];
 }
 
@@ -98,26 +99,32 @@ function daysBetween(start: Date, end: Date): Date[] {
 
 /* ---------------------------------------------------------------- tasks */
 
-function deriveTasks(state: SlateState | null, todayKey: DateKey): TaskSummary | null {
+function deriveTasks(state: ListsState | null, todayKey: DateKey): TaskSummary | null {
   if (!state) return null;
-  const lists = new Map(state.sections.filter((section) => !section.deleted).map((section) => [section.id, section]));
-  const order = (task: SlateTask) => lists.get(task.sectionId)?.order ?? 0;
+  const lists = new Map(state.sections.filter((list) => !list.deleted).map((list) => [list.id, list]));
+  const order = (task: Task) => lists.get(task.sectionId)?.order ?? 0;
+  const isDaily = (task: Task) => lists.get(task.sectionId)?.kind === 'routine';
+  // In a daily list only a check made today counts, the same as in Daymark.
+  const isDone = (task: Task) => task.done
+    && (!isDaily(task) || toDateKey(new Date(task.completedAt ?? task.updatedAt)) === todayKey);
+  const isLate = (task: Task) => Boolean(task.due && task.due < todayKey);
+  const isForToday = (task: Task) => (task.due ? task.due === todayKey : isDaily(task));
   const open = state.tasks
-    .filter((task) => !task.deleted && !task.done)
+    .filter((task) => !task.deleted && !isDone(task))
     .sort((left, right) => (left.due ?? '9999').localeCompare(right.due ?? '9999')
       || order(left) - order(right)
       || left.order - right.order
       || left.createdAt.localeCompare(right.createdAt));
-  const row = (task: SlateTask): TaskRow => ({
+  const row = (task: Task): TaskRow => ({
     id: task.id,
     title: task.title,
     list: lists.get(task.sectionId)?.title ?? 'Tasks',
     due: task.due,
   });
   return {
-    overdue: open.filter((task) => task.due && task.due < todayKey).map(row),
-    today: open.filter((task) => task.due === todayKey).map(row),
-    next: open.filter((task) => !task.due || task.due > todayKey).map(row),
+    overdue: open.filter(isLate).map(row),
+    today: open.filter(isForToday).map(row),
+    next: open.filter((task) => !isLate(task) && !isForToday(task)).map(row),
   };
 }
 
@@ -330,7 +337,7 @@ function deriveWeeks(sources: TodaySources, today: Date): TrendWeek[] {
 
 export function deriveToday(sources: TodaySources, now = new Date()): TodayModel {
   const todayKey = toDateKey(now);
-  const tasks = deriveTasks(sources.slate.state, todayKey);
+  const tasks = deriveTasks(sources.lists.state, todayKey);
   const habits = deriveHabits(sources.daymark.state, now);
   const food = deriveFood(sources.fare.state, todayKey);
   const workout = deriveWorkout(sources.gym.state, now, todayKey);
@@ -338,7 +345,7 @@ export function deriveToday(sources: TodaySources, now = new Date()): TodayModel
     now,
     todayKey,
     // An app that was opened but never used has nothing to show here yet.
-    tasks: tasks && (tasks.overdue.length || tasks.today.length || tasks.next.length || sources.slate.state?.tasks.length) ? tasks : null,
+    tasks: tasks && (tasks.overdue.length || tasks.today.length || tasks.next.length || sources.lists.state?.tasks.length) ? tasks : null,
     habits: habits && sources.daymark.state?.habits.length ? habits : null,
     food,
     workout,

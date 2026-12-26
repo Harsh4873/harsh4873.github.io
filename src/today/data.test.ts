@@ -1,74 +1,99 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { envelopeState, validSlate } from './data.ts';
+import { envelopeState, validLists } from './data.ts';
 import { deriveToday } from './derive.ts';
-import type { DaymarkState, Exercise, FareState, GymState, Habit, SlateState, TodaySources } from './types.ts';
+import type { DaymarkState, Exercise, FareState, GymState, Habit, ListsState, Task, TodaySources } from './types.ts';
 
 /**
- * The payload below is not written by hand: it is generated in the Slate repo
- * by `buildStorageEnvelope` (src/store.ts) and snapshotted by its own tests as
- * `tests/fixtures/today-slate-payload.json`. Copy that file over this one when
- * Slate's storage shape changes; both repos' tests fail until it matches.
+ * The payload below is not written by hand. Daymark's own tests hold the same
+ * file, `tests/fixtures/saved-lists.json`, to what that app really saves. Copy
+ * it over this one when Daymark's lists change shape.
  */
 const payload: Record<string, unknown> = JSON.parse(
-  readFileSync(new URL('../../tests/fixtures/slate-persisted-payload.json', import.meta.url), 'utf8'),
+  readFileSync(new URL('../../tests/fixtures/saved-lists.json', import.meta.url), 'utf8'),
 );
-const slateState = () => {
-  const unwrapped = envelopeState<SlateState>(payload);
-  assert.ok(unwrapped && validSlate(unwrapped.state));
+const savedLists = () => {
+  const unwrapped = envelopeState<ListsState>(payload);
+  assert.ok(unwrapped && validLists(unwrapped.state));
   return unwrapped.state;
 };
 const none = { state: null, connected: false, source: 'none' as const };
 const from = <T>(state: T) => ({ state, connected: true, source: 'localstorage' as const });
-const sources = (parts: Partial<TodaySources>): TodaySources => ({ daymark: none, slate: none, fare: none, gym: none, ...parts });
+const sources = (parts: Partial<TodaySources>): TodaySources => ({ daymark: none, lists: none, fare: none, gym: none, ...parts });
 
-test('the fixture really is what Slate persists: an envelope with no top-level tasks and no blocks', () => {
+test('the fixture really is what Daymark saves: an envelope with the lists inside', () => {
   assert.equal(payload.storageFormat, 'slate-v1');
   assert.equal('tasks' in payload, false);
   assert.equal('sections' in payload, false);
   const state = payload.state as Record<string, unknown>;
-  assert.equal('blocks' in state, false);
   assert.ok(Array.isArray(state.tasks) && state.tasks.length > 0);
 });
 
-test('Slate reads as connected from its own persisted payload', () => {
-  const unwrapped = envelopeState<SlateState>(payload);
-  assert.ok(unwrapped, 'the envelope should unwrap to Slate\u2019s nested state');
-  assert.equal(validSlate(unwrapped.state), true);
+test('lists read as connected from what Daymark saved', () => {
+  const unwrapped = envelopeState<ListsState>(payload);
+  assert.ok(unwrapped, 'the envelope should unwrap to the lists inside it');
+  assert.equal(validLists(unwrapped.state), true);
   assert.ok(unwrapped.savedAt > 0, 'savedAt should come from the envelope');
 });
 
 test('the envelope itself is rejected, so only the nested state can validate', () => {
-  assert.equal(validSlate(payload), false);
+  assert.equal(validLists(payload), false);
 });
 
 test('a bare state without the envelope still validates', () => {
-  const bare = envelopeState<SlateState>(payload.state);
+  const bare = envelopeState<ListsState>(payload.state);
   assert.ok(bare);
-  assert.equal(validSlate(bare.state), true);
+  assert.equal(validLists(bare.state), true);
   assert.equal(bare.savedAt, 0);
 });
 
 test('unreadable or foreign payloads stay disconnected', () => {
-  assert.equal(validSlate(null), false);
-  assert.equal(validSlate({ version: 2, tasks: [], sections: [] }), false);
-  assert.equal(validSlate({ version: 1, tasks: [] }), false);
-  assert.equal(validSlate({ version: 1, sections: [] }), false);
+  assert.equal(validLists(null), false);
+  assert.equal(validLists({ version: 2, tasks: [], sections: [] }), false);
+  assert.equal(validLists({ version: 1, tasks: [] }), false);
+  assert.equal(validLists({ version: 1, sections: [] }), false);
 });
 
 test('tasks are split into late, due today and the rest', () => {
   // The fixture holds one task due 2026-07-12, one undated, one completed.
-  const onTheDay = deriveToday(sources({ slate: from(slateState()) }), new Date(2026, 6, 12, 9));
+  const onTheDay = deriveToday(sources({ lists: from(savedLists()) }), new Date(2026, 6, 12, 9));
   assert.equal(onTheDay.connectedCount, 1);
   assert.deepEqual(onTheDay.tasks?.today.map((task) => task.id), ['task-reading']);
   assert.equal(onTheDay.tasks?.today[0].list, 'Inbox');
   assert.equal(onTheDay.tasks?.overdue.length, 0);
   assert.equal(onTheDay.tasks?.next.length, 1);
 
-  const aWeekLater = deriveToday(sources({ slate: from(slateState()) }), new Date(2026, 6, 19, 9));
+  const aWeekLater = deriveToday(sources({ lists: from(savedLists()) }), new Date(2026, 6, 19, 9));
   assert.deepEqual(aWeekLater.tasks?.overdue.map((task) => task.id), ['task-reading']);
   assert.equal(aWeekLater.tasks?.today.length, 0);
+});
+
+test('a daily list starts over: only a check made today counts', () => {
+  const at = (day: number, hour: number) => new Date(2026, 11, day, hour).toISOString();
+  const task = (id: string, sectionId: string, extra: Partial<Task> = {}): Task => ({
+    id, sectionId, title: id, notes: '', done: false, order: 0, createdAt: at(1, 8), updatedAt: at(1, 8), ...extra,
+  });
+  const state: ListsState = {
+    version: 1,
+    sections: [
+      { id: 'inbox', title: 'Inbox', order: 1000 },
+      { id: 'mornings', title: 'Mornings', order: 2000, kind: 'routine' },
+    ],
+    tasks: [
+      task('stretch', 'mornings', { order: 1000 }),
+      task('checked yesterday', 'mornings', { order: 2000, done: true, completedAt: at(24, 21) }),
+      task('checked today', 'mornings', { order: 3000, done: true, completedAt: at(25, 7) }),
+      task('older check without its own time', 'mornings', { order: 4000, done: true, updatedAt: at(23, 7) }),
+      task('has a date', 'mornings', { order: 5000, due: '2026-12-28' }),
+      task('finished for good', 'inbox', { done: true, completedAt: at(24, 21) }),
+      task('someday', 'inbox', { order: 1000 }),
+    ],
+  };
+  const { tasks } = deriveToday(sources({ lists: from(state) }), new Date(2026, 11, 25, 9));
+  assert.deepEqual(tasks?.today.map((item) => item.id), ['stretch', 'checked yesterday', 'older check without its own time']);
+  assert.deepEqual(tasks?.next.map((item) => item.id), ['has a date', 'someday']);
+  assert.equal(tasks?.overdue.length, 0);
 });
 
 test('apps that were never used stay off the page', () => {
